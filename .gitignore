@@ -9,6 +9,8 @@ out/
 *.iml
 .vscode/
 .DS_Store
+__pycache__/
+site/
 # Local secrets
 .env
 .env.*

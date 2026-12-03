@@ -164,7 +164,7 @@ HashMap invariant: before iteration i, the map contains an earlier index for eve
 | [0,4,3,0] | 0 | [0,3] | Repeated zero |
 | [1,2] | 3 | [0,1] | Minimum valid length |
 
-The [cases](tests/cases.json) and [Java test runner](tests/Test.java) cover all six inputs above. Run `python3 scripts/check_java_guides.py problems/0001-two-sum` from the repository root to compile each implementation separately and run its tests.
+The [cases](tests/cases.json) and [Java test runner](tests/Test.java) cover all six inputs above. Run `python3 scripts/check_java_guides.py 02-hashing/0001-two-sum` from the repository root to compile each implementation separately and run its tests.
 
 ## Common beginner mistakes
 

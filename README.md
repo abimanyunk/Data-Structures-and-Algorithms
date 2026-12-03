@@ -16,7 +16,7 @@ My focus is understanding patterns rather than memorizing solutions, exploring b
 
 | Easy | Medium | Hard | Total documented |
 |---:|---:|---:|---:|
-| 1 | 1 | 0 | 2 |
+| 2 | 1 | 0 | 3 |
 
 These counts track finished tutorials. The submission archive contains 478 accepted originals (474 Java and 4 JavaScript), with their export metadata and [SHA-256 checksums](archive/submissions.json). See the [progress tracker](PROGRESS.md) for verification details.
 
@@ -30,13 +30,20 @@ The [roadmap](ROADMAP.md) covers 17 topics from arrays and hashing to graphs, dy
 |---|---|
 | [Roadmap](ROADMAP.md) | Topics and checkpoints |
 | [Progress](PROGRESS.md) | Problem log and revision status |
-| [Concept notes](notes/) | Original explanations and patterns |
+| [Fundamentals](fundamentals/README.md) | Arrays, hashing, and complexity from first principles |
+| [Patterns](patterns/README.md) | Recognize and compare common approaches |
+| [Study plans](study-plans/README.md) | 30-, 60-, and 90-day schedules |
+| [Interview preparation](interview-preparation/README.md) | Practice presenting a solution under time pressure |
+| [Revision](revision/README.md) | Re-solve problems and track recall |
+| [Concept notes](notes/README.md) | Personal explanations and patterns |
 | [Problem template](templates/problem.md) | Standard solution documentation |
 | [Weekly review](templates/weekly-review.md) | Learning reflection and LinkedIn draft |
 
-Browse [problems by LeetCode number](problems/). Each imported problem has an `original/` directory and a `metadata.json` file. A finished guide adds a README, educational implementations where applicable, and tests.
+Browse the numbered topic folders from the [roadmap](ROADMAP.md). Each archived problem has an `original/` directory and a `metadata.json` file. A finished guide adds a 15-section README, educational implementations where applicable, diagrams, and tests.
 
-Start with [Two Sum](problems/0001-two-sum/README.md) for complement lookup or [Add Two Numbers](problems/0002-add-two-numbers/README.md) for linked lists and carry.
+Start with [Two Sum](02-hashing/0001-two-sum/README.md) for complement lookup, [Add Two Numbers](07-linked-list/0002-add-two-numbers/README.md) for linked lists and carry, or [Palindrome Number](01-arrays/0009-palindrome-number/README.md) for decimal digits.
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for validation commands and the guide checklist.
 
 ## Problem-solving methodology
 

@@ -7,6 +7,8 @@ import json
 from pathlib import Path
 import re
 
+from topics import topic_for
+
 
 ROOT = Path(__file__).resolve().parents[1]
 FILENAMES = {"java": "Solution.java", "javascript": "solution.js"}
@@ -42,7 +44,7 @@ def build_archive(submissions, catalog):
             catalog_row[key] != row[key] for key in ("frontendId", "title", "difficulty")
         ):
             raise ValueError(f"Problem catalog mismatch for {slug}")
-        directory = f"problems/{int(number):04d}-{slug}"
+        directory = f"{topic_for(row)}/{int(number):04d}-{slug}"
         original = f"{directory}/original/{FILENAMES[row['language']]}"
         metadata = f"{directory}/metadata.json"
         # Encode exactly the decoded export string, preserving all line endings
@@ -56,6 +58,7 @@ def build_archive(submissions, catalog):
             "original": original,
             "metadata": metadata,
             "sha256": hashlib.sha256(code).hexdigest(),
+            "metadataSha256": hashlib.sha256(expected[metadata]).hexdigest(),
         })
     catalog_only = [row for row in catalog if row["titleSlug"] not in slugs]
     expected["archive/catalog-only.json"] = json_bytes(catalog_only)

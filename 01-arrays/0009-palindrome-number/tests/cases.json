@@ -1,0 +1,14 @@
+{
+  "examples": [
+    {"x": 0, "expected": true},
+    {"x": -121, "expected": false},
+    {"x": 121, "expected": true},
+    {"x": 1001, "expected": true},
+    {"x": 1231, "expected": false},
+    {"x": 10, "expected": false},
+    {"x": 2147447412, "expected": true},
+    {"x": 2147483647, "expected": false},
+    {"x": -2147483648, "expected": false}
+  ],
+  "generated": "Every integer from -5000 through 50000 and 10000 pseudorandom non-negative int values"
+}

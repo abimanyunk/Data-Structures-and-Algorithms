@@ -1,0 +1,13 @@
+{
+  "encoding": "Ordinary decimal strings. The harness converts each input to a reverse-order list.",
+  "examples": [
+    {"left": "342", "right": "465", "expected": "807"},
+    {"left": "0", "right": "0", "expected": "0"},
+    {"left": "9", "right": "1", "expected": "10"},
+    {"left": "9999", "right": "1", "expected": "10000"},
+    {"left": "1", "right": "9999", "expected": "10000"},
+    {"left": "1000", "right": "0", "expected": "1000"},
+    {"left": "99999999999999999999999999999999999999999999999999", "right": "1", "expected": "100000000000000000000000000000000000000000000000000"}
+  ],
+  "generated": ["Carry across 100 input nodes", "All pairs from 0 through 99"]
+}

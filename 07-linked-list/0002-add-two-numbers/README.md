@@ -106,7 +106,7 @@ For each column, the total is exactly the sum of that column's digits plus its i
 | 1 + 9999 | `[0,0,0,0,1]` | The other input runs out first |
 | 1000 + 0 | `[0,0,0,1]` | The zeros in the lower places stay in the result |
 
-The [fixtures](tests/cases.txt) also include an input wider than a Java `long`. The [test runner](tests/Test.java) checks a 100-digit carry chain and all 10,000 pairs of inputs from 0 through 99. Run `python3 scripts/check_java_guides.py problems/0002-add-two-numbers` from the repository root.
+The [test cases](tests/cases.json) also include an input wider than a Java `long`. The [test runner](tests/Test.java) reads the matching [decimal fixtures](tests/cases.txt), checks a 100-digit carry chain, and tests all 10,000 pairs of inputs from 0 through 99. Run `python3 scripts/check_java_guides.py 07-linked-list/0002-add-two-numbers` from the repository root.
 
 ## Common beginner mistakes
 
