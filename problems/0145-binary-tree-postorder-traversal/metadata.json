@@ -1,0 +1,32 @@
+{
+  "frontendId": "145",
+  "title": "Binary Tree Postorder Traversal",
+  "titleSlug": "binary-tree-postorder-traversal",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2024-08-25T15:56:45+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Stack",
+      "slug": "stack"
+    },
+    {
+      "name": "Tree",
+      "slug": "tree"
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree"
+    }
+  ],
+  "submissionId": "1368036125",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-08-25T15:56:45.000Z"
+}

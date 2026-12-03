@@ -1,0 +1,28 @@
+{
+  "frontendId": "1455",
+  "title": "Check If a Word Occurs As a Prefix of Any Word in a Sentence",
+  "titleSlug": "check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2024-12-02T13:00:25+00:00",
+  "numSubmitted": 2,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "String Matching",
+      "slug": "string-matching"
+    }
+  ],
+  "submissionId": "1468303558",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-12-02T13:00:25.000Z"
+}

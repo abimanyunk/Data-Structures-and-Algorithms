@@ -1,0 +1,28 @@
+{
+  "frontendId": "1984",
+  "title": "Minimum Difference Between Highest and Lowest of K Scores",
+  "titleSlug": "minimum-difference-between-highest-and-lowest-of-k-scores",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2026-01-25T17:56:00+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Sliding Window",
+      "slug": "sliding-window"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "submissionId": "1896777200",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-01-25T17:55:59.000Z"
+}

@@ -1,0 +1,40 @@
+{
+  "frontendId": "241",
+  "title": "Different Ways to Add Parentheses",
+  "titleSlug": "different-ways-to-add-parentheses",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-09-19T18:21:50+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    },
+    {
+      "name": "Recursion",
+      "slug": "recursion"
+    },
+    {
+      "name": "Memoization",
+      "slug": "memoization"
+    },
+    {
+      "name": "Bracket Sequences",
+      "slug": "bracket-sequences"
+    }
+  ],
+  "submissionId": "1395741389",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-09-19T18:21:50.000Z"
+}

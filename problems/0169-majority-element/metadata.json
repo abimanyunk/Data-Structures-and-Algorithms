@@ -1,0 +1,40 @@
+{
+  "frontendId": "169",
+  "title": "Majority Element",
+  "titleSlug": "majority-element",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2024-08-03T11:45:50+00:00",
+  "numSubmitted": 2,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Divide and Conquer",
+      "slug": "divide-and-conquer"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    },
+    {
+      "name": "Counting",
+      "slug": "counting"
+    },
+    {
+      "name": "Boyer–Moore Majority Vote Algorithm",
+      "slug": "boyer-moore-majority-vote-algorithm"
+    }
+  ],
+  "submissionId": "1342910409",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-08-03T11:45:50.000Z"
+}

@@ -1,0 +1,36 @@
+{
+  "frontendId": "2554",
+  "title": "Maximum Number of Integers to Choose From a Range I",
+  "titleSlug": "maximum-number-of-integers-to-choose-from-a-range-i",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-12-06T13:04:18+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "submissionId": "1471844308",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-12-06T13:04:18.000Z"
+}

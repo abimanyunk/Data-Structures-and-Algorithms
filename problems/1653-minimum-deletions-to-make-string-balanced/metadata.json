@@ -1,0 +1,28 @@
+{
+  "frontendId": "1653",
+  "title": "Minimum Deletions to Make String Balanced",
+  "titleSlug": "minimum-deletions-to-make-string-balanced",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2026-02-07T17:48:05+00:00",
+  "numSubmitted": 3,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    },
+    {
+      "name": "Stack",
+      "slug": "stack"
+    }
+  ],
+  "submissionId": "1911546814",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-02-07T17:48:04.000Z"
+}

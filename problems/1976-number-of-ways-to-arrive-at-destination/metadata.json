@@ -1,0 +1,36 @@
+{
+  "frontendId": "1976",
+  "title": "Number of Ways to Arrive at Destination",
+  "titleSlug": "number-of-ways-to-arrive-at-destination",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2025-03-23T17:16:42+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    },
+    {
+      "name": "Graph Theory",
+      "slug": "graph"
+    },
+    {
+      "name": "Topological Sort",
+      "slug": "topological-sort"
+    },
+    {
+      "name": "Shortest Path",
+      "slug": "shortest-path"
+    },
+    {
+      "name": "Dijkstra's Algorithm",
+      "slug": "dijkstra"
+    }
+  ],
+  "submissionId": "1583522048",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-03-23T17:16:41.000Z"
+}

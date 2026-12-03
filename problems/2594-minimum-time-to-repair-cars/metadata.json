@@ -1,0 +1,24 @@
+{
+  "frontendId": "2594",
+  "title": "Minimum Time to Repair Cars",
+  "titleSlug": "minimum-time-to-repair-cars",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2025-03-16T16:43:05+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    }
+  ],
+  "submissionId": "1575858979",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-03-16T16:43:04.000Z"
+}

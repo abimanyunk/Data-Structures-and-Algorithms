@@ -1,0 +1,28 @@
+{
+  "frontendId": "2185",
+  "title": "Counting Words With a Given Prefix",
+  "titleSlug": "counting-words-with-a-given-prefix",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2025-01-09T17:50:29+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "String Matching",
+      "slug": "string-matching"
+    }
+  ],
+  "submissionId": "1503255367",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-01-09T17:50:29.000Z"
+}

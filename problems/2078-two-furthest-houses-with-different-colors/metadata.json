@@ -1,0 +1,24 @@
+{
+  "frontendId": "2078",
+  "title": "Two Furthest Houses With Different Colors",
+  "titleSlug": "two-furthest-houses-with-different-colors",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2026-04-20T18:18:33+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    }
+  ],
+  "submissionId": "1983858139",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-04-20T18:18:32.000Z"
+}

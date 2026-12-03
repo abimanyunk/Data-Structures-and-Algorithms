@@ -1,0 +1,28 @@
+{
+  "frontendId": "2537",
+  "title": "Count the Number of Good Subarrays",
+  "titleSlug": "count-the-number-of-good-subarrays",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2025-04-16T18:09:46+00:00",
+  "numSubmitted": 2,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Sliding Window",
+      "slug": "sliding-window"
+    }
+  ],
+  "submissionId": "1608813632",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-04-16T18:09:45.000Z"
+}

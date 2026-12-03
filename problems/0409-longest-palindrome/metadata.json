@@ -1,0 +1,28 @@
+{
+  "frontendId": "409",
+  "title": "Longest Palindrome",
+  "titleSlug": "longest-palindrome",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2024-06-04T02:37:48+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    }
+  ],
+  "submissionId": "1276953371",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-06-04T02:37:48.000Z"
+}

@@ -1,0 +1,20 @@
+{
+  "frontendId": "2579",
+  "title": "Count Total Number of Colored Cells",
+  "titleSlug": "count-total-number-of-colored-cells",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2025-03-05T16:38:29+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Math",
+      "slug": "math"
+    }
+  ],
+  "submissionId": "1563946200",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-03-05T16:38:28.000Z"
+}

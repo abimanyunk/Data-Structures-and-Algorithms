@@ -1,0 +1,36 @@
+{
+  "frontendId": "2054",
+  "title": "Two Best Non-Overlapping Events",
+  "titleSlug": "two-best-non-overlapping-events",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-12-08T16:10:24+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    },
+    {
+      "name": "Heap (Priority Queue)",
+      "slug": "heap-priority-queue"
+    }
+  ],
+  "submissionId": "1473608833",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-12-08T16:10:24.000Z"
+}

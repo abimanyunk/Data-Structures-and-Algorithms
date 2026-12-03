@@ -1,0 +1,32 @@
+{
+  "frontendId": "368",
+  "title": "Largest Divisible Subset",
+  "titleSlug": "largest-divisible-subset",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2025-04-06T16:33:50+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "submissionId": "1598707137",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-04-06T16:33:50.000Z"
+}

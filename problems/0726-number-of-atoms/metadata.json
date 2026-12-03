@@ -1,0 +1,32 @@
+{
+  "frontendId": "726",
+  "title": "Number of Atoms",
+  "titleSlug": "number-of-atoms",
+  "difficulty": "HARD",
+  "lastSubmittedAt": "2024-07-14T12:42:49+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Stack",
+      "slug": "stack"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "submissionId": "1320759575",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-07-14T12:42:49.000Z"
+}

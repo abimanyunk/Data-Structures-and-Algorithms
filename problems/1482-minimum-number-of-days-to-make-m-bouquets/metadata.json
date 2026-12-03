@@ -1,0 +1,24 @@
+{
+  "frontendId": "1482",
+  "title": "Minimum Number of Days to Make m Bouquets",
+  "titleSlug": "minimum-number-of-days-to-make-m-bouquets",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-06-19T07:58:44+00:00",
+  "numSubmitted": 3,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    }
+  ],
+  "submissionId": "1293281356",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-06-19T07:58:44.000Z"
+}

@@ -1,0 +1,32 @@
+{
+  "frontendId": "407",
+  "title": "Trapping Rain Water II",
+  "titleSlug": "trapping-rain-water-ii",
+  "difficulty": "HARD",
+  "lastSubmittedAt": "2025-01-19T18:32:38+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search"
+    },
+    {
+      "name": "Heap (Priority Queue)",
+      "slug": "heap-priority-queue"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    }
+  ],
+  "submissionId": "1513835136",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-01-19T18:32:38.000Z"
+}

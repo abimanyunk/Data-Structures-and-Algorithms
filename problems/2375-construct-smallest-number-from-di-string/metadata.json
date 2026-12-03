@@ -1,0 +1,32 @@
+{
+  "frontendId": "2375",
+  "title": "Construct Smallest Number From DI String",
+  "titleSlug": "construct-smallest-number-from-di-string",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2025-02-18T17:34:05+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Backtracking",
+      "slug": "backtracking"
+    },
+    {
+      "name": "Stack",
+      "slug": "stack"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    }
+  ],
+  "submissionId": "1547666270",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-02-18T17:34:05.000Z"
+}

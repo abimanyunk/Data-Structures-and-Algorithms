@@ -1,0 +1,24 @@
+{
+  "frontendId": "1718",
+  "title": "Construct the Lexicographically Largest Valid Sequence",
+  "titleSlug": "construct-the-lexicographically-largest-valid-sequence",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2025-02-16T17:10:50+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Backtracking",
+      "slug": "backtracking"
+    }
+  ],
+  "submissionId": "1545308893",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-02-16T17:10:50.000Z"
+}

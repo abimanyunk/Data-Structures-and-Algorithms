@@ -1,0 +1,32 @@
+{
+  "frontendId": "432",
+  "title": "All O`one Data Structure",
+  "titleSlug": "all-oone-data-structure",
+  "difficulty": "HARD",
+  "lastSubmittedAt": "2024-09-29T17:27:25+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Linked List",
+      "slug": "linked-list"
+    },
+    {
+      "name": "Design",
+      "slug": "design"
+    },
+    {
+      "name": "Doubly-Linked List",
+      "slug": "doubly-linked-list"
+    }
+  ],
+  "submissionId": "1406313721",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-09-29T17:27:25.000Z"
+}

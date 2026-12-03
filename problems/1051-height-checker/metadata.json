@@ -1,0 +1,32 @@
+{
+  "frontendId": "1051",
+  "title": "Height Checker",
+  "titleSlug": "height-checker",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2024-06-10T10:59:04+00:00",
+  "numSubmitted": 2,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    },
+    {
+      "name": "Counting Sort",
+      "slug": "counting-sort"
+    },
+    {
+      "name": "Bubble Sort",
+      "slug": "bubble-sort"
+    }
+  ],
+  "submissionId": "1283729849",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-06-10T10:59:04.000Z"
+}

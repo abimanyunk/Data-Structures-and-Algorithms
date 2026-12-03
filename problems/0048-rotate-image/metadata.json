@@ -1,0 +1,28 @@
+{
+  "frontendId": "48",
+  "title": "Rotate Image",
+  "titleSlug": "rotate-image",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2026-05-04T17:12:17+00:00",
+  "numSubmitted": 2,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    }
+  ],
+  "submissionId": "1995145652",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-05-04T17:12:17.000Z"
+}

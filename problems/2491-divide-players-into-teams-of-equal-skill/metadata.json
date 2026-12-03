@@ -1,0 +1,32 @@
+{
+  "frontendId": "2491",
+  "title": "Divide Players Into Teams of Equal Skill",
+  "titleSlug": "divide-players-into-teams-of-equal-skill",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-10-04T16:49:19+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "submissionId": "1411762215",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-10-04T16:49:19.000Z"
+}

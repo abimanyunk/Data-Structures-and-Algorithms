@@ -1,0 +1,32 @@
+{
+  "frontendId": "2493",
+  "title": "Divide Nodes Into the Maximum Number of Groups",
+  "titleSlug": "divide-nodes-into-the-maximum-number-of-groups",
+  "difficulty": "HARD",
+  "lastSubmittedAt": "2025-02-03T17:13:14+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search"
+    },
+    {
+      "name": "Union-Find",
+      "slug": "union-find"
+    },
+    {
+      "name": "Graph Theory",
+      "slug": "graph"
+    }
+  ],
+  "submissionId": "1530048670",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-02-03T17:13:14.000Z"
+}

@@ -1,0 +1,20 @@
+{
+  "frontendId": "38",
+  "title": "Count and Say",
+  "titleSlug": "count-and-say",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2025-04-18T18:55:53+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "String",
+      "slug": "string"
+    }
+  ],
+  "submissionId": "1610827961",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-04-18T18:55:53.000Z"
+}

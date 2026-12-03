@@ -1,0 +1,32 @@
+{
+  "frontendId": "3661",
+  "title": "Maximum Walls Destroyed by Robots",
+  "titleSlug": "maximum-walls-destroyed-by-robots",
+  "difficulty": "HARD",
+  "lastSubmittedAt": "2026-04-03T18:18:47+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "submissionId": "1967994432",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-04-03T18:18:47.000Z"
+}

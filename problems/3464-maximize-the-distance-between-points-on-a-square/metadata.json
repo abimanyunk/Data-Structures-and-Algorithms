@@ -1,0 +1,36 @@
+{
+  "frontendId": "3464",
+  "title": "Maximize the Distance Between Points on a Square",
+  "titleSlug": "maximize-the-distance-between-points-on-a-square",
+  "difficulty": "HARD",
+  "lastSubmittedAt": "2026-04-25T16:58:26+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    },
+    {
+      "name": "Geometry",
+      "slug": "geometry"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "submissionId": "1987947654",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-04-25T16:58:26.000Z"
+}

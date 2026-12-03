@@ -1,0 +1,20 @@
+{
+  "frontendId": "3151",
+  "title": "Special Array I",
+  "titleSlug": "special-array-i",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2025-02-01T17:14:17+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    }
+  ],
+  "submissionId": "1527720840",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-02-01T17:14:17.000Z"
+}

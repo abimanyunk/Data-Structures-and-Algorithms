@@ -1,0 +1,36 @@
+{
+  "frontendId": "2593",
+  "title": "Find Score of an Array After Marking All Elements",
+  "titleSlug": "find-score-of-an-array-after-marking-all-elements",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-12-13T17:16:01+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    },
+    {
+      "name": "Heap (Priority Queue)",
+      "slug": "heap-priority-queue"
+    },
+    {
+      "name": "Simulation",
+      "slug": "simulation"
+    }
+  ],
+  "submissionId": "1478007061",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-12-13T17:16:01.000Z"
+}

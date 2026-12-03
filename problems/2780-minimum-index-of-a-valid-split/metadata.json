@@ -1,0 +1,28 @@
+{
+  "frontendId": "2780",
+  "title": "Minimum Index of a Valid Split",
+  "titleSlug": "minimum-index-of-a-valid-split",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2025-03-27T17:49:44+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "submissionId": "1588406684",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-03-27T17:49:44.000Z"
+}

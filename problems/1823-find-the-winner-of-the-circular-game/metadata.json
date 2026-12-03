@@ -1,0 +1,36 @@
+{
+  "frontendId": "1823",
+  "title": "Find the Winner of the Circular Game",
+  "titleSlug": "find-the-winner-of-the-circular-game",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-07-08T17:51:30+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Recursion",
+      "slug": "recursion"
+    },
+    {
+      "name": "Queue",
+      "slug": "queue"
+    },
+    {
+      "name": "Simulation",
+      "slug": "simulation"
+    }
+  ],
+  "submissionId": "1314270783",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-07-08T17:51:30.000Z"
+}

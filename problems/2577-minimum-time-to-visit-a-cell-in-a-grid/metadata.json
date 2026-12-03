@@ -1,0 +1,40 @@
+{
+  "frontendId": "2577",
+  "title": "Minimum Time to Visit a Cell In a Grid",
+  "titleSlug": "minimum-time-to-visit-a-cell-in-a-grid",
+  "difficulty": "HARD",
+  "lastSubmittedAt": "2024-11-29T16:28:39+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search"
+    },
+    {
+      "name": "Graph Theory",
+      "slug": "graph"
+    },
+    {
+      "name": "Heap (Priority Queue)",
+      "slug": "heap-priority-queue"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    },
+    {
+      "name": "Shortest Path",
+      "slug": "shortest-path"
+    }
+  ],
+  "submissionId": "1465907506",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-11-29T16:28:39.000Z"
+}

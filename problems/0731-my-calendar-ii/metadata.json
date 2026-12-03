@@ -1,0 +1,40 @@
+{
+  "frontendId": "731",
+  "title": "My Calendar II",
+  "titleSlug": "my-calendar-ii",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-09-27T17:36:29+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    },
+    {
+      "name": "Design",
+      "slug": "design"
+    },
+    {
+      "name": "Segment Tree",
+      "slug": "segment-tree"
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum"
+    },
+    {
+      "name": "Ordered Set",
+      "slug": "ordered-set"
+    }
+  ],
+  "submissionId": "1404162653",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-09-27T17:36:29.000Z"
+}

@@ -1,0 +1,28 @@
+{
+  "frontendId": "1717",
+  "title": "Maximum Score From Removing Substrings",
+  "titleSlug": "maximum-score-from-removing-substrings",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-07-12T11:38:44+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Stack",
+      "slug": "stack"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    }
+  ],
+  "submissionId": "1318604643",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-07-12T11:38:44.000Z"
+}

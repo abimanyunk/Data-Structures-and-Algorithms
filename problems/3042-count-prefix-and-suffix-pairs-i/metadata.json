@@ -1,0 +1,40 @@
+{
+  "frontendId": "3042",
+  "title": "Count Prefix and Suffix Pairs I",
+  "titleSlug": "count-prefix-and-suffix-pairs-i",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2025-01-08T18:13:16+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Trie",
+      "slug": "trie"
+    },
+    {
+      "name": "Rolling Hash",
+      "slug": "rolling-hash"
+    },
+    {
+      "name": "String Matching",
+      "slug": "string-matching"
+    },
+    {
+      "name": "Hash Function",
+      "slug": "hash-function"
+    }
+  ],
+  "submissionId": "1502137157",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-01-08T18:13:16.000Z"
+}

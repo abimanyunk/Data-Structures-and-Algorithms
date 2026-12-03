@@ -1,0 +1,36 @@
+{
+  "frontendId": "2467",
+  "title": "Most Profitable Path in a Tree",
+  "titleSlug": "most-profitable-path-in-a-tree",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2025-02-24T16:47:30+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Tree",
+      "slug": "tree"
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search"
+    },
+    {
+      "name": "Graph Theory",
+      "slug": "graph"
+    }
+  ],
+  "submissionId": "1554029219",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-02-24T16:47:30.000Z"
+}

@@ -1,0 +1,24 @@
+{
+  "frontendId": "2075",
+  "title": "Decode the Slanted Ciphertext",
+  "titleSlug": "decode-the-slanted-ciphertext",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2026-04-04T17:25:57+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Simulation",
+      "slug": "simulation"
+    }
+  ],
+  "submissionId": "1968820532",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-04-04T17:25:57.000Z"
+}

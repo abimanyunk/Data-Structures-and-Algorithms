@@ -1,0 +1,28 @@
+{
+  "frontendId": "2425",
+  "title": "Bitwise XOR of All Pairings",
+  "titleSlug": "bitwise-xor-of-all-pairings",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2025-01-16T16:36:24+00:00",
+  "numSubmitted": 5,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Bit Manipulation",
+      "slug": "bit-manipulation"
+    },
+    {
+      "name": "Brainteaser",
+      "slug": "brainteaser"
+    }
+  ],
+  "submissionId": "1510637913",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-01-16T16:36:24.000Z"
+}

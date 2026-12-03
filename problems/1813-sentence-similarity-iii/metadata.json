@@ -1,0 +1,28 @@
+{
+  "frontendId": "1813",
+  "title": "Sentence Similarity III",
+  "titleSlug": "sentence-similarity-iii",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-10-06T16:56:31+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    }
+  ],
+  "submissionId": "1413897228",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-10-06T16:56:31.000Z"
+}

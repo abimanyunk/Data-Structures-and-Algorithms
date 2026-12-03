@@ -1,0 +1,20 @@
+{
+  "frontendId": "1957",
+  "title": "Delete Characters to Make Fancy String",
+  "titleSlug": "delete-characters-to-make-fancy-string",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2024-11-01T16:54:21+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "String",
+      "slug": "string"
+    }
+  ],
+  "submissionId": "1440061175",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-11-01T16:54:21.000Z"
+}

@@ -1,0 +1,20 @@
+{
+  "frontendId": "868",
+  "title": "Binary Gap",
+  "titleSlug": "binary-gap",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2026-02-22T18:05:52+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Bit Manipulation",
+      "slug": "bit-manipulation"
+    }
+  ],
+  "submissionId": "1927709587",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-02-22T18:05:51.000Z"
+}

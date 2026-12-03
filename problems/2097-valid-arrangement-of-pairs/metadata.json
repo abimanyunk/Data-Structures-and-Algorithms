@@ -1,0 +1,40 @@
+{
+  "frontendId": "2097",
+  "title": "Valid Arrangement of Pairs",
+  "titleSlug": "valid-arrangement-of-pairs",
+  "difficulty": "HARD",
+  "lastSubmittedAt": "2024-11-30T16:59:59+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Graph Theory",
+      "slug": "graph"
+    },
+    {
+      "name": "Eulerian Circuit",
+      "slug": "eulerian-circuit"
+    },
+    {
+      "name": "Eulerian Path",
+      "slug": "eulerian-path"
+    },
+    {
+      "name": "Semi-Eulerian Graph",
+      "slug": "semi-eulerian-graph"
+    }
+  ],
+  "submissionId": "1466645539",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-11-30T16:59:59.000Z"
+}

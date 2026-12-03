@@ -1,0 +1,28 @@
+{
+  "frontendId": "2486",
+  "title": "Append Characters to String to Make Subsequence",
+  "titleSlug": "append-characters-to-string-to-make-subsequence",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-06-03T16:50:08+00:00",
+  "numSubmitted": 2,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    }
+  ],
+  "submissionId": "1276567418",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-06-03T16:50:08.000Z"
+}

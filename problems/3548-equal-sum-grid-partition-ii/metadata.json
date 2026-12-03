@@ -1,0 +1,36 @@
+{
+  "frontendId": "3548",
+  "title": "Equal Sum Grid Partition II",
+  "titleSlug": "equal-sum-grid-partition-ii",
+  "difficulty": "HARD",
+  "lastSubmittedAt": "2026-03-26T18:01:07+00:00",
+  "numSubmitted": 2,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    },
+    {
+      "name": "Enumeration",
+      "slug": "enumeration"
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum"
+    }
+  ],
+  "submissionId": "1960218515",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-03-26T18:01:06.000Z"
+}

@@ -1,0 +1,44 @@
+{
+  "frontendId": "3507",
+  "title": "Minimum Pair Removal to Sort Array I",
+  "titleSlug": "minimum-pair-removal-to-sort-array-i",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2026-01-22T18:40:37+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Linked List",
+      "slug": "linked-list"
+    },
+    {
+      "name": "Heap (Priority Queue)",
+      "slug": "heap-priority-queue"
+    },
+    {
+      "name": "Simulation",
+      "slug": "simulation"
+    },
+    {
+      "name": "Doubly-Linked List",
+      "slug": "doubly-linked-list"
+    },
+    {
+      "name": "Ordered Set",
+      "slug": "ordered-set"
+    }
+  ],
+  "submissionId": "1893637371",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-01-22T18:40:37.000Z"
+}

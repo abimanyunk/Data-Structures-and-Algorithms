@@ -1,0 +1,36 @@
+{
+  "frontendId": "1352",
+  "title": "Product of the Last K Numbers",
+  "titleSlug": "product-of-the-last-k-numbers",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2025-02-14T18:12:42+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Design",
+      "slug": "design"
+    },
+    {
+      "name": "Data Stream",
+      "slug": "data-stream"
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum"
+    }
+  ],
+  "submissionId": "1543176772",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-02-14T18:12:42.000Z"
+}

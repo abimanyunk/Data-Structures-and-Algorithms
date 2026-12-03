@@ -1,0 +1,24 @@
+{
+  "frontendId": "66",
+  "title": "Plus One",
+  "titleSlug": "plus-one",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2026-01-01T12:10:05+00:00",
+  "numSubmitted": 2,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Math",
+      "slug": "math"
+    }
+  ],
+  "submissionId": "1870973587",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-01-01T12:10:04.000Z"
+}

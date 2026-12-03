@@ -1,0 +1,28 @@
+{
+  "frontendId": "951",
+  "title": "Flip Equivalent Binary Trees",
+  "titleSlug": "flip-equivalent-binary-trees",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-12-04T04:28:53+00:00",
+  "numSubmitted": 4,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Tree",
+      "slug": "tree"
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree"
+    }
+  ],
+  "submissionId": "1469819304",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-12-04T04:28:53.000Z"
+}

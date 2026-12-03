@@ -1,0 +1,32 @@
+{
+  "frontendId": "2196",
+  "title": "Create Binary Tree From Descriptions",
+  "titleSlug": "create-binary-tree-from-descriptions",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-07-15T16:20:40+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Tree",
+      "slug": "tree"
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree"
+    }
+  ],
+  "submissionId": "1321990894",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-07-15T16:20:40.000Z"
+}

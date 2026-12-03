@@ -1,0 +1,28 @@
+{
+  "frontendId": "916",
+  "title": "Word Subsets",
+  "titleSlug": "word-subsets",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2025-01-10T17:15:47+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    }
+  ],
+  "submissionId": "1504281817",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-01-10T17:15:47.000Z"
+}

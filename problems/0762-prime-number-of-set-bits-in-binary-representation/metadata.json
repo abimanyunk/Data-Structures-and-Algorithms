@@ -1,0 +1,28 @@
+{
+  "frontendId": "762",
+  "title": "Prime Number of Set Bits in Binary Representation",
+  "titleSlug": "prime-number-of-set-bits-in-binary-representation",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2026-02-21T17:50:06+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Bit Manipulation",
+      "slug": "bit-manipulation"
+    },
+    {
+      "name": "Primality Test",
+      "slug": "primality-test"
+    }
+  ],
+  "submissionId": "1926591879",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-02-21T17:50:05.000Z"
+}

@@ -1,0 +1,40 @@
+{
+  "frontendId": "1863",
+  "title": "Sum of All Subset XOR Totals",
+  "titleSlug": "sum-of-all-subset-xor-totals",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2025-04-05T16:57:09+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Backtracking",
+      "slug": "backtracking"
+    },
+    {
+      "name": "Bit Manipulation",
+      "slug": "bit-manipulation"
+    },
+    {
+      "name": "Combinatorics",
+      "slug": "combinatorics"
+    },
+    {
+      "name": "Enumeration",
+      "slug": "enumeration"
+    }
+  ],
+  "submissionId": "1597656430",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-04-05T16:57:09.000Z"
+}

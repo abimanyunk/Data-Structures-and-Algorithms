@@ -1,0 +1,24 @@
+{
+  "frontendId": "860",
+  "title": "Lemonade Change",
+  "titleSlug": "lemonade-change",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2024-08-15T15:40:08+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    }
+  ],
+  "submissionId": "1356742802",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-08-15T15:40:08.000Z"
+}

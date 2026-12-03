@@ -1,0 +1,32 @@
+{
+  "frontendId": "2275",
+  "title": "Largest Combination With Bitwise AND Greater Than Zero",
+  "titleSlug": "largest-combination-with-bitwise-and-greater-than-zero",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-11-07T17:14:51+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Bit Manipulation",
+      "slug": "bit-manipulation"
+    },
+    {
+      "name": "Counting",
+      "slug": "counting"
+    }
+  ],
+  "submissionId": "1445989871",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-11-07T17:14:51.000Z"
+}

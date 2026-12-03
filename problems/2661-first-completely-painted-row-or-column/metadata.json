@@ -1,0 +1,28 @@
+{
+  "frontendId": "2661",
+  "title": "First Completely Painted Row or Column",
+  "titleSlug": "first-completely-painted-row-or-column",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2025-01-20T17:00:58+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    }
+  ],
+  "submissionId": "1514816621",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-01-20T17:00:58.000Z"
+}

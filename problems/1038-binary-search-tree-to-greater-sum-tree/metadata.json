@@ -1,0 +1,32 @@
+{
+  "frontendId": "1038",
+  "title": "Binary Search Tree to Greater Sum Tree",
+  "titleSlug": "binary-search-tree-to-greater-sum-tree",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-06-25T16:09:59+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Tree",
+      "slug": "tree"
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Binary Search Tree",
+      "slug": "binary-search-tree"
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree"
+    }
+  ],
+  "submissionId": "1300006372",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-06-25T16:09:59.000Z"
+}

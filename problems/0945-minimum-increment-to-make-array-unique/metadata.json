@@ -1,0 +1,32 @@
+{
+  "frontendId": "945",
+  "title": "Minimum Increment to Make Array Unique",
+  "titleSlug": "minimum-increment-to-make-array-unique",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-06-14T11:24:07+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    },
+    {
+      "name": "Counting",
+      "slug": "counting"
+    }
+  ],
+  "submissionId": "1288046548",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-06-14T11:24:07.000Z"
+}

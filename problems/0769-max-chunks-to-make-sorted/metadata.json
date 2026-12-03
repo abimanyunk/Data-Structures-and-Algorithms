@@ -1,0 +1,36 @@
+{
+  "frontendId": "769",
+  "title": "Max Chunks To Make Sorted",
+  "titleSlug": "max-chunks-to-make-sorted",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-12-19T16:37:57+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Stack",
+      "slug": "stack"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    },
+    {
+      "name": "Monotonic Stack",
+      "slug": "monotonic-stack"
+    }
+  ],
+  "submissionId": "1483070270",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-12-19T16:37:57.000Z"
+}

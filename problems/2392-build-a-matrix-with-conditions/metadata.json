@@ -1,0 +1,36 @@
+{
+  "frontendId": "2392",
+  "title": "Build a Matrix With Conditions",
+  "titleSlug": "build-a-matrix-with-conditions",
+  "difficulty": "HARD",
+  "lastSubmittedAt": "2024-07-21T17:38:31+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Graph Theory",
+      "slug": "graph"
+    },
+    {
+      "name": "Topological Sort",
+      "slug": "topological-sort"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    },
+    {
+      "name": "Directed Acyclic Graph",
+      "slug": "directed-acyclic-graph"
+    }
+  ],
+  "submissionId": "1328704340",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-07-21T17:38:31.000Z"
+}

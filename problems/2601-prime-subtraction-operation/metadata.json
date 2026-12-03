@@ -1,0 +1,36 @@
+{
+  "frontendId": "2601",
+  "title": "Prime Subtraction Operation",
+  "titleSlug": "prime-subtraction-operation",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-11-11T10:57:02+00:00",
+  "numSubmitted": 6,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "Number Theory",
+      "slug": "number-theory"
+    }
+  ],
+  "submissionId": "1449487920",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-11-11T10:57:02.000Z"
+}

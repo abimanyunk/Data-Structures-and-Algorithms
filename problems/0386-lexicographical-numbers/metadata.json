@@ -1,0 +1,24 @@
+{
+  "frontendId": "386",
+  "title": "Lexicographical Numbers",
+  "titleSlug": "lexicographical-numbers",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-09-21T16:51:36+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Trie",
+      "slug": "trie"
+    }
+  ],
+  "submissionId": "1397601800",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-09-21T16:51:36.000Z"
+}

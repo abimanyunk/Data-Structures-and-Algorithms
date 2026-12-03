@@ -1,0 +1,48 @@
+{
+  "frontendId": "1368",
+  "title": "Minimum Cost to Make at Least One Valid Path in a Grid",
+  "titleSlug": "minimum-cost-to-make-at-least-one-valid-path-in-a-grid",
+  "difficulty": "HARD",
+  "lastSubmittedAt": "2025-01-18T17:01:25+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search"
+    },
+    {
+      "name": "Graph Theory",
+      "slug": "graph"
+    },
+    {
+      "name": "Heap (Priority Queue)",
+      "slug": "heap-priority-queue"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    },
+    {
+      "name": "Shortest Path",
+      "slug": "shortest-path"
+    },
+    {
+      "name": "0-1 BFS",
+      "slug": "0-1-bfs"
+    },
+    {
+      "name": "Dijkstra's Algorithm",
+      "slug": "dijkstra"
+    }
+  ],
+  "submissionId": "1512733944",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-01-18T17:01:25.000Z"
+}

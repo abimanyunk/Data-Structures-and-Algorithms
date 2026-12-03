@@ -1,0 +1,28 @@
+{
+  "frontendId": "2529",
+  "title": "Maximum Count of Positive Integer and Negative Integer",
+  "titleSlug": "maximum-count-of-positive-integer-and-negative-integer",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2025-03-12T16:10:03+00:00",
+  "numSubmitted": 2,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    },
+    {
+      "name": "Counting",
+      "slug": "counting"
+    }
+  ],
+  "submissionId": "1571562702",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-03-12T16:10:02.000Z"
+}

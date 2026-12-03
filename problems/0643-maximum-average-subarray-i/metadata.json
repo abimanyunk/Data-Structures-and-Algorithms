@@ -1,0 +1,24 @@
+{
+  "frontendId": "643",
+  "title": "Maximum Average Subarray I",
+  "titleSlug": "maximum-average-subarray-i",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2024-11-02T16:52:24+00:00",
+  "numSubmitted": 10,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Sliding Window",
+      "slug": "sliding-window"
+    }
+  ],
+  "submissionId": "1440945151",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-11-02T16:52:24.000Z"
+}

@@ -1,0 +1,28 @@
+{
+  "frontendId": "1404",
+  "title": "Number of Steps to Reduce a Number in Binary Representation to One",
+  "titleSlug": "number-of-steps-to-reduce-a-number-in-binary-representation-to-one",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2026-02-26T20:44:29+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Bit Manipulation",
+      "slug": "bit-manipulation"
+    },
+    {
+      "name": "Simulation",
+      "slug": "simulation"
+    }
+  ],
+  "submissionId": "1932212718",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-02-26T20:44:29.000Z"
+}

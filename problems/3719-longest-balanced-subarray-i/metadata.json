@@ -1,0 +1,36 @@
+{
+  "frontendId": "3719",
+  "title": "Longest Balanced Subarray I",
+  "titleSlug": "longest-balanced-subarray-i",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2026-02-10T18:52:06+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Divide and Conquer",
+      "slug": "divide-and-conquer"
+    },
+    {
+      "name": "Segment Tree",
+      "slug": "segment-tree"
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum"
+    }
+  ],
+  "submissionId": "1915055842",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-02-10T18:52:06.000Z"
+}

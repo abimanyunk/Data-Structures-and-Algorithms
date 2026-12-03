@@ -1,0 +1,28 @@
+{
+  "frontendId": "2684",
+  "title": "Maximum Number of Moves in a Grid",
+  "titleSlug": "maximum-number-of-moves-in-a-grid",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-10-29T17:31:48+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    }
+  ],
+  "submissionId": "1437464200",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-10-29T17:31:48.000Z"
+}

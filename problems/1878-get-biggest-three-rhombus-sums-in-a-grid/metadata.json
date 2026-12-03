@@ -1,0 +1,40 @@
+{
+  "frontendId": "1878",
+  "title": "Get Biggest Three Rhombus Sums in a Grid",
+  "titleSlug": "get-biggest-three-rhombus-sums-in-a-grid",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2026-03-16T18:12:14+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    },
+    {
+      "name": "Heap (Priority Queue)",
+      "slug": "heap-priority-queue"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum"
+    }
+  ],
+  "submissionId": "1950382675",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-03-16T18:12:14.000Z"
+}

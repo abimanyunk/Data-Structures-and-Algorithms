@@ -1,0 +1,28 @@
+{
+  "frontendId": "1790",
+  "title": "Check if One String Swap Can Make Strings Equal",
+  "titleSlug": "check-if-one-string-swap-can-make-strings-equal",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2025-02-05T18:11:01+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Counting",
+      "slug": "counting"
+    }
+  ],
+  "submissionId": "1532693291",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-02-05T18:11:01.000Z"
+}

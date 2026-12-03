@@ -1,0 +1,24 @@
+{
+  "frontendId": "1052",
+  "title": "Grumpy Bookstore Owner",
+  "titleSlug": "grumpy-bookstore-owner",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-06-21T10:51:02+00:00",
+  "numSubmitted": 3,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Sliding Window",
+      "slug": "sliding-window"
+    }
+  ],
+  "submissionId": "1295545685",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-06-21T10:51:02.000Z"
+}

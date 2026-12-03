@@ -1,0 +1,36 @@
+{
+  "frontendId": "85",
+  "title": "Maximal Rectangle",
+  "titleSlug": "maximal-rectangle",
+  "difficulty": "HARD",
+  "lastSubmittedAt": "2026-01-11T16:42:33+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    },
+    {
+      "name": "Stack",
+      "slug": "stack"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    },
+    {
+      "name": "Monotonic Stack",
+      "slug": "monotonic-stack"
+    }
+  ],
+  "submissionId": "1881984222",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-01-11T16:42:32.000Z"
+}

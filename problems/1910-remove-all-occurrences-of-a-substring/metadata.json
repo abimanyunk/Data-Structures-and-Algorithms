@@ -1,0 +1,28 @@
+{
+  "frontendId": "1910",
+  "title": "Remove All Occurrences of a Substring",
+  "titleSlug": "remove-all-occurrences-of-a-substring",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2025-02-11T16:32:54+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Stack",
+      "slug": "stack"
+    },
+    {
+      "name": "Simulation",
+      "slug": "simulation"
+    }
+  ],
+  "submissionId": "1539490252",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-02-11T16:32:54.000Z"
+}

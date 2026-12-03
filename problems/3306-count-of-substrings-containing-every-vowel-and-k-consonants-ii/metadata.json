@@ -1,0 +1,28 @@
+{
+  "frontendId": "3306",
+  "title": "Count of Substrings Containing Every Vowel and K Consonants II",
+  "titleSlug": "count-of-substrings-containing-every-vowel-and-k-consonants-ii",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2025-03-10T16:57:54+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Sliding Window",
+      "slug": "sliding-window"
+    }
+  ],
+  "submissionId": "1569345562",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-03-10T16:57:54.000Z"
+}

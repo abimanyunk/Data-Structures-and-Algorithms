@@ -1,0 +1,32 @@
+{
+  "frontendId": "1671",
+  "title": "Minimum Number of Removals to Make Mountain Array",
+  "titleSlug": "minimum-number-of-removals-to-make-mountain-array",
+  "difficulty": "HARD",
+  "lastSubmittedAt": "2024-10-30T16:14:27+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    }
+  ],
+  "submissionId": "1438332407",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-10-30T16:14:27.000Z"
+}

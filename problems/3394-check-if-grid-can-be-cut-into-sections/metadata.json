@@ -1,0 +1,24 @@
+{
+  "frontendId": "3394",
+  "title": "Check if Grid can be Cut into Sections",
+  "titleSlug": "check-if-grid-can-be-cut-into-sections",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2025-03-25T18:05:24+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "submissionId": "1585966038",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-03-25T18:05:24.000Z"
+}

@@ -1,0 +1,32 @@
+{
+  "frontendId": "2206",
+  "title": "Divide Array Into Equal Pairs",
+  "titleSlug": "divide-array-into-equal-pairs",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2025-03-17T12:42:24+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Bit Manipulation",
+      "slug": "bit-manipulation"
+    },
+    {
+      "name": "Counting",
+      "slug": "counting"
+    }
+  ],
+  "submissionId": "1576746990",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-03-17T12:42:24.000Z"
+}

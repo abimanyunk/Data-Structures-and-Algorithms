@@ -1,0 +1,32 @@
+{
+  "frontendId": "1980",
+  "title": "Find Unique Binary String",
+  "titleSlug": "find-unique-binary-string",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2026-03-08T17:03:07+00:00",
+  "numSubmitted": 2,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Backtracking",
+      "slug": "backtracking"
+    }
+  ],
+  "submissionId": "1942127320",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-03-08T17:03:07.000Z"
+}

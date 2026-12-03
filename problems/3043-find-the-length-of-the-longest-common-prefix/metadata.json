@@ -1,0 +1,32 @@
+{
+  "frontendId": "3043",
+  "title": "Find the Length of the Longest Common Prefix",
+  "titleSlug": "find-the-length-of-the-longest-common-prefix",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-09-24T14:02:18+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Trie",
+      "slug": "trie"
+    }
+  ],
+  "submissionId": "1400760139",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-09-24T14:02:18.000Z"
+}

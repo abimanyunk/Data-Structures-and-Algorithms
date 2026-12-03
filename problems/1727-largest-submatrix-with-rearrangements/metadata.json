@@ -1,0 +1,32 @@
+{
+  "frontendId": "1727",
+  "title": "Largest Submatrix With Rearrangements",
+  "titleSlug": "largest-submatrix-with-rearrangements",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2026-03-17T17:41:12+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    }
+  ],
+  "submissionId": "1951378414",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-03-17T17:41:12.000Z"
+}

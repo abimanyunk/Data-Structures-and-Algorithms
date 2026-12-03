@@ -1,0 +1,28 @@
+{
+  "frontendId": "1792",
+  "title": "Maximum Average Pass Ratio",
+  "titleSlug": "maximum-average-pass-ratio",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-12-15T17:50:41+00:00",
+  "numSubmitted": 2,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "Heap (Priority Queue)",
+      "slug": "heap-priority-queue"
+    }
+  ],
+  "submissionId": "1479595796",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-12-15T17:50:41.000Z"
+}

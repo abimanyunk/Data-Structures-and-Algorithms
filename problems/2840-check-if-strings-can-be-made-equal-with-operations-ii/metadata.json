@@ -1,0 +1,28 @@
+{
+  "frontendId": "2840",
+  "title": "Check if Strings Can be Made Equal With Operations II",
+  "titleSlug": "check-if-strings-can-be-made-equal-with-operations-ii",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2026-03-30T18:01:57+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "submissionId": "1964135444",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-03-30T18:01:57.000Z"
+}

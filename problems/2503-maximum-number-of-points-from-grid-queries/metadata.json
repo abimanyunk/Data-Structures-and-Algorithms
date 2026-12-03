@@ -1,0 +1,44 @@
+{
+  "frontendId": "2503",
+  "title": "Maximum Number of Points From Grid Queries",
+  "titleSlug": "maximum-number-of-points-from-grid-queries",
+  "difficulty": "HARD",
+  "lastSubmittedAt": "2025-03-28T17:14:03+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search"
+    },
+    {
+      "name": "Union-Find",
+      "slug": "union-find"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    },
+    {
+      "name": "Heap (Priority Queue)",
+      "slug": "heap-priority-queue"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    }
+  ],
+  "submissionId": "1589353703",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-03-28T17:14:02.000Z"
+}

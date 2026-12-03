@@ -1,0 +1,24 @@
+{
+  "frontendId": "1415",
+  "title": "The k-th Lexicographical String of All Happy Strings of Length n",
+  "titleSlug": "the-k-th-lexicographical-string-of-all-happy-strings-of-length-n",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2026-03-14T19:26:28+00:00",
+  "numSubmitted": 2,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Backtracking",
+      "slug": "backtracking"
+    }
+  ],
+  "submissionId": "1948353422",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-03-14T19:26:27.000Z"
+}

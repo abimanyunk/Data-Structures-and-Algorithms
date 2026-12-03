@@ -1,0 +1,32 @@
+{
+  "frontendId": "264",
+  "title": "Ugly Number II",
+  "titleSlug": "ugly-number-ii",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-09-01T04:15:49+00:00",
+  "numSubmitted": 3,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    },
+    {
+      "name": "Heap (Priority Queue)",
+      "slug": "heap-priority-queue"
+    }
+  ],
+  "submissionId": "1374948867",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-09-01T04:15:49.000Z"
+}

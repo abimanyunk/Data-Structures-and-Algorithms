@@ -1,0 +1,24 @@
+{
+  "frontendId": "983",
+  "title": "Minimum Cost For Tickets",
+  "titleSlug": "minimum-cost-for-tickets",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-12-31T13:25:51+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    }
+  ],
+  "submissionId": "1493357363",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-12-31T13:25:51.000Z"
+}

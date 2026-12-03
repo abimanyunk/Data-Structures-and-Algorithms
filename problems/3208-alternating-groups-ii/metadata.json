@@ -1,0 +1,24 @@
+{
+  "frontendId": "3208",
+  "title": "Alternating Groups II",
+  "titleSlug": "alternating-groups-ii",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2025-03-09T17:17:49+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Sliding Window",
+      "slug": "sliding-window"
+    }
+  ],
+  "submissionId": "1568288158",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-03-09T17:17:49.000Z"
+}

@@ -1,0 +1,24 @@
+{
+  "frontendId": "1760",
+  "title": "Minimum Limit of Balls in a Bag",
+  "titleSlug": "minimum-limit-of-balls-in-a-bag",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-12-07T16:44:08+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    }
+  ],
+  "submissionId": "1472795968",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-12-07T16:44:08.000Z"
+}

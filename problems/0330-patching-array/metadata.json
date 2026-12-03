@@ -1,0 +1,24 @@
+{
+  "frontendId": "330",
+  "title": "Patching Array",
+  "titleSlug": "patching-array",
+  "difficulty": "HARD",
+  "lastSubmittedAt": "2024-06-16T16:46:46+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    }
+  ],
+  "submissionId": "1290316524",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-06-16T16:46:46.000Z"
+}

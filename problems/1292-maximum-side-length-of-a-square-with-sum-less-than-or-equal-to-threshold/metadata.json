@@ -1,0 +1,32 @@
+{
+  "frontendId": "1292",
+  "title": "Maximum Side Length of a Square with Sum Less than or Equal to Threshold",
+  "titleSlug": "maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2026-01-19T17:24:34+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum"
+    }
+  ],
+  "submissionId": "1890153574",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-01-19T17:24:33.000Z"
+}

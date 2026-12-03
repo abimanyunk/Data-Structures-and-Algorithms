@@ -1,0 +1,40 @@
+{
+  "frontendId": "2573",
+  "title": "Find the String with LCP",
+  "titleSlug": "find-the-string-with-lcp",
+  "difficulty": "HARD",
+  "lastSubmittedAt": "2026-03-28T18:16:32+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "Union-Find",
+      "slug": "union-find"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    }
+  ],
+  "submissionId": "1962104981",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-03-28T18:16:31.000Z"
+}

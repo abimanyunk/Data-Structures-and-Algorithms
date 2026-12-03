@@ -1,0 +1,24 @@
+{
+  "frontendId": "3314",
+  "title": "Construct the Minimum Bitwise Array I",
+  "titleSlug": "construct-the-minimum-bitwise-array-i",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2026-01-20T16:48:51+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Bit Manipulation",
+      "slug": "bit-manipulation"
+    }
+  ],
+  "submissionId": "1891256542",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-01-20T16:48:50.000Z"
+}

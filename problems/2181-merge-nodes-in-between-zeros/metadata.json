@@ -1,0 +1,24 @@
+{
+  "frontendId": "2181",
+  "title": "Merge Nodes in Between Zeros",
+  "titleSlug": "merge-nodes-in-between-zeros",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-07-04T16:59:56+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Linked List",
+      "slug": "linked-list"
+    },
+    {
+      "name": "Simulation",
+      "slug": "simulation"
+    }
+  ],
+  "submissionId": "1309622107",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-07-04T16:59:56.000Z"
+}

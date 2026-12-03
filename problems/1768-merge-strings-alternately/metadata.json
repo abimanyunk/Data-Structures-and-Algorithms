@@ -1,0 +1,24 @@
+{
+  "frontendId": "1768",
+  "title": "Merge Strings Alternately",
+  "titleSlug": "merge-strings-alternately",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2024-03-22T12:01:56+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    }
+  ],
+  "submissionId": "1210841813",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-03-22T12:01:56.000Z"
+}

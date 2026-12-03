@@ -1,0 +1,28 @@
+{
+  "frontendId": "1106",
+  "title": "Parsing A Boolean Expression",
+  "titleSlug": "parsing-a-boolean-expression",
+  "difficulty": "HARD",
+  "lastSubmittedAt": "2024-10-20T16:13:43+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Stack",
+      "slug": "stack"
+    },
+    {
+      "name": "Recursion",
+      "slug": "recursion"
+    }
+  ],
+  "submissionId": "1428499432",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-10-20T16:13:43.000Z"
+}

@@ -1,0 +1,20 @@
+{
+  "frontendId": "476",
+  "title": "Number Complement",
+  "titleSlug": "number-complement",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2024-08-22T17:16:22+00:00",
+  "numSubmitted": 3,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Bit Manipulation",
+      "slug": "bit-manipulation"
+    }
+  ],
+  "submissionId": "1364895734",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-08-22T17:16:22.000Z"
+}

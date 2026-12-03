@@ -1,0 +1,28 @@
+{
+  "frontendId": "1331",
+  "title": "Rank Transform of an Array",
+  "titleSlug": "rank-transform-of-an-array",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2024-10-02T16:36:19+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "submissionId": "1409572376",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-10-02T16:36:19.000Z"
+}

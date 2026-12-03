@@ -1,0 +1,28 @@
+{
+  "frontendId": "1975",
+  "title": "Maximum Matrix Sum",
+  "titleSlug": "maximum-matrix-sum",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2026-01-06T16:53:43+00:00",
+  "numSubmitted": 2,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    }
+  ],
+  "submissionId": "1876699662",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-01-06T16:53:42.000Z"
+}

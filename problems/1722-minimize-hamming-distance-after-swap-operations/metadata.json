@@ -1,0 +1,28 @@
+{
+  "frontendId": "1722",
+  "title": "Minimize Hamming Distance After Swap Operations",
+  "titleSlug": "minimize-hamming-distance-after-swap-operations",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2026-04-21T18:19:01+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Union-Find",
+      "slug": "union-find"
+    }
+  ],
+  "submissionId": "1984731445",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-04-21T18:19:00.000Z"
+}

@@ -1,0 +1,40 @@
+{
+  "frontendId": "1261",
+  "title": "Find Elements in a Contaminated Binary Tree",
+  "titleSlug": "find-elements-in-a-contaminated-binary-tree",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2025-02-21T17:29:26+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Tree",
+      "slug": "tree"
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search"
+    },
+    {
+      "name": "Design",
+      "slug": "design"
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree"
+    }
+  ],
+  "submissionId": "1550962372",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-02-21T17:29:26.000Z"
+}

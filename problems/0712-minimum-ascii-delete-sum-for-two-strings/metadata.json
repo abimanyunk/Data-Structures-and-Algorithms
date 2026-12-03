@@ -1,0 +1,28 @@
+{
+  "frontendId": "712",
+  "title": "Minimum ASCII Delete Sum for Two Strings",
+  "titleSlug": "minimum-ascii-delete-sum-for-two-strings",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2026-01-10T17:36:57+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    },
+    {
+      "name": "Longest Common Subsequence",
+      "slug": "longest-common-subsequence"
+    }
+  ],
+  "submissionId": "1880965512",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-01-10T17:36:57.000Z"
+}

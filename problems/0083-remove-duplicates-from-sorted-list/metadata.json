@@ -1,0 +1,20 @@
+{
+  "frontendId": "83",
+  "title": "Remove Duplicates from Sorted List",
+  "titleSlug": "remove-duplicates-from-sorted-list",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2025-07-22T08:33:29+00:00",
+  "numSubmitted": 2,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Linked List",
+      "slug": "linked-list"
+    }
+  ],
+  "submissionId": "1706971460",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-07-22T08:33:28.000Z"
+}

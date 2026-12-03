@@ -1,0 +1,32 @@
+{
+  "frontendId": "3454",
+  "title": "Separate Squares II",
+  "titleSlug": "separate-squares-ii",
+  "difficulty": "HARD",
+  "lastSubmittedAt": "2026-01-14T17:56:07+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    },
+    {
+      "name": "Segment Tree",
+      "slug": "segment-tree"
+    },
+    {
+      "name": "Sweep Line",
+      "slug": "sweep-line"
+    }
+  ],
+  "submissionId": "1885100558",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-01-14T17:56:07.000Z"
+}

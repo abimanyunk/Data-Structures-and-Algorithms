@@ -1,0 +1,28 @@
+{
+  "frontendId": "1408",
+  "title": "String Matching in an Array",
+  "titleSlug": "string-matching-in-an-array",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2025-01-07T17:28:54+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "String Matching",
+      "slug": "string-matching"
+    }
+  ],
+  "submissionId": "1500960472",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-01-07T17:28:54.000Z"
+}

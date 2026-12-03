@@ -1,0 +1,32 @@
+{
+  "frontendId": "1356",
+  "title": "Sort Integers by The Number of 1 Bits",
+  "titleSlug": "sort-integers-by-the-number-of-1-bits",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2026-02-25T18:45:06+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Bit Manipulation",
+      "slug": "bit-manipulation"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    },
+    {
+      "name": "Counting",
+      "slug": "counting"
+    }
+  ],
+  "submissionId": "1931103595",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-02-25T18:45:06.000Z"
+}

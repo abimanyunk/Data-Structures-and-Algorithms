@@ -1,0 +1,44 @@
+{
+  "frontendId": "2940",
+  "title": "Find Building Where Alice and Bob Can Meet",
+  "titleSlug": "find-building-where-alice-and-bob-can-meet",
+  "difficulty": "HARD",
+  "lastSubmittedAt": "2024-12-22T16:11:13+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    },
+    {
+      "name": "Stack",
+      "slug": "stack"
+    },
+    {
+      "name": "Binary Indexed Tree",
+      "slug": "binary-indexed-tree"
+    },
+    {
+      "name": "Segment Tree",
+      "slug": "segment-tree"
+    },
+    {
+      "name": "Heap (Priority Queue)",
+      "slug": "heap-priority-queue"
+    },
+    {
+      "name": "Monotonic Stack",
+      "slug": "monotonic-stack"
+    }
+  ],
+  "submissionId": "1485579535",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-12-22T16:11:13.000Z"
+}

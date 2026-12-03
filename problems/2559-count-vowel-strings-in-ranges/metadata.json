@@ -1,0 +1,28 @@
+{
+  "frontendId": "2559",
+  "title": "Count Vowel Strings in Ranges",
+  "titleSlug": "count-vowel-strings-in-ranges",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2025-01-02T16:43:33+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum"
+    }
+  ],
+  "submissionId": "1495308940",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-01-02T16:43:33.000Z"
+}

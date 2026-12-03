@@ -1,0 +1,36 @@
+{
+  "frontendId": "350",
+  "title": "Intersection of Two Arrays II",
+  "titleSlug": "intersection-of-two-arrays-ii",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2024-07-02T17:58:40+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "submissionId": "1307388804",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-07-02T17:58:40.000Z"
+}

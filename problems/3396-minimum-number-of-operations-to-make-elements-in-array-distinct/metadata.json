@@ -1,0 +1,24 @@
+{
+  "frontendId": "3396",
+  "title": "Minimum Number of Operations to Make Elements in Array Distinct",
+  "titleSlug": "minimum-number-of-operations-to-make-elements-in-array-distinct",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2025-04-08T16:55:21+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    }
+  ],
+  "submissionId": "1600836709",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-04-08T16:55:21.000Z"
+}

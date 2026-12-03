@@ -1,0 +1,28 @@
+{
+  "frontendId": "3742",
+  "title": "Maximum Path Score in a Grid",
+  "titleSlug": "maximum-path-score-in-a-grid",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2026-04-30T17:40:17+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    }
+  ],
+  "submissionId": "1992008217",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-04-30T17:40:17.000Z"
+}

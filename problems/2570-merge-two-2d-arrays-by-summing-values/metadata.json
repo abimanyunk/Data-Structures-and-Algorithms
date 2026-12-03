@@ -1,0 +1,28 @@
+{
+  "frontendId": "2570",
+  "title": "Merge Two 2D Arrays by Summing Values",
+  "titleSlug": "merge-two-2d-arrays-by-summing-values",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2025-03-02T15:58:37+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    }
+  ],
+  "submissionId": "1560505368",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-03-02T15:58:37.000Z"
+}

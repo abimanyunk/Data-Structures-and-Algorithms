@@ -1,0 +1,28 @@
+{
+  "frontendId": "2401",
+  "title": "Longest Nice Subarray",
+  "titleSlug": "longest-nice-subarray",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2025-03-18T18:05:39+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Bit Manipulation",
+      "slug": "bit-manipulation"
+    },
+    {
+      "name": "Sliding Window",
+      "slug": "sliding-window"
+    }
+  ],
+  "submissionId": "1578246786",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-03-18T18:05:38.000Z"
+}

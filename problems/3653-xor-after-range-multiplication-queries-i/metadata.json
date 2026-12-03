@@ -1,0 +1,32 @@
+{
+  "frontendId": "3653",
+  "title": "XOR After Range Multiplication Queries I",
+  "titleSlug": "xor-after-range-multiplication-queries-i",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2026-04-08T18:07:23+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Divide and Conquer",
+      "slug": "divide-and-conquer"
+    },
+    {
+      "name": "Simulation",
+      "slug": "simulation"
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum"
+    }
+  ],
+  "submissionId": "1972881686",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-04-08T18:07:23.000Z"
+}

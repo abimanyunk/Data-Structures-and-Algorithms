@@ -1,0 +1,40 @@
+{
+  "frontendId": "1382",
+  "title": "Balance a Binary Search Tree",
+  "titleSlug": "balance-a-binary-search-tree",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2026-02-09T17:54:03+00:00",
+  "numSubmitted": 2,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Divide and Conquer",
+      "slug": "divide-and-conquer"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "Tree",
+      "slug": "tree"
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Binary Search Tree",
+      "slug": "binary-search-tree"
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree"
+    }
+  ],
+  "submissionId": "1913816562",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-02-09T17:54:03.000Z"
+}

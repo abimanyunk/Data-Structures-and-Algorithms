@@ -1,0 +1,24 @@
+{
+  "frontendId": "744",
+  "title": "Find Smallest Letter Greater Than Target",
+  "titleSlug": "find-smallest-letter-greater-than-target",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2026-01-31T17:42:52+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    }
+  ],
+  "submissionId": "1903454257",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-01-31T17:42:51.000Z"
+}

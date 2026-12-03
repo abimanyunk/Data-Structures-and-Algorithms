@@ -1,0 +1,28 @@
+{
+  "frontendId": "273",
+  "title": "Integer to English Words",
+  "titleSlug": "integer-to-english-words",
+  "difficulty": "HARD",
+  "lastSubmittedAt": "2024-08-07T17:39:12+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Recursion",
+      "slug": "recursion"
+    }
+  ],
+  "submissionId": "1348038563",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-08-07T17:39:12.000Z"
+}

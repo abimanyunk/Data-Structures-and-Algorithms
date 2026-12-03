@@ -1,0 +1,32 @@
+{
+  "frontendId": "689",
+  "title": "Maximum Sum of 3 Non-Overlapping Subarrays",
+  "titleSlug": "maximum-sum-of-3-non-overlapping-subarrays",
+  "difficulty": "HARD",
+  "lastSubmittedAt": "2024-12-28T17:35:04+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    },
+    {
+      "name": "Sliding Window",
+      "slug": "sliding-window"
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum"
+    }
+  ],
+  "submissionId": "1490843122",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-12-28T17:35:04.000Z"
+}

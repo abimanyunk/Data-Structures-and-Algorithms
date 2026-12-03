@@ -1,0 +1,28 @@
+{
+  "frontendId": "2028",
+  "title": "Find Missing Observations",
+  "titleSlug": "find-missing-observations",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-10-04T04:17:11+00:00",
+  "numSubmitted": 3,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Simulation",
+      "slug": "simulation"
+    }
+  ],
+  "submissionId": "1411159754",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-10-04T04:17:11.000Z"
+}

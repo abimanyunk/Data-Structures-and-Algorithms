@@ -1,0 +1,24 @@
+{
+  "frontendId": "2270",
+  "title": "Number of Ways to Split Array",
+  "titleSlug": "number-of-ways-to-split-array",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2025-01-03T16:37:40+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum"
+    }
+  ],
+  "submissionId": "1496460737",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-01-03T16:37:40.000Z"
+}

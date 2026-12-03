@@ -1,0 +1,40 @@
+{
+  "frontendId": "2406",
+  "title": "Divide Intervals Into Minimum Number of Groups",
+  "titleSlug": "divide-intervals-into-minimum-number-of-groups",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-10-12T17:03:26+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    },
+    {
+      "name": "Heap (Priority Queue)",
+      "slug": "heap-priority-queue"
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum"
+    }
+  ],
+  "submissionId": "1420181834",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-10-12T17:03:26.000Z"
+}

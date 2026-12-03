@@ -1,0 +1,28 @@
+{
+  "frontendId": "2461",
+  "title": "Maximum Sum of Distinct Subarrays With Length K",
+  "titleSlug": "maximum-sum-of-distinct-subarrays-with-length-k",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-11-19T17:20:11+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Sliding Window",
+      "slug": "sliding-window"
+    }
+  ],
+  "submissionId": "1457468074",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-11-19T17:20:11.000Z"
+}

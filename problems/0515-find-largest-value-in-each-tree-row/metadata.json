@@ -1,0 +1,32 @@
+{
+  "frontendId": "515",
+  "title": "Find Largest Value in Each Tree Row",
+  "titleSlug": "find-largest-value-in-each-tree-row",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-12-25T17:22:03+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Tree",
+      "slug": "tree"
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search"
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree"
+    }
+  ],
+  "submissionId": "1488193805",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-12-25T17:22:03.000Z"
+}

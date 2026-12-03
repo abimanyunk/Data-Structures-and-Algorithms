@@ -1,0 +1,24 @@
+{
+  "frontendId": "401",
+  "title": "Binary Watch",
+  "titleSlug": "binary-watch",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2026-02-17T18:29:13+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Backtracking",
+      "slug": "backtracking"
+    },
+    {
+      "name": "Bit Manipulation",
+      "slug": "bit-manipulation"
+    }
+  ],
+  "submissionId": "1922504717",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-02-17T18:29:13.000Z"
+}

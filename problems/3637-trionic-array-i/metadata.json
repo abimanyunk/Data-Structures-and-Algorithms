@@ -1,0 +1,20 @@
+{
+  "frontendId": "3637",
+  "title": "Trionic Array I",
+  "titleSlug": "trionic-array-i",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2026-02-03T16:49:53+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    }
+  ],
+  "submissionId": "1906981686",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-02-03T16:49:52.000Z"
+}

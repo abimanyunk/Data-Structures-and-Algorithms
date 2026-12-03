@@ -1,0 +1,28 @@
+{
+  "frontendId": "873",
+  "title": "Length of Longest Fibonacci Subsequence",
+  "titleSlug": "length-of-longest-fibonacci-subsequence",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2025-02-27T18:25:17+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    }
+  ],
+  "submissionId": "1557453828",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-02-27T18:25:17.000Z"
+}

@@ -1,0 +1,20 @@
+{
+  "frontendId": "3133",
+  "title": "Minimum Array End",
+  "titleSlug": "minimum-array-end",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-11-09T11:59:51+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Bit Manipulation",
+      "slug": "bit-manipulation"
+    }
+  ],
+  "submissionId": "1447554444",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-11-09T11:59:51.000Z"
+}

@@ -1,0 +1,28 @@
+{
+  "frontendId": "2000",
+  "title": "Reverse Prefix of Word",
+  "titleSlug": "reverse-prefix-of-word",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2024-06-28T18:19:06+00:00",
+  "numSubmitted": 2,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Stack",
+      "slug": "stack"
+    }
+  ],
+  "submissionId": "1303237966",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-06-28T18:19:06.000Z"
+}

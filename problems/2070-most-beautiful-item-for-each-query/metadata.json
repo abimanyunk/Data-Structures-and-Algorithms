@@ -1,0 +1,28 @@
+{
+  "frontendId": "2070",
+  "title": "Most Beautiful Item for Each Query",
+  "titleSlug": "most-beautiful-item-for-each-query",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-11-12T16:09:54+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "submissionId": "1450741977",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-11-12T16:09:54.000Z"
+}

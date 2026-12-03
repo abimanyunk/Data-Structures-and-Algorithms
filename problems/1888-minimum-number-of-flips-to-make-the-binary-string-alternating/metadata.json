@@ -1,0 +1,28 @@
+{
+  "frontendId": "1888",
+  "title": "Minimum Number of Flips to Make the Binary String Alternating",
+  "titleSlug": "minimum-number-of-flips-to-make-the-binary-string-alternating",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2026-03-07T17:04:41+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    },
+    {
+      "name": "Sliding Window",
+      "slug": "sliding-window"
+    }
+  ],
+  "submissionId": "1941000080",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-03-07T17:04:40.000Z"
+}

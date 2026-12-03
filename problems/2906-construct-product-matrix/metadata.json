@@ -1,0 +1,28 @@
+{
+  "frontendId": "2906",
+  "title": "Construct Product Matrix",
+  "titleSlug": "construct-product-matrix",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2026-03-24T17:32:40+00:00",
+  "numSubmitted": 2,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum"
+    }
+  ],
+  "submissionId": "1958049259",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-03-24T17:32:40.000Z"
+}

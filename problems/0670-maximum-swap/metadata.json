@@ -1,0 +1,24 @@
+{
+  "frontendId": "670",
+  "title": "Maximum Swap",
+  "titleSlug": "maximum-swap",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-10-24T16:03:48+00:00",
+  "numSubmitted": 3,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    }
+  ],
+  "submissionId": "1432577840",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-10-24T16:03:48.000Z"
+}

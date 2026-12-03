@@ -1,0 +1,28 @@
+{
+  "frontendId": "1022",
+  "title": "Sum of Root To Leaf Binary Numbers",
+  "titleSlug": "sum-of-root-to-leaf-binary-numbers",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2026-02-24T17:56:35+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Tree",
+      "slug": "tree"
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree"
+    }
+  ],
+  "submissionId": "1929974024",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-02-24T17:56:34.000Z"
+}

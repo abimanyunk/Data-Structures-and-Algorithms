@@ -1,0 +1,28 @@
+{
+  "frontendId": "590",
+  "title": "N-ary Tree Postorder Traversal",
+  "titleSlug": "n-ary-tree-postorder-traversal",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2024-08-26T13:32:10+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Stack",
+      "slug": "stack"
+    },
+    {
+      "name": "Tree",
+      "slug": "tree"
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    }
+  ],
+  "submissionId": "1368987464",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-08-26T13:32:10.000Z"
+}

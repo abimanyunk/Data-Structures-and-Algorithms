@@ -1,0 +1,20 @@
+{
+  "frontendId": "2490",
+  "title": "Circular Sentence",
+  "titleSlug": "circular-sentence",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2024-11-02T17:07:56+00:00",
+  "numSubmitted": 5,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "String",
+      "slug": "string"
+    }
+  ],
+  "submissionId": "1440958131",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-11-02T17:07:56.000Z"
+}

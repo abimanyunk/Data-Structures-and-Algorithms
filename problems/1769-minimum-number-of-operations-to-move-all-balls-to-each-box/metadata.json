@@ -1,0 +1,28 @@
+{
+  "frontendId": "1769",
+  "title": "Minimum Number of Operations to Move All Balls to Each Box",
+  "titleSlug": "minimum-number-of-operations-to-move-all-balls-to-each-box",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2025-01-06T18:18:07+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum"
+    }
+  ],
+  "submissionId": "1499859409",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-01-06T18:18:07.000Z"
+}

@@ -1,0 +1,28 @@
+{
+  "frontendId": "2381",
+  "title": "Shifting Letters II",
+  "titleSlug": "shifting-letters-ii",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2025-01-05T18:22:55+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum"
+    }
+  ],
+  "submissionId": "1498798931",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-01-05T18:22:55.000Z"
+}

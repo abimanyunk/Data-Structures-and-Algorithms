@@ -1,0 +1,20 @@
+{
+  "frontendId": "2176",
+  "title": "Count Equal and Divisible Pairs in an Array",
+  "titleSlug": "count-equal-and-divisible-pairs-in-an-array",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2025-04-22T18:02:24+00:00",
+  "numSubmitted": 2,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    }
+  ],
+  "submissionId": "1614892853",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-04-22T18:02:24.000Z"
+}

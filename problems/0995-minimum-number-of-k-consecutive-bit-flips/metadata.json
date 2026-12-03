@@ -1,0 +1,40 @@
+{
+  "frontendId": "995",
+  "title": "Minimum Number of K Consecutive Bit Flips",
+  "titleSlug": "minimum-number-of-k-consecutive-bit-flips",
+  "difficulty": "HARD",
+  "lastSubmittedAt": "2024-06-24T17:05:06+00:00",
+  "numSubmitted": 7,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Bit Manipulation",
+      "slug": "bit-manipulation"
+    },
+    {
+      "name": "Queue",
+      "slug": "queue"
+    },
+    {
+      "name": "Sliding Window",
+      "slug": "sliding-window"
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum"
+    },
+    {
+      "name": "Brute-Force Search",
+      "slug": "brute-force-search"
+    }
+  ],
+  "submissionId": "1298991952",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-06-24T17:05:06.000Z"
+}

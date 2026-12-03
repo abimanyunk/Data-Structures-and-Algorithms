@@ -1,0 +1,24 @@
+{
+  "frontendId": "121",
+  "title": "Best Time to Buy and Sell Stock",
+  "titleSlug": "best-time-to-buy-and-sell-stock",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2025-12-10T09:54:42+00:00",
+  "numSubmitted": 6,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    }
+  ],
+  "submissionId": "1851895384",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-12-10T09:54:42.000Z"
+}

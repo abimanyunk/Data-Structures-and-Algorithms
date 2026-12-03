@@ -1,0 +1,32 @@
+{
+  "frontendId": "2751",
+  "title": "Robot Collisions",
+  "titleSlug": "robot-collisions",
+  "difficulty": "HARD",
+  "lastSubmittedAt": "2026-04-01T17:34:17+00:00",
+  "numSubmitted": 2,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Stack",
+      "slug": "stack"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    },
+    {
+      "name": "Simulation",
+      "slug": "simulation"
+    }
+  ],
+  "submissionId": "1966098528",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-04-01T17:34:16.000Z"
+}

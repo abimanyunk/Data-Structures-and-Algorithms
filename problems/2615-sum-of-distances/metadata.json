@@ -1,0 +1,28 @@
+{
+  "frontendId": "2615",
+  "title": "Sum of Distances",
+  "titleSlug": "sum-of-distances",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2026-04-23T17:08:03+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum"
+    }
+  ],
+  "submissionId": "1986353219",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-04-23T17:08:02.000Z"
+}

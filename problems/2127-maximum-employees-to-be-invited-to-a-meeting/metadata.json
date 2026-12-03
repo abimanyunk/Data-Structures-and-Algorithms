@@ -1,0 +1,44 @@
+{
+  "frontendId": "2127",
+  "title": "Maximum Employees to Be Invited to a Meeting",
+  "titleSlug": "maximum-employees-to-be-invited-to-a-meeting",
+  "difficulty": "HARD",
+  "lastSubmittedAt": "2025-01-26T18:48:47+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Graph Theory",
+      "slug": "graph"
+    },
+    {
+      "name": "Topological Sort",
+      "slug": "topological-sort"
+    },
+    {
+      "name": "Kosaraju's Algorithm",
+      "slug": "kosarajus-algorithm"
+    },
+    {
+      "name": "Tarjan's SCC Algorithm",
+      "slug": "tarjans-scc-algorithm"
+    }
+  ],
+  "submissionId": "1521392219",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-01-26T18:48:47.000Z"
+}

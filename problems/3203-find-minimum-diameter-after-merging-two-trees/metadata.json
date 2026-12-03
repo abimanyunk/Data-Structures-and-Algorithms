@@ -1,0 +1,32 @@
+{
+  "frontendId": "3203",
+  "title": "Find Minimum Diameter After Merging Two Trees",
+  "titleSlug": "find-minimum-diameter-after-merging-two-trees",
+  "difficulty": "HARD",
+  "lastSubmittedAt": "2024-12-24T17:11:13+00:00",
+  "numSubmitted": 2,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Tree",
+      "slug": "tree"
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search"
+    },
+    {
+      "name": "Graph Theory",
+      "slug": "graph"
+    }
+  ],
+  "submissionId": "1487346975",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-12-24T17:11:13.000Z"
+}

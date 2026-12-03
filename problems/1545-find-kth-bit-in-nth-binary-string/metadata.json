@@ -1,0 +1,28 @@
+{
+  "frontendId": "1545",
+  "title": "Find Kth Bit in Nth Binary String",
+  "titleSlug": "find-kth-bit-in-nth-binary-string",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2026-03-03T18:45:09+00:00",
+  "numSubmitted": 2,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Recursion",
+      "slug": "recursion"
+    },
+    {
+      "name": "Simulation",
+      "slug": "simulation"
+    }
+  ],
+  "submissionId": "1937054126",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-03-03T18:45:08.000Z"
+}

@@ -1,0 +1,24 @@
+{
+  "frontendId": "283",
+  "title": "Move Zeroes",
+  "titleSlug": "move-zeroes",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2024-07-01T12:45:52+00:00",
+  "numSubmitted": 2,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    }
+  ],
+  "submissionId": "1305848994",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-07-01T12:45:52.000Z"
+}

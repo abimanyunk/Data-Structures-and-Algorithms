@@ -1,0 +1,32 @@
+{
+  "frontendId": "2779",
+  "title": "Maximum Beauty of an Array After Applying Operation",
+  "titleSlug": "maximum-beauty-of-an-array-after-applying-operation",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-12-11T16:38:21+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    },
+    {
+      "name": "Sliding Window",
+      "slug": "sliding-window"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "submissionId": "1476289739",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-12-11T16:38:21.000Z"
+}

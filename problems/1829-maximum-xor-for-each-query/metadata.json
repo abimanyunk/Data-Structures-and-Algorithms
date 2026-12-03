@@ -1,0 +1,28 @@
+{
+  "frontendId": "1829",
+  "title": "Maximum XOR for Each Query",
+  "titleSlug": "maximum-xor-for-each-query",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-11-08T17:40:54+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Bit Manipulation",
+      "slug": "bit-manipulation"
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum"
+    }
+  ],
+  "submissionId": "1446944684",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-11-08T17:40:54.000Z"
+}

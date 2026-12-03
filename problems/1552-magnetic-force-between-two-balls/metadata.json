@@ -1,0 +1,28 @@
+{
+  "frontendId": "1552",
+  "title": "Magnetic Force Between Two Balls",
+  "titleSlug": "magnetic-force-between-two-balls",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-06-20T16:18:02+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "submissionId": "1294772495",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-06-20T16:18:02.000Z"
+}

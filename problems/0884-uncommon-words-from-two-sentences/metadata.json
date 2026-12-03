@@ -1,0 +1,28 @@
+{
+  "frontendId": "884",
+  "title": "Uncommon Words from Two Sentences",
+  "titleSlug": "uncommon-words-from-two-sentences",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2024-09-17T18:34:46+00:00",
+  "numSubmitted": 2,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Counting",
+      "slug": "counting"
+    }
+  ],
+  "submissionId": "1393577239",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-09-17T18:34:46.000Z"
+}

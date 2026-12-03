@@ -1,0 +1,24 @@
+{
+  "frontendId": "3375",
+  "title": "Minimum Operations to Make Array Values Equal to K",
+  "titleSlug": "minimum-operations-to-make-array-values-equal-to-k",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2025-04-09T19:02:42+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    }
+  ],
+  "submissionId": "1602017729",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-04-09T19:02:42.000Z"
+}

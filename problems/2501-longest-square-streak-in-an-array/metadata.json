@@ -1,0 +1,36 @@
+{
+  "frontendId": "2501",
+  "title": "Longest Square Streak in an Array",
+  "titleSlug": "longest-square-streak-in-an-array",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-10-28T19:55:56+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "submissionId": "1436587997",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-10-28T19:55:56.000Z"
+}

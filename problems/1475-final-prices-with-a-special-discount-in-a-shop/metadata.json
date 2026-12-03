@@ -1,0 +1,28 @@
+{
+  "frontendId": "1475",
+  "title": "Final Prices With a Special Discount in a Shop",
+  "titleSlug": "final-prices-with-a-special-discount-in-a-shop",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2024-12-18T16:48:44+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Stack",
+      "slug": "stack"
+    },
+    {
+      "name": "Monotonic Stack",
+      "slug": "monotonic-stack"
+    }
+  ],
+  "submissionId": "1482196750",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-12-18T16:48:44.000Z"
+}

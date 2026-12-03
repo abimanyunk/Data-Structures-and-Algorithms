@@ -1,0 +1,36 @@
+{
+  "frontendId": "592",
+  "title": "Fraction Addition and Subtraction",
+  "titleSlug": "fraction-addition-and-subtraction",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-08-23T17:10:45+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Simulation",
+      "slug": "simulation"
+    },
+    {
+      "name": "Euclidean Algorithm",
+      "slug": "euclidean-algorithm"
+    },
+    {
+      "name": "Greatest Common Divisor",
+      "slug": "greatest-common-divisor"
+    }
+  ],
+  "submissionId": "1365924045",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-08-23T17:10:45.000Z"
+}

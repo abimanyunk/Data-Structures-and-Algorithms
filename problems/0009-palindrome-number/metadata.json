@@ -1,0 +1,20 @@
+{
+  "frontendId": "9",
+  "title": "Palindrome Number",
+  "titleSlug": "palindrome-number",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2024-06-25T09:57:42+00:00",
+  "numSubmitted": 6,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Math",
+      "slug": "math"
+    }
+  ],
+  "submissionId": "1299686284",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-06-25T09:57:42.000Z"
+}

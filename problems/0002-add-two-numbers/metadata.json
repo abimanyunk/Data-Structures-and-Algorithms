@@ -1,0 +1,28 @@
+{
+  "frontendId": "2",
+  "title": "Add Two Numbers",
+  "titleSlug": "add-two-numbers",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2025-07-22T16:45:20+00:00",
+  "numSubmitted": 2,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Linked List",
+      "slug": "linked-list"
+    },
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Recursion",
+      "slug": "recursion"
+    }
+  ],
+  "submissionId": "1707500364",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-07-22T16:45:20.000Z"
+}

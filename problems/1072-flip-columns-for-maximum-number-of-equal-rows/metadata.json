@@ -1,0 +1,28 @@
+{
+  "frontendId": "1072",
+  "title": "Flip Columns For Maximum Number of Equal Rows",
+  "titleSlug": "flip-columns-for-maximum-number-of-equal-rows",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-11-22T13:08:03+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    }
+  ],
+  "submissionId": "1460012772",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-11-22T13:08:03.000Z"
+}

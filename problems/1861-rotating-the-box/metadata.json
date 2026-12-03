@@ -1,0 +1,28 @@
+{
+  "frontendId": "1861",
+  "title": "Rotating the Box",
+  "titleSlug": "rotating-the-box",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2026-05-06T19:09:20+00:00",
+  "numSubmitted": 2,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    }
+  ],
+  "submissionId": "1996867517",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-05-06T19:09:20.000Z"
+}

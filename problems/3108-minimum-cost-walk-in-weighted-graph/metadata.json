@@ -1,0 +1,32 @@
+{
+  "frontendId": "3108",
+  "title": "Minimum Cost Walk in Weighted Graph",
+  "titleSlug": "minimum-cost-walk-in-weighted-graph",
+  "difficulty": "HARD",
+  "lastSubmittedAt": "2025-03-20T16:43:15+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Bit Manipulation",
+      "slug": "bit-manipulation"
+    },
+    {
+      "name": "Union-Find",
+      "slug": "union-find"
+    },
+    {
+      "name": "Graph Theory",
+      "slug": "graph"
+    }
+  ],
+  "submissionId": "1580456514",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-03-20T16:43:15.000Z"
+}

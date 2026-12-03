@@ -1,0 +1,32 @@
+{
+  "frontendId": "2551",
+  "title": "Put Marbles in Bags",
+  "titleSlug": "put-marbles-in-bags",
+  "difficulty": "HARD",
+  "lastSubmittedAt": "2025-03-31T17:06:12+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    },
+    {
+      "name": "Heap (Priority Queue)",
+      "slug": "heap-priority-queue"
+    }
+  ],
+  "submissionId": "1592262227",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-03-31T17:06:12.000Z"
+}

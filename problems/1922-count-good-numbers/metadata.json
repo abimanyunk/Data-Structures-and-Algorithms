@@ -1,0 +1,24 @@
+{
+  "frontendId": "1922",
+  "title": "Count Good Numbers",
+  "titleSlug": "count-good-numbers",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2025-04-13T16:24:49+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Recursion",
+      "slug": "recursion"
+    }
+  ],
+  "submissionId": "1605776858",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-04-13T16:24:49.000Z"
+}

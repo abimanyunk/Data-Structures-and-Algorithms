@@ -1,0 +1,24 @@
+{
+  "frontendId": "2337",
+  "title": "Move Pieces to Obtain a String",
+  "titleSlug": "move-pieces-to-obtain-a-string",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-12-05T18:20:47+00:00",
+  "numSubmitted": 4,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    }
+  ],
+  "submissionId": "1471246654",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-12-05T18:20:47.000Z"
+}

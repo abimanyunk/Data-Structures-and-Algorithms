@@ -1,0 +1,24 @@
+{
+  "frontendId": "664",
+  "title": "Strange Printer",
+  "titleSlug": "strange-printer",
+  "difficulty": "HARD",
+  "lastSubmittedAt": "2024-08-21T13:36:56+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    }
+  ],
+  "submissionId": "1363511040",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-08-21T13:36:56.000Z"
+}

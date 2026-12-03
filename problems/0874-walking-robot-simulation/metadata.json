@@ -1,0 +1,28 @@
+{
+  "frontendId": "874",
+  "title": "Walking Robot Simulation",
+  "titleSlug": "walking-robot-simulation",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2026-04-13T18:05:08+00:00",
+  "numSubmitted": 3,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Simulation",
+      "slug": "simulation"
+    }
+  ],
+  "submissionId": "1977605726",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-04-13T18:05:08.000Z"
+}

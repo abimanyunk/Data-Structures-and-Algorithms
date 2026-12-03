@@ -1,0 +1,44 @@
+{
+  "frontendId": "959",
+  "title": "Regions Cut By Slashes",
+  "titleSlug": "regions-cut-by-slashes",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-08-10T16:00:52+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search"
+    },
+    {
+      "name": "Union-Find",
+      "slug": "union-find"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    },
+    {
+      "name": "Planar Graph",
+      "slug": "planar-graph"
+    }
+  ],
+  "submissionId": "1351117243",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-08-10T16:00:52.000Z"
+}

@@ -1,0 +1,28 @@
+{
+  "frontendId": "633",
+  "title": "Sum of Square Numbers",
+  "titleSlug": "sum-of-square-numbers",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-06-17T07:16:33+00:00",
+  "numSubmitted": 5,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    }
+  ],
+  "submissionId": "1290925108",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-06-17T07:16:33.000Z"
+}

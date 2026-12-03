@@ -1,0 +1,28 @@
+{
+  "frontendId": "2948",
+  "title": "Make Lexicographically Smallest Array by Swapping Elements",
+  "titleSlug": "make-lexicographically-smallest-array-by-swapping-elements",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2025-01-25T21:59:16+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Union-Find",
+      "slug": "union-find"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "submissionId": "1520449164",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-01-25T21:59:16.000Z"
+}

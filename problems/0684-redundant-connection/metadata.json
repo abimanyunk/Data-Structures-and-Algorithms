@@ -1,0 +1,32 @@
+{
+  "frontendId": "684",
+  "title": "Redundant Connection",
+  "titleSlug": "redundant-connection",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2025-01-29T16:37:44+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search"
+    },
+    {
+      "name": "Union-Find",
+      "slug": "union-find"
+    },
+    {
+      "name": "Graph Theory",
+      "slug": "graph"
+    }
+  ],
+  "submissionId": "1524531733",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-01-29T16:37:44.000Z"
+}

@@ -1,0 +1,28 @@
+{
+  "frontendId": "1509",
+  "title": "Minimum Difference Between Largest and Smallest Value in Three Moves",
+  "titleSlug": "minimum-difference-between-largest-and-smallest-value-in-three-moves",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-07-03T10:00:02+00:00",
+  "numSubmitted": 2,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "submissionId": "1308092869",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-07-03T10:00:02.000Z"
+}

@@ -1,0 +1,32 @@
+{
+  "frontendId": "94",
+  "title": "Binary Tree Inorder Traversal",
+  "titleSlug": "binary-tree-inorder-traversal",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2025-07-31T04:06:43+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Stack",
+      "slug": "stack"
+    },
+    {
+      "name": "Tree",
+      "slug": "tree"
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree"
+    }
+  ],
+  "submissionId": "1717830937",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-07-31T04:06:43.000Z"
+}

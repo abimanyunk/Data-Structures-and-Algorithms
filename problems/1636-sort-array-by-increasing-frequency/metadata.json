@@ -1,0 +1,28 @@
+{
+  "frontendId": "1636",
+  "title": "Sort Array by Increasing Frequency",
+  "titleSlug": "sort-array-by-increasing-frequency",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2024-07-23T09:02:50+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "submissionId": "1330460479",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-07-23T09:02:50.000Z"
+}

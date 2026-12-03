@@ -1,0 +1,32 @@
+{
+  "frontendId": "3013",
+  "title": "Divide an Array Into Subarrays With Minimum Cost II",
+  "titleSlug": "divide-an-array-into-subarrays-with-minimum-cost-ii",
+  "difficulty": "HARD",
+  "lastSubmittedAt": "2026-02-02T17:50:32+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Sliding Window",
+      "slug": "sliding-window"
+    },
+    {
+      "name": "Heap (Priority Queue)",
+      "slug": "heap-priority-queue"
+    }
+  ],
+  "submissionId": "1905803310",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-02-02T17:50:32.000Z"
+}

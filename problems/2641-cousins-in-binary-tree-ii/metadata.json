@@ -1,0 +1,36 @@
+{
+  "frontendId": "2641",
+  "title": "Cousins in Binary Tree II",
+  "titleSlug": "cousins-in-binary-tree-ii",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2025-01-01T08:21:40+00:00",
+  "numSubmitted": 4,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Tree",
+      "slug": "tree"
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search"
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree"
+    }
+  ],
+  "submissionId": "1493921904",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-01-01T08:21:40.000Z"
+}

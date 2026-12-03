@@ -1,0 +1,28 @@
+{
+  "frontendId": "2975",
+  "title": "Maximum Square Area by Removing Fences From a Field",
+  "titleSlug": "maximum-square-area-by-removing-fences-from-a-field",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2026-01-16T18:06:43+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Enumeration",
+      "slug": "enumeration"
+    }
+  ],
+  "submissionId": "1887087014",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-01-16T18:06:42.000Z"
+}

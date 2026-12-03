@@ -1,0 +1,28 @@
+{
+  "frontendId": "1594",
+  "title": "Maximum Non Negative Product in a Matrix",
+  "titleSlug": "maximum-non-negative-product-in-a-matrix",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2026-03-23T17:11:33+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    }
+  ],
+  "submissionId": "1956953478",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-03-23T17:11:32.000Z"
+}

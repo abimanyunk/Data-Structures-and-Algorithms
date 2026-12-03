@@ -1,0 +1,36 @@
+{
+  "frontendId": "2981",
+  "title": "Find Longest Special Substring That Occurs Thrice I",
+  "titleSlug": "find-longest-special-substring-that-occurs-thrice-i",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-12-10T13:09:07+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    },
+    {
+      "name": "Sliding Window",
+      "slug": "sliding-window"
+    },
+    {
+      "name": "Counting",
+      "slug": "counting"
+    }
+  ],
+  "submissionId": "1475252132",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-12-10T13:09:07.000Z"
+}

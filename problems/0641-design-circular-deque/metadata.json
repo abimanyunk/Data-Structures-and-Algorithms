@@ -1,0 +1,32 @@
+{
+  "frontendId": "641",
+  "title": "Design Circular Deque",
+  "titleSlug": "design-circular-deque",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-10-04T04:18:19+00:00",
+  "numSubmitted": 4,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Linked List",
+      "slug": "linked-list"
+    },
+    {
+      "name": "Design",
+      "slug": "design"
+    },
+    {
+      "name": "Queue",
+      "slug": "queue"
+    }
+  ],
+  "submissionId": "1411160641",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-10-04T04:18:19.000Z"
+}

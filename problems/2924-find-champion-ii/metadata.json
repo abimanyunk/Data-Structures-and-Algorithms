@@ -1,0 +1,20 @@
+{
+  "frontendId": "2924",
+  "title": "Find Champion II",
+  "titleSlug": "find-champion-ii",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-11-26T13:40:19+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Graph Theory",
+      "slug": "graph"
+    }
+  ],
+  "submissionId": "1463355679",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-11-26T13:40:19.000Z"
+}

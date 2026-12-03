@@ -1,0 +1,32 @@
+{
+  "frontendId": "2976",
+  "title": "Minimum Cost to Convert String I",
+  "titleSlug": "minimum-cost-to-convert-string-i",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2026-04-08T05:07:26+00:00",
+  "numSubmitted": 4,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Graph Theory",
+      "slug": "graph"
+    },
+    {
+      "name": "Shortest Path",
+      "slug": "shortest-path"
+    }
+  ],
+  "submissionId": "1972225561",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-04-08T05:07:26.000Z"
+}

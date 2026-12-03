@@ -1,0 +1,20 @@
+{
+  "frontendId": "1800",
+  "title": "Maximum Ascending Subarray Sum",
+  "titleSlug": "maximum-ascending-subarray-sum",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2025-02-04T17:53:32+00:00",
+  "numSubmitted": 3,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    }
+  ],
+  "submissionId": "1531362504",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-02-04T17:53:32.000Z"
+}

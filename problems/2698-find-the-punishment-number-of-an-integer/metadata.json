@@ -1,0 +1,24 @@
+{
+  "frontendId": "2698",
+  "title": "Find the Punishment Number of an Integer",
+  "titleSlug": "find-the-punishment-number-of-an-integer",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2025-02-15T17:32:14+00:00",
+  "numSubmitted": 2,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Backtracking",
+      "slug": "backtracking"
+    }
+  ],
+  "submissionId": "1544172884",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-02-15T17:32:14.000Z"
+}

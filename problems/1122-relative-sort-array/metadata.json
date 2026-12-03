@@ -1,0 +1,40 @@
+{
+  "frontendId": "1122",
+  "title": "Relative Sort Array",
+  "titleSlug": "relative-sort-array",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2024-06-11T11:41:06+00:00",
+  "numSubmitted": 4,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    },
+    {
+      "name": "Counting Sort",
+      "slug": "counting-sort"
+    },
+    {
+      "name": "Quicksort",
+      "slug": "quicksort"
+    },
+    {
+      "name": "Bubble Sort",
+      "slug": "bubble-sort"
+    }
+  ],
+  "submissionId": "1284838908",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-06-11T11:41:06.000Z"
+}

@@ -1,0 +1,32 @@
+{
+  "frontendId": "1894",
+  "title": "Find the Student that Will Replace the Chalk",
+  "titleSlug": "find-the-student-that-will-replace-the-chalk",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-09-02T16:49:14+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    },
+    {
+      "name": "Simulation",
+      "slug": "simulation"
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum"
+    }
+  ],
+  "submissionId": "1376730870",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-09-02T16:49:14.000Z"
+}

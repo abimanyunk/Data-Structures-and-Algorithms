@@ -1,0 +1,48 @@
+{
+  "frontendId": "865",
+  "title": "Smallest Subtree with all the Deepest Nodes",
+  "titleSlug": "smallest-subtree-with-all-the-deepest-nodes",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2026-01-09T18:28:45+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Tree",
+      "slug": "tree"
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search"
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree"
+    },
+    {
+      "name": "Binary Lifting",
+      "slug": "binary-lifting"
+    },
+    {
+      "name": "Lowest Common Ancestor",
+      "slug": "lowest-common-ancestor"
+    },
+    {
+      "name": "DP on Trees",
+      "slug": "dp-on-trees"
+    }
+  ],
+  "submissionId": "1880071453",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-01-09T18:28:45.000Z"
+}

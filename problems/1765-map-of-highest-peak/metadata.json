@@ -1,0 +1,28 @@
+{
+  "frontendId": "1765",
+  "title": "Map of Highest Peak",
+  "titleSlug": "map-of-highest-peak",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2025-01-22T16:44:21+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    }
+  ],
+  "submissionId": "1517063171",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-01-22T16:44:21.000Z"
+}

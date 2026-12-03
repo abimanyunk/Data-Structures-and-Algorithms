@@ -1,0 +1,20 @@
+{
+  "frontendId": "1848",
+  "title": "Minimum Distance to the Target Element",
+  "titleSlug": "minimum-distance-to-the-target-element",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2026-04-13T18:06:42+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    }
+  ],
+  "submissionId": "1977607493",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-04-13T18:06:42.000Z"
+}

@@ -1,0 +1,36 @@
+{
+  "frontendId": "2182",
+  "title": "Construct String With Repeat Limit",
+  "titleSlug": "construct-string-with-repeat-limit",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-12-17T16:53:51+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "Heap (Priority Queue)",
+      "slug": "heap-priority-queue"
+    },
+    {
+      "name": "Counting",
+      "slug": "counting"
+    }
+  ],
+  "submissionId": "1481295145",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-12-17T16:53:51.000Z"
+}

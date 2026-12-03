@@ -1,0 +1,28 @@
+{
+  "frontendId": "1339",
+  "title": "Maximum Product of Splitted Binary Tree",
+  "titleSlug": "maximum-product-of-splitted-binary-tree",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2026-01-07T17:17:40+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Tree",
+      "slug": "tree"
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree"
+    }
+  ],
+  "submissionId": "1877876506",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-01-07T17:17:39.000Z"
+}

@@ -1,0 +1,24 @@
+{
+  "frontendId": "3169",
+  "title": "Count Days Without Meetings",
+  "titleSlug": "count-days-without-meetings",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2025-03-24T19:20:37+00:00",
+  "numSubmitted": 2,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "submissionId": "1584810397",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-03-24T19:20:37.000Z"
+}

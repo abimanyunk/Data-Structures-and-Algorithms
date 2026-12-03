@@ -1,0 +1,28 @@
+{
+  "frontendId": "3047",
+  "title": "Find the Largest Area of Square Inside Two Rectangles",
+  "titleSlug": "find-the-largest-area-of-square-inside-two-rectangles",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2026-01-17T17:01:50+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Geometry",
+      "slug": "geometry"
+    }
+  ],
+  "submissionId": "1888046505",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-01-17T17:01:50.000Z"
+}

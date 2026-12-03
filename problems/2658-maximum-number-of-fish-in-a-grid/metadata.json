@@ -1,0 +1,36 @@
+{
+  "frontendId": "2658",
+  "title": "Maximum Number of Fish in a Grid",
+  "titleSlug": "maximum-number-of-fish-in-a-grid",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2025-01-28T17:16:38+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search"
+    },
+    {
+      "name": "Union-Find",
+      "slug": "union-find"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    }
+  ],
+  "submissionId": "1523501433",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-01-28T17:16:38.000Z"
+}

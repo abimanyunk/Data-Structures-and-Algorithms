@@ -1,0 +1,32 @@
+{
+  "frontendId": "2416",
+  "title": "Sum of Prefix Scores of Strings",
+  "titleSlug": "sum-of-prefix-scores-of-strings",
+  "difficulty": "HARD",
+  "lastSubmittedAt": "2024-09-25T16:53:04+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Trie",
+      "slug": "trie"
+    },
+    {
+      "name": "Counting",
+      "slug": "counting"
+    }
+  ],
+  "submissionId": "1402061370",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-09-25T16:53:04.000Z"
+}

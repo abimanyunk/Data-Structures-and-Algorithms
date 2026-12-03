@@ -1,0 +1,28 @@
+{
+  "frontendId": "1190",
+  "title": "Reverse Substrings Between Each Pair of Parentheses",
+  "titleSlug": "reverse-substrings-between-each-pair-of-parentheses",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-07-11T17:54:54+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Stack",
+      "slug": "stack"
+    },
+    {
+      "name": "Bracket Sequences",
+      "slug": "bracket-sequences"
+    }
+  ],
+  "submissionId": "1317867317",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-07-11T17:54:54.000Z"
+}

@@ -1,0 +1,32 @@
+{
+  "frontendId": "962",
+  "title": "Maximum Width Ramp",
+  "titleSlug": "maximum-width-ramp",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-10-10T13:00:51+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "Stack",
+      "slug": "stack"
+    },
+    {
+      "name": "Monotonic Stack",
+      "slug": "monotonic-stack"
+    }
+  ],
+  "submissionId": "1418035457",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-10-10T13:00:51.000Z"
+}

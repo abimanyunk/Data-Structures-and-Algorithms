@@ -1,0 +1,20 @@
+{
+  "frontendId": "3105",
+  "title": "Longest Strictly Increasing or Strictly Decreasing Subarray",
+  "titleSlug": "longest-strictly-increasing-or-strictly-decreasing-subarray",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2025-02-03T17:09:53+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    }
+  ],
+  "submissionId": "1530044288",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-02-03T17:09:53.000Z"
+}

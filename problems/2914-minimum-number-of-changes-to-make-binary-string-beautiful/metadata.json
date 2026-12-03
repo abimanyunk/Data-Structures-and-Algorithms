@@ -1,0 +1,20 @@
+{
+  "frontendId": "2914",
+  "title": "Minimum Number of Changes to Make Binary String Beautiful",
+  "titleSlug": "minimum-number-of-changes-to-make-binary-string-beautiful",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-12-04T04:19:33+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "String",
+      "slug": "string"
+    }
+  ],
+  "submissionId": "1469813341",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-12-04T04:19:33.000Z"
+}

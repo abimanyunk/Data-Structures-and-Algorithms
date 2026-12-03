@@ -1,0 +1,28 @@
+{
+  "frontendId": "2017",
+  "title": "Grid Game",
+  "titleSlug": "grid-game",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2025-01-21T16:39:34+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum"
+    }
+  ],
+  "submissionId": "1515943268",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-01-21T16:39:34.000Z"
+}

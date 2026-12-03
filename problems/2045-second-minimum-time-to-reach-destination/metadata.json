@@ -1,0 +1,36 @@
+{
+  "frontendId": "2045",
+  "title": "Second Minimum Time to Reach Destination",
+  "titleSlug": "second-minimum-time-to-reach-destination",
+  "difficulty": "HARD",
+  "lastSubmittedAt": "2024-07-28T16:59:36+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search"
+    },
+    {
+      "name": "Graph Theory",
+      "slug": "graph"
+    },
+    {
+      "name": "Shortest Path",
+      "slug": "shortest-path"
+    },
+    {
+      "name": "Dijkstra's Algorithm",
+      "slug": "dijkstra"
+    },
+    {
+      "name": "K Shortest Path",
+      "slug": "k-shortest-path"
+    }
+  ],
+  "submissionId": "1336451979",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-07-28T16:59:36.000Z"
+}

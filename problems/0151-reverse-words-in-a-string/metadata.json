@@ -1,0 +1,24 @@
+{
+  "frontendId": "151",
+  "title": "Reverse Words in a String",
+  "titleSlug": "reverse-words-in-a-string",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-06-30T11:32:44+00:00",
+  "numSubmitted": 2,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    }
+  ],
+  "submissionId": "1304763960",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-06-30T11:32:44.000Z"
+}

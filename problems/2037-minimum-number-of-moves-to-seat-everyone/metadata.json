@@ -1,0 +1,32 @@
+{
+  "frontendId": "2037",
+  "title": "Minimum Number of Moves to Seat Everyone",
+  "titleSlug": "minimum-number-of-moves-to-seat-everyone",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2024-06-13T13:12:08+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    },
+    {
+      "name": "Counting Sort",
+      "slug": "counting-sort"
+    }
+  ],
+  "submissionId": "1287066450",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-06-13T13:12:08.000Z"
+}

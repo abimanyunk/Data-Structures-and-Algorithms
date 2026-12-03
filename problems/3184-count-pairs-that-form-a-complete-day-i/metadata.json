@@ -1,0 +1,28 @@
+{
+  "frontendId": "3184",
+  "title": "Count Pairs That Form a Complete Day I",
+  "titleSlug": "count-pairs-that-form-a-complete-day-i",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2024-06-16T03:26:38+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Counting",
+      "slug": "counting"
+    }
+  ],
+  "submissionId": "1289680133",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-06-16T03:26:38.000Z"
+}

@@ -1,0 +1,20 @@
+{
+  "frontendId": "1780",
+  "title": "Check if Number is a Sum of Powers of Three",
+  "titleSlug": "check-if-number-is-a-sum-of-powers-of-three",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2025-03-04T16:21:43+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Math",
+      "slug": "math"
+    }
+  ],
+  "submissionId": "1562750400",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-03-04T16:21:42.000Z"
+}

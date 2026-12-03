@@ -1,0 +1,36 @@
+{
+  "frontendId": "3666",
+  "title": "Minimum Operations to Equalize Binary String",
+  "titleSlug": "minimum-operations-to-equalize-binary-string",
+  "difficulty": "HARD",
+  "lastSubmittedAt": "2026-02-27T16:23:30+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search"
+    },
+    {
+      "name": "Union-Find",
+      "slug": "union-find"
+    },
+    {
+      "name": "Ordered Set",
+      "slug": "ordered-set"
+    }
+  ],
+  "submissionId": "1932936585",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-02-27T16:23:30.000Z"
+}

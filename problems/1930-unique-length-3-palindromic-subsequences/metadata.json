@@ -1,0 +1,32 @@
+{
+  "frontendId": "1930",
+  "title": "Unique Length-3 Palindromic Subsequences",
+  "titleSlug": "unique-length-3-palindromic-subsequences",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2025-01-04T17:14:04+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Bit Manipulation",
+      "slug": "bit-manipulation"
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum"
+    }
+  ],
+  "submissionId": "1497631920",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-01-04T17:14:04.000Z"
+}

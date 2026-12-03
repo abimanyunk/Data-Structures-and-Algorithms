@@ -1,0 +1,28 @@
+{
+  "frontendId": "3011",
+  "title": "Find if Array Can Be Sorted",
+  "titleSlug": "find-if-array-can-be-sorted",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-11-06T13:15:39+00:00",
+  "numSubmitted": 2,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Bit Manipulation",
+      "slug": "bit-manipulation"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "submissionId": "1444795991",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-11-06T13:15:39.000Z"
+}

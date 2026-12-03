@@ -1,0 +1,28 @@
+{
+  "frontendId": "3650",
+  "title": "Minimum Cost Path with Edge Reversals",
+  "titleSlug": "minimum-cost-path-with-edge-reversals",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2026-01-27T17:16:53+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Graph Theory",
+      "slug": "graph"
+    },
+    {
+      "name": "Heap (Priority Queue)",
+      "slug": "heap-priority-queue"
+    },
+    {
+      "name": "Shortest Path",
+      "slug": "shortest-path"
+    }
+  ],
+  "submissionId": "1898896613",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-01-27T17:16:52.000Z"
+}

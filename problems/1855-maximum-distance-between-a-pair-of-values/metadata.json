@@ -1,0 +1,28 @@
+{
+  "frontendId": "1855",
+  "title": "Maximum Distance Between a Pair of Values",
+  "titleSlug": "maximum-distance-between-a-pair-of-values",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2026-04-19T16:56:22+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    }
+  ],
+  "submissionId": "1982849979",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-04-19T16:56:22.000Z"
+}

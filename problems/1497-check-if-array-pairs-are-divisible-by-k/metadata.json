@@ -1,0 +1,28 @@
+{
+  "frontendId": "1497",
+  "title": "Check If Array Pairs Are Divisible by k",
+  "titleSlug": "check-if-array-pairs-are-divisible-by-k",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-10-01T19:58:50+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Counting",
+      "slug": "counting"
+    }
+  ],
+  "submissionId": "1408624972",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-10-01T19:58:50.000Z"
+}

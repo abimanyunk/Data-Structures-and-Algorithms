@@ -1,0 +1,24 @@
+{
+  "frontendId": "1652",
+  "title": "Defuse the Bomb",
+  "titleSlug": "defuse-the-bomb",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2024-11-18T16:26:09+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Sliding Window",
+      "slug": "sliding-window"
+    }
+  ],
+  "submissionId": "1456387950",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-11-18T16:26:09.000Z"
+}

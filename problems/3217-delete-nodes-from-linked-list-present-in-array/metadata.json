@@ -1,0 +1,28 @@
+{
+  "frontendId": "3217",
+  "title": "Delete Nodes From Linked List Present in Array",
+  "titleSlug": "delete-nodes-from-linked-list-present-in-array",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-09-06T16:50:55+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Linked List",
+      "slug": "linked-list"
+    }
+  ],
+  "submissionId": "1381276411",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-09-06T16:50:55.000Z"
+}

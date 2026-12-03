@@ -1,0 +1,40 @@
+{
+  "frontendId": "2115",
+  "title": "Find All Possible Recipes from Given Supplies",
+  "titleSlug": "find-all-possible-recipes-from-given-supplies",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2025-03-21T17:07:10+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Graph Theory",
+      "slug": "graph"
+    },
+    {
+      "name": "Topological Sort",
+      "slug": "topological-sort"
+    },
+    {
+      "name": "Directed Acyclic Graph",
+      "slug": "directed-acyclic-graph"
+    }
+  ],
+  "submissionId": "1581539026",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-03-21T17:07:10.000Z"
+}

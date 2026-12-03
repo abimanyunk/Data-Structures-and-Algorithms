@@ -1,0 +1,20 @@
+{
+  "frontendId": "1752",
+  "title": "Check if Array Is Sorted and Rotated",
+  "titleSlug": "check-if-array-is-sorted-and-rotated",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2025-02-02T17:14:00+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    }
+  ],
+  "submissionId": "1528871167",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-02-02T17:14:00.000Z"
+}

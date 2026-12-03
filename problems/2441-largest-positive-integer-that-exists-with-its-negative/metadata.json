@@ -1,0 +1,32 @@
+{
+  "frontendId": "2441",
+  "title": "Largest Positive Integer That Exists With Its Negative",
+  "titleSlug": "largest-positive-integer-that-exists-with-its-negative",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2024-06-30T17:27:46+00:00",
+  "numSubmitted": 3,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "submissionId": "1305037173",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-06-30T17:27:46.000Z"
+}

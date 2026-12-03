@@ -1,0 +1,36 @@
+{
+  "frontendId": "1574",
+  "title": "Shortest Subarray to be Removed to Make Array Sorted",
+  "titleSlug": "shortest-subarray-to-be-removed-to-make-array-sorted",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-11-15T13:20:46+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    },
+    {
+      "name": "Stack",
+      "slug": "stack"
+    },
+    {
+      "name": "Monotonic Stack",
+      "slug": "monotonic-stack"
+    }
+  ],
+  "submissionId": "1453509768",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-11-15T13:20:46.000Z"
+}

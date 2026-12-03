@@ -1,8 +1,8 @@
-# Data Structures & Algorithms in Java
+# Data Structures & Algorithms
 
 **Learning in Public · One Problem at a Time**
 
-![Language](https://img.shields.io/badge/Language-Java-b07219)
+![Languages](https://img.shields.io/badge/Languages-Java%20%2F%20JavaScript-b07219)
 ![Platform](https://img.shields.io/badge/Platform-LeetCode-orange)
 ![Focus](https://img.shields.io/badge/Focus-Problem%20Solving-blue)
 
@@ -18,7 +18,7 @@ My focus is understanding patterns rather than memorizing solutions, exploring b
 |---:|---:|---:|---:|
 | 0 | 0 | 0 | 0 |
 
-These counts represent verified solutions in this repository, not lifetime practice. See [Progress tracker](PROGRESS.md).
+These counts track finished tutorials. The submission archive contains 478 accepted originals (474 Java and 4 JavaScript), with their export metadata and [SHA-256 checksums](archive/submissions.json). See the [progress tracker](PROGRESS.md) for verification details.
 
 ## Learning roadmap
 
@@ -34,7 +34,7 @@ The [roadmap](ROADMAP.md) covers 17 topics from arrays and hashing to graphs, dy
 | [Problem template](templates/problem.md) | Standard solution documentation |
 | [Weekly review](templates/weekly-review.md) | Learning reflection and LinkedIn draft |
 
-Solutions will be organized by primary pattern, using paths such as `02-hashing/0001-two-sum/` (illustrative path, not a completed solution). Each problem will include a README and Java implementation(s). Topic directories will be created as actual solutions are documented.
+Browse [problems by LeetCode number](problems/). Each imported problem has an `original/` directory and a `metadata.json` file. A finished guide adds a README, educational implementations where applicable, and tests.
 
 ## Problem-solving methodology
 

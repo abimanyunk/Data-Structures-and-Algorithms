@@ -1,0 +1,32 @@
+{
+  "frontendId": "416",
+  "title": "Partition Equal Subset Sum",
+  "titleSlug": "partition-equal-subset-sum",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2025-04-07T18:11:48+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    },
+    {
+      "name": "Knapsack Problem",
+      "slug": "knapsack-problem"
+    },
+    {
+      "name": "0-1 Knapsack",
+      "slug": "0-1-knapsack"
+    }
+  ],
+  "submissionId": "1599850145",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-04-07T18:11:47.000Z"
+}

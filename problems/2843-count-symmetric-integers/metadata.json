@@ -1,0 +1,24 @@
+{
+  "frontendId": "2843",
+  "title": "  Count Symmetric Integers",
+  "titleSlug": "count-symmetric-integers",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2025-04-11T18:05:29+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Enumeration",
+      "slug": "enumeration"
+    }
+  ],
+  "submissionId": "1603899130",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-04-11T18:05:29.000Z"
+}

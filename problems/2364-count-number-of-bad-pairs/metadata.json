@@ -1,0 +1,32 @@
+{
+  "frontendId": "2364",
+  "title": "Count Number of Bad Pairs",
+  "titleSlug": "count-number-of-bad-pairs",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2025-02-09T18:50:27+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Counting",
+      "slug": "counting"
+    }
+  ],
+  "submissionId": "1537316951",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-02-09T18:50:27.000Z"
+}

@@ -1,0 +1,28 @@
+{
+  "frontendId": "3152",
+  "title": "Special Array II",
+  "titleSlug": "special-array-ii",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-12-09T11:13:02+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum"
+    }
+  ],
+  "submissionId": "1474268961",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-12-09T11:13:02.000Z"
+}

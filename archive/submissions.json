@@ -1,0 +1,3348 @@
+[
+  {
+    "id": "1",
+    "slug": "two-sum",
+    "original": "problems/0001-two-sum/original/Solution.java",
+    "metadata": "problems/0001-two-sum/metadata.json",
+    "sha256": "556ece42d0968a50105d3596492b86f130475068f6fd347114ed5bbf454ba247"
+  },
+  {
+    "id": "2",
+    "slug": "add-two-numbers",
+    "original": "problems/0002-add-two-numbers/original/Solution.java",
+    "metadata": "problems/0002-add-two-numbers/metadata.json",
+    "sha256": "a291f15eaf7aa25575e8c1d919c7541c4e991a276ef62868442685fdd098aced"
+  },
+  {
+    "id": "9",
+    "slug": "palindrome-number",
+    "original": "problems/0009-palindrome-number/original/Solution.java",
+    "metadata": "problems/0009-palindrome-number/metadata.json",
+    "sha256": "fd39c7ba6d6eb4373159fc5cdfe404efa991ada378f7bd3ead9724f993d30148"
+  },
+  {
+    "id": "11",
+    "slug": "container-with-most-water",
+    "original": "problems/0011-container-with-most-water/original/Solution.java",
+    "metadata": "problems/0011-container-with-most-water/metadata.json",
+    "sha256": "5eeabbd0633476a86568c89e6e7f1b01008ab2c63781fd3b897ff12e77e12608"
+  },
+  {
+    "id": "15",
+    "slug": "3sum",
+    "original": "problems/0015-3sum/original/Solution.java",
+    "metadata": "problems/0015-3sum/metadata.json",
+    "sha256": "b3434b47c16a10fbfd9a239ef20b8fed05fa29ef58aea02ce31a4b2254e121a1"
+  },
+  {
+    "id": "19",
+    "slug": "remove-nth-node-from-end-of-list",
+    "original": "problems/0019-remove-nth-node-from-end-of-list/original/Solution.java",
+    "metadata": "problems/0019-remove-nth-node-from-end-of-list/metadata.json",
+    "sha256": "bca14eb6ece5875cd50dd1bd0a7bfb19eab7a46c23b7b6811ad981f9dafa2abc"
+  },
+  {
+    "id": "21",
+    "slug": "merge-two-sorted-lists",
+    "original": "problems/0021-merge-two-sorted-lists/original/Solution.java",
+    "metadata": "problems/0021-merge-two-sorted-lists/metadata.json",
+    "sha256": "4ff410352e55bc381c0153ca058cda60b1c85ca2992a77972781f3078caad061"
+  },
+  {
+    "id": "23",
+    "slug": "merge-k-sorted-lists",
+    "original": "problems/0023-merge-k-sorted-lists/original/Solution.java",
+    "metadata": "problems/0023-merge-k-sorted-lists/metadata.json",
+    "sha256": "b9d98f20afdcea639564d4524b5deffb0cf1fc28eadd3febbc0d138ed852d1af"
+  },
+  {
+    "id": "26",
+    "slug": "remove-duplicates-from-sorted-array",
+    "original": "problems/0026-remove-duplicates-from-sorted-array/original/Solution.java",
+    "metadata": "problems/0026-remove-duplicates-from-sorted-array/metadata.json",
+    "sha256": "6b15b210d944ac91c75ca32c8df6b9946c1340f3713c5e237c0f8a76e49e8a2c"
+  },
+  {
+    "id": "27",
+    "slug": "remove-element",
+    "original": "problems/0027-remove-element/original/Solution.java",
+    "metadata": "problems/0027-remove-element/metadata.json",
+    "sha256": "56173088506aa31919bbbb483b28ff42f02a911a919e7cee262f3d0770fa3df4"
+  },
+  {
+    "id": "38",
+    "slug": "count-and-say",
+    "original": "problems/0038-count-and-say/original/Solution.java",
+    "metadata": "problems/0038-count-and-say/metadata.json",
+    "sha256": "026d58b56a70300fa02c24b0704f76fdbc073f230aeb8abaf626856f2922c957"
+  },
+  {
+    "id": "40",
+    "slug": "combination-sum-ii",
+    "original": "problems/0040-combination-sum-ii/original/Solution.java",
+    "metadata": "problems/0040-combination-sum-ii/metadata.json",
+    "sha256": "9529791e6808c7b8f0c3aa9389d1291dcb9a039b451cc6a146cdf38e9b130958"
+  },
+  {
+    "id": "48",
+    "slug": "rotate-image",
+    "original": "problems/0048-rotate-image/original/Solution.java",
+    "metadata": "problems/0048-rotate-image/metadata.json",
+    "sha256": "8c917aebd3e2f2f20a15b9c98dd2eca48213b602bde90b8df8c39363112d554b"
+  },
+  {
+    "id": "61",
+    "slug": "rotate-list",
+    "original": "problems/0061-rotate-list/original/Solution.java",
+    "metadata": "problems/0061-rotate-list/metadata.json",
+    "sha256": "e0f9ff00016484f947f5facf40d199b7cc0e2cf78e8d77c59bd150e9ceaf2a01"
+  },
+  {
+    "id": "66",
+    "slug": "plus-one",
+    "original": "problems/0066-plus-one/original/Solution.java",
+    "metadata": "problems/0066-plus-one/metadata.json",
+    "sha256": "b0a6d1e2b1bbcfb92e606085b5efa8cceb814aee1002e64f5d49518bdd81c1ef"
+  },
+  {
+    "id": "67",
+    "slug": "add-binary",
+    "original": "problems/0067-add-binary/original/Solution.java",
+    "metadata": "problems/0067-add-binary/metadata.json",
+    "sha256": "a004588965b5dff01be7d1e3c3285d9aed70f8550645a89c2af898dc2061bbe1"
+  },
+  {
+    "id": "73",
+    "slug": "set-matrix-zeroes",
+    "original": "problems/0073-set-matrix-zeroes/original/Solution.java",
+    "metadata": "problems/0073-set-matrix-zeroes/metadata.json",
+    "sha256": "a93642500bef9fd0ffc893c78285646f623b172ab2666a8f12f25fe273b03c43"
+  },
+  {
+    "id": "75",
+    "slug": "sort-colors",
+    "original": "problems/0075-sort-colors/original/Solution.java",
+    "metadata": "problems/0075-sort-colors/metadata.json",
+    "sha256": "ea6e0e55951e36ab72e57778c942462d876dc20d7173abb591a71e871ffe6775"
+  },
+  {
+    "id": "80",
+    "slug": "remove-duplicates-from-sorted-array-ii",
+    "original": "problems/0080-remove-duplicates-from-sorted-array-ii/original/Solution.java",
+    "metadata": "problems/0080-remove-duplicates-from-sorted-array-ii/metadata.json",
+    "sha256": "e3dfb2467ed222398919d5bb45b8c57ba676c73d5938d7c50ef68cb98db0432f"
+  },
+  {
+    "id": "83",
+    "slug": "remove-duplicates-from-sorted-list",
+    "original": "problems/0083-remove-duplicates-from-sorted-list/original/Solution.java",
+    "metadata": "problems/0083-remove-duplicates-from-sorted-list/metadata.json",
+    "sha256": "8e4f3fec1d1dc4816016884502e03faaaa0a711156c338548cd930a509458437"
+  },
+  {
+    "id": "85",
+    "slug": "maximal-rectangle",
+    "original": "problems/0085-maximal-rectangle/original/Solution.java",
+    "metadata": "problems/0085-maximal-rectangle/metadata.json",
+    "sha256": "0769d4931200914f828aebafbabf199537bbebd6d2fbdf54ca40c579d91b9360"
+  },
+  {
+    "id": "88",
+    "slug": "merge-sorted-array",
+    "original": "problems/0088-merge-sorted-array/original/Solution.java",
+    "metadata": "problems/0088-merge-sorted-array/metadata.json",
+    "sha256": "23b14ac52a7148f94d976baadbff44cb381a5e6750965936a59b572d2eafa30f"
+  },
+  {
+    "id": "94",
+    "slug": "binary-tree-inorder-traversal",
+    "original": "problems/0094-binary-tree-inorder-traversal/original/Solution.java",
+    "metadata": "problems/0094-binary-tree-inorder-traversal/metadata.json",
+    "sha256": "78e9cf8fc0cfaf707fe9810df86caa83e0dc62429722eaaa2bf5d31d83412a13"
+  },
+  {
+    "id": "110",
+    "slug": "balanced-binary-tree",
+    "original": "problems/0110-balanced-binary-tree/original/Solution.java",
+    "metadata": "problems/0110-balanced-binary-tree/metadata.json",
+    "sha256": "45ce0176be41c07b9ece00609c997551692b7d51b64fd51fa0b8b18aa673317d"
+  },
+  {
+    "id": "118",
+    "slug": "pascals-triangle",
+    "original": "problems/0118-pascals-triangle/original/Solution.java",
+    "metadata": "problems/0118-pascals-triangle/metadata.json",
+    "sha256": "7d91aca4fe8410109c0714196c00ada689c527f784b9032623faa3327f67e059"
+  },
+  {
+    "id": "121",
+    "slug": "best-time-to-buy-and-sell-stock",
+    "original": "problems/0121-best-time-to-buy-and-sell-stock/original/Solution.java",
+    "metadata": "problems/0121-best-time-to-buy-and-sell-stock/metadata.json",
+    "sha256": "e2b83cb16a27ed808d19453b5ed345058863252c7e735b39a2be8f5b77d63fea"
+  },
+  {
+    "id": "145",
+    "slug": "binary-tree-postorder-traversal",
+    "original": "problems/0145-binary-tree-postorder-traversal/original/Solution.java",
+    "metadata": "problems/0145-binary-tree-postorder-traversal/metadata.json",
+    "sha256": "a2252d9716bcc53626baf96cabfe515cda7ee8bf8c0fce44150a9f0a64560689"
+  },
+  {
+    "id": "151",
+    "slug": "reverse-words-in-a-string",
+    "original": "problems/0151-reverse-words-in-a-string/original/Solution.java",
+    "metadata": "problems/0151-reverse-words-in-a-string/metadata.json",
+    "sha256": "8976f8e68e1e921641f1ce3299203bd6c449e14cc2f3d00ec28e79dd5088c9f4"
+  },
+  {
+    "id": "169",
+    "slug": "majority-element",
+    "original": "problems/0169-majority-element/original/Solution.java",
+    "metadata": "problems/0169-majority-element/metadata.json",
+    "sha256": "2ef9e4ebdf914c63d22d7c5b097e7dc7f502f483b6925eed6ffcce97ab7e94e9"
+  },
+  {
+    "id": "179",
+    "slug": "largest-number",
+    "original": "problems/0179-largest-number/original/Solution.java",
+    "metadata": "problems/0179-largest-number/metadata.json",
+    "sha256": "64b2dd87f1ffaf41af8afdd1fdd5c5a657b6564353317953b58351728f134a93"
+  },
+  {
+    "id": "189",
+    "slug": "rotate-array",
+    "original": "problems/0189-rotate-array/original/Solution.java",
+    "metadata": "problems/0189-rotate-array/metadata.json",
+    "sha256": "c39dc8711d32843fbb0e584a6c75b90012d7d866176e8b4db205f82fa8c351b7"
+  },
+  {
+    "id": "214",
+    "slug": "shortest-palindrome",
+    "original": "problems/0214-shortest-palindrome/original/Solution.java",
+    "metadata": "problems/0214-shortest-palindrome/metadata.json",
+    "sha256": "05719922a9279708687f33ffef4624834417fd052a5943d870d1e82a232f21c6"
+  },
+  {
+    "id": "238",
+    "slug": "product-of-array-except-self",
+    "original": "problems/0238-product-of-array-except-self/original/Solution.java",
+    "metadata": "problems/0238-product-of-array-except-self/metadata.json",
+    "sha256": "6b2b87e2100f02669bc322472a96c631c92f2a96961d0258fa1f2c518181719f"
+  },
+  {
+    "id": "241",
+    "slug": "different-ways-to-add-parentheses",
+    "original": "problems/0241-different-ways-to-add-parentheses/original/Solution.java",
+    "metadata": "problems/0241-different-ways-to-add-parentheses/metadata.json",
+    "sha256": "95064294a947944ef5a7c0ec155edeb66a61f3a70c4626a71a8296fb8d32dae1"
+  },
+  {
+    "id": "264",
+    "slug": "ugly-number-ii",
+    "original": "problems/0264-ugly-number-ii/original/Solution.java",
+    "metadata": "problems/0264-ugly-number-ii/metadata.json",
+    "sha256": "c38935d965f6607cee96f3abab40eb8f82927fe5d5f433cbfd21954121233fef"
+  },
+  {
+    "id": "273",
+    "slug": "integer-to-english-words",
+    "original": "problems/0273-integer-to-english-words/original/Solution.java",
+    "metadata": "problems/0273-integer-to-english-words/metadata.json",
+    "sha256": "9733f4c4fdcab7846a20ca5ed0e78055acd6a61156a5fcd71b88085d3cf90eb6"
+  },
+  {
+    "id": "283",
+    "slug": "move-zeroes",
+    "original": "problems/0283-move-zeroes/original/Solution.java",
+    "metadata": "problems/0283-move-zeroes/metadata.json",
+    "sha256": "c457429a52780aa559ccba08be29423233087386b2ff295c2431015c6acc3d70"
+  },
+  {
+    "id": "303",
+    "slug": "range-sum-query-immutable",
+    "original": "problems/0303-range-sum-query-immutable/original/Solution.java",
+    "metadata": "problems/0303-range-sum-query-immutable/metadata.json",
+    "sha256": "8b0f0dd44b5832537c96c081c70da09f1ed012b36118fad31a2a4ef0be4dbbda"
+  },
+  {
+    "id": "330",
+    "slug": "patching-array",
+    "original": "problems/0330-patching-array/original/Solution.java",
+    "metadata": "problems/0330-patching-array/metadata.json",
+    "sha256": "c8d6830521248b61d32c1e904e3d12c3b7598ddac983401a823d3a4402beb68e"
+  },
+  {
+    "id": "344",
+    "slug": "reverse-string",
+    "original": "problems/0344-reverse-string/original/Solution.java",
+    "metadata": "problems/0344-reverse-string/metadata.json",
+    "sha256": "bcdd7f977baffa1793314fd18301fdb05e7cbc3b8e57e38aa24071cbcacde5fb"
+  },
+  {
+    "id": "345",
+    "slug": "reverse-vowels-of-a-string",
+    "original": "problems/0345-reverse-vowels-of-a-string/original/Solution.java",
+    "metadata": "problems/0345-reverse-vowels-of-a-string/metadata.json",
+    "sha256": "973d62c96888a913b67203499f780b2dcc362efae9766c1deb29332f5d0430f9"
+  },
+  {
+    "id": "350",
+    "slug": "intersection-of-two-arrays-ii",
+    "original": "problems/0350-intersection-of-two-arrays-ii/original/Solution.java",
+    "metadata": "problems/0350-intersection-of-two-arrays-ii/metadata.json",
+    "sha256": "67d941f1b92f16f0f5d68cfddb5b4d889ff86efce77ba952df2d9ec0bc6bef3c"
+  },
+  {
+    "id": "368",
+    "slug": "largest-divisible-subset",
+    "original": "problems/0368-largest-divisible-subset/original/Solution.java",
+    "metadata": "problems/0368-largest-divisible-subset/metadata.json",
+    "sha256": "f7f406b1d91d44f944f4d8cd6045e66e00770e960ab41b6559c45f8ce31f4979"
+  },
+  {
+    "id": "386",
+    "slug": "lexicographical-numbers",
+    "original": "problems/0386-lexicographical-numbers/original/Solution.java",
+    "metadata": "problems/0386-lexicographical-numbers/metadata.json",
+    "sha256": "5189128dc10441e88a007522ea7e843c416b002e35b4ab8742b15ef7ce351ad4"
+  },
+  {
+    "id": "396",
+    "slug": "rotate-function",
+    "original": "problems/0396-rotate-function/original/Solution.java",
+    "metadata": "problems/0396-rotate-function/metadata.json",
+    "sha256": "5954c3126fb5b809a0e01bb80e62fedf4a046a5293654f0fce7fe43eb8cb1868"
+  },
+  {
+    "id": "401",
+    "slug": "binary-watch",
+    "original": "problems/0401-binary-watch/original/Solution.java",
+    "metadata": "problems/0401-binary-watch/metadata.json",
+    "sha256": "9db0a04950f481d0923a6d3f65087677644486230546ec147fe4e354d79025d8"
+  },
+  {
+    "id": "407",
+    "slug": "trapping-rain-water-ii",
+    "original": "problems/0407-trapping-rain-water-ii/original/Solution.java",
+    "metadata": "problems/0407-trapping-rain-water-ii/metadata.json",
+    "sha256": "7955da4aaf34398c2834a648e80fdf81adc33467e3c2cd0e60bbee30381afe4f"
+  },
+  {
+    "id": "409",
+    "slug": "longest-palindrome",
+    "original": "problems/0409-longest-palindrome/original/Solution.java",
+    "metadata": "problems/0409-longest-palindrome/metadata.json",
+    "sha256": "3ebf4b3135219644651b41e0c1df3ccef2142611ded8dd4e04df8d20aa662e2d"
+  },
+  {
+    "id": "416",
+    "slug": "partition-equal-subset-sum",
+    "original": "problems/0416-partition-equal-subset-sum/original/Solution.java",
+    "metadata": "problems/0416-partition-equal-subset-sum/metadata.json",
+    "sha256": "aba9ed119937cffb01b49ae3bf0676cda3064a7bd983caf0bc89b43c63dfae8a"
+  },
+  {
+    "id": "432",
+    "slug": "all-oone-data-structure",
+    "original": "problems/0432-all-oone-data-structure/original/Solution.java",
+    "metadata": "problems/0432-all-oone-data-structure/metadata.json",
+    "sha256": "34db789b14eaae6ca557e91bd29fdb1e6013c7d51592480915468de849b5262b"
+  },
+  {
+    "id": "440",
+    "slug": "k-th-smallest-in-lexicographical-order",
+    "original": "problems/0440-k-th-smallest-in-lexicographical-order/original/Solution.java",
+    "metadata": "problems/0440-k-th-smallest-in-lexicographical-order/metadata.json",
+    "sha256": "d6680327e721c1e791579a65d3c1db5f43dd8232d43e0ca0c591f806d4dd359d"
+  },
+  {
+    "id": "453",
+    "slug": "minimum-moves-to-equal-array-elements",
+    "original": "problems/0453-minimum-moves-to-equal-array-elements/original/Solution.java",
+    "metadata": "problems/0453-minimum-moves-to-equal-array-elements/metadata.json",
+    "sha256": "841b33c86e39c547f11e14d3b2d761841e45b8e14ad2dea492d099a0a9a3fec1"
+  },
+  {
+    "id": "462",
+    "slug": "minimum-moves-to-equal-array-elements-ii",
+    "original": "problems/0462-minimum-moves-to-equal-array-elements-ii/original/Solution.java",
+    "metadata": "problems/0462-minimum-moves-to-equal-array-elements-ii/metadata.json",
+    "sha256": "f673ecd6177b424a8538e16ded5a5745640b6e42c07ede352dcf62684df2c09b"
+  },
+  {
+    "id": "476",
+    "slug": "number-complement",
+    "original": "problems/0476-number-complement/original/Solution.java",
+    "metadata": "problems/0476-number-complement/metadata.json",
+    "sha256": "8c7d2e44e49dfe77006d7584981faa293d1d95bffd6499453640b2dd28dafc48"
+  },
+  {
+    "id": "485",
+    "slug": "max-consecutive-ones",
+    "original": "problems/0485-max-consecutive-ones/original/Solution.java",
+    "metadata": "problems/0485-max-consecutive-ones/metadata.json",
+    "sha256": "e7a313cce1bd79a9463c7af48ea2b9468cd67d2219409eb4a24d737d798cdcb5"
+  },
+  {
+    "id": "494",
+    "slug": "target-sum",
+    "original": "problems/0494-target-sum/original/Solution.java",
+    "metadata": "problems/0494-target-sum/metadata.json",
+    "sha256": "2e812d8d6ec9e592d3e9e829124cb12e8dfb48ea16686a82642aa172d9ff2501"
+  },
+  {
+    "id": "502",
+    "slug": "ipo",
+    "original": "problems/0502-ipo/original/Solution.java",
+    "metadata": "problems/0502-ipo/metadata.json",
+    "sha256": "96147b045fa882c9628a9aa93e88e15eab86813f583a4b493ce7e64b5fa79109"
+  },
+  {
+    "id": "515",
+    "slug": "find-largest-value-in-each-tree-row",
+    "original": "problems/0515-find-largest-value-in-each-tree-row/original/Solution.java",
+    "metadata": "problems/0515-find-largest-value-in-each-tree-row/metadata.json",
+    "sha256": "8488984176bad8e743f697cfb8398ae386a313b89800652800cea83859b5972c"
+  },
+  {
+    "id": "523",
+    "slug": "continuous-subarray-sum",
+    "original": "problems/0523-continuous-subarray-sum/original/Solution.java",
+    "metadata": "problems/0523-continuous-subarray-sum/metadata.json",
+    "sha256": "2d24b0f1a95933b2ef50469cd814e0379a7308a48fb0ec514347115c8beb43b1"
+  },
+  {
+    "id": "539",
+    "slug": "minimum-time-difference",
+    "original": "problems/0539-minimum-time-difference/original/Solution.java",
+    "metadata": "problems/0539-minimum-time-difference/metadata.json",
+    "sha256": "c25b4582438304aba141608b585f955dbaa76d44f03a2eb01d01eff4a3e855b0"
+  },
+  {
+    "id": "564",
+    "slug": "find-the-closest-palindrome",
+    "original": "problems/0564-find-the-closest-palindrome/original/Solution.java",
+    "metadata": "problems/0564-find-the-closest-palindrome/metadata.json",
+    "sha256": "0a7ed0d8e75402cb2aa8a032df6bc749a5a69cda90f96bd9d026ed735e756e9e"
+  },
+  {
+    "id": "567",
+    "slug": "permutation-in-string",
+    "original": "problems/0567-permutation-in-string/original/Solution.java",
+    "metadata": "problems/0567-permutation-in-string/metadata.json",
+    "sha256": "b98874a7035c9e9dbf48061d20b90911d82e8f4be4d1add40ee440f4ff75bc33"
+  },
+  {
+    "id": "590",
+    "slug": "n-ary-tree-postorder-traversal",
+    "original": "problems/0590-n-ary-tree-postorder-traversal/original/Solution.java",
+    "metadata": "problems/0590-n-ary-tree-postorder-traversal/metadata.json",
+    "sha256": "4343947fc9eab4b4c7de57d93689ecb4732c28e50591ddd1bc0fff8c61193f91"
+  },
+  {
+    "id": "592",
+    "slug": "fraction-addition-and-subtraction",
+    "original": "problems/0592-fraction-addition-and-subtraction/original/Solution.java",
+    "metadata": "problems/0592-fraction-addition-and-subtraction/metadata.json",
+    "sha256": "940668e962d667f5d9f280f6778128c49d06e8d8800c7267d809ad090deea8c6"
+  },
+  {
+    "id": "624",
+    "slug": "maximum-distance-in-arrays",
+    "original": "problems/0624-maximum-distance-in-arrays/original/Solution.java",
+    "metadata": "problems/0624-maximum-distance-in-arrays/metadata.json",
+    "sha256": "6be652e52968000604605d4a75b87add4116f86a9bf603e45ad96acf4b72132f"
+  },
+  {
+    "id": "632",
+    "slug": "smallest-range-covering-elements-from-k-lists",
+    "original": "problems/0632-smallest-range-covering-elements-from-k-lists/original/Solution.java",
+    "metadata": "problems/0632-smallest-range-covering-elements-from-k-lists/metadata.json",
+    "sha256": "181d1b4522abb0c20a6d1d53a93d305c160b4699f1d5974dcd1b752db0df0b5a"
+  },
+  {
+    "id": "633",
+    "slug": "sum-of-square-numbers",
+    "original": "problems/0633-sum-of-square-numbers/original/Solution.java",
+    "metadata": "problems/0633-sum-of-square-numbers/metadata.json",
+    "sha256": "38fdae556ca331ab1560c5fe498dabb219b406b8c38d914507d9316d783b936f"
+  },
+  {
+    "id": "641",
+    "slug": "design-circular-deque",
+    "original": "problems/0641-design-circular-deque/original/Solution.java",
+    "metadata": "problems/0641-design-circular-deque/metadata.json",
+    "sha256": "1c3c6fdfef65de31b4156988f4f011f9aea1d6477ace69a7a78e55a6c60fe294"
+  },
+  {
+    "id": "643",
+    "slug": "maximum-average-subarray-i",
+    "original": "problems/0643-maximum-average-subarray-i/original/Solution.java",
+    "metadata": "problems/0643-maximum-average-subarray-i/metadata.json",
+    "sha256": "dc0bc9edc2a647e9c799875080749e540c4a2817cd5f57be8d35aaad65d1799c"
+  },
+  {
+    "id": "648",
+    "slug": "replace-words",
+    "original": "problems/0648-replace-words/original/Solution.java",
+    "metadata": "problems/0648-replace-words/metadata.json",
+    "sha256": "7ec15412253c4bcead8349ab2dd97ecb2a79920802470f45e5b0a548e0158733"
+  },
+  {
+    "id": "650",
+    "slug": "2-keys-keyboard",
+    "original": "problems/0650-2-keys-keyboard/original/Solution.java",
+    "metadata": "problems/0650-2-keys-keyboard/metadata.json",
+    "sha256": "07b041236a3738c8f41062e2156583066c4f4ab707bd8786274dbf06adc3ad02"
+  },
+  {
+    "id": "657",
+    "slug": "robot-return-to-origin",
+    "original": "problems/0657-robot-return-to-origin/original/Solution.java",
+    "metadata": "problems/0657-robot-return-to-origin/metadata.json",
+    "sha256": "ba59a73c634748ea86d1bf50060a71a22e114b7c9a073a397559004d6949e856"
+  },
+  {
+    "id": "664",
+    "slug": "strange-printer",
+    "original": "problems/0664-strange-printer/original/Solution.java",
+    "metadata": "problems/0664-strange-printer/metadata.json",
+    "sha256": "aa2895d37dc242f791e5be567a03ff8ea216852a85e00206a07c7c2ae6f3a4a1"
+  },
+  {
+    "id": "670",
+    "slug": "maximum-swap",
+    "original": "problems/0670-maximum-swap/original/Solution.java",
+    "metadata": "problems/0670-maximum-swap/metadata.json",
+    "sha256": "d86ffe1cda5517c80eb94474d31d340f82b6874a34af0b9e7b039707ec294e9a"
+  },
+  {
+    "id": "684",
+    "slug": "redundant-connection",
+    "original": "problems/0684-redundant-connection/original/Solution.java",
+    "metadata": "problems/0684-redundant-connection/metadata.json",
+    "sha256": "6133d57deb42abbdf9c17df0c5dbbce48576e3348d0384f552cfd3285f0a46ba"
+  },
+  {
+    "id": "689",
+    "slug": "maximum-sum-of-3-non-overlapping-subarrays",
+    "original": "problems/0689-maximum-sum-of-3-non-overlapping-subarrays/original/Solution.java",
+    "metadata": "problems/0689-maximum-sum-of-3-non-overlapping-subarrays/metadata.json",
+    "sha256": "46a39ab8c8afb770050d1fc0b167b234f551eb9e2d12f21864e96554022d46d4"
+  },
+  {
+    "id": "696",
+    "slug": "count-binary-substrings",
+    "original": "problems/0696-count-binary-substrings/original/Solution.java",
+    "metadata": "problems/0696-count-binary-substrings/metadata.json",
+    "sha256": "7ff882d0f73906dd41989243709d2675fafba756da39191367b4803b3636da90"
+  },
+  {
+    "id": "703",
+    "slug": "kth-largest-element-in-a-stream",
+    "original": "problems/0703-kth-largest-element-in-a-stream/original/Solution.java",
+    "metadata": "problems/0703-kth-largest-element-in-a-stream/metadata.json",
+    "sha256": "efeaef2ddd25fe71c1d1a552bd1f48a0146bbb81aff9a7084b5116b9314c3165"
+  },
+  {
+    "id": "712",
+    "slug": "minimum-ascii-delete-sum-for-two-strings",
+    "original": "problems/0712-minimum-ascii-delete-sum-for-two-strings/original/Solution.java",
+    "metadata": "problems/0712-minimum-ascii-delete-sum-for-two-strings/metadata.json",
+    "sha256": "c060eff6f7c7edda855eaebdeebca1fbe1437ed5a80a68fac53872644d0ccd69"
+  },
+  {
+    "id": "719",
+    "slug": "find-k-th-smallest-pair-distance",
+    "original": "problems/0719-find-k-th-smallest-pair-distance/original/Solution.java",
+    "metadata": "problems/0719-find-k-th-smallest-pair-distance/metadata.json",
+    "sha256": "31e87c2b59b367e0cca1275db6a31c64d8bfad90f3d948f07008384978aa602a"
+  },
+  {
+    "id": "725",
+    "slug": "split-linked-list-in-parts",
+    "original": "problems/0725-split-linked-list-in-parts/original/Solution.java",
+    "metadata": "problems/0725-split-linked-list-in-parts/metadata.json",
+    "sha256": "a2572ffa94f1dea1048952f2754eaaadcf56c3e75b9801b5b1318b9f7e02adc5"
+  },
+  {
+    "id": "726",
+    "slug": "number-of-atoms",
+    "original": "problems/0726-number-of-atoms/original/Solution.java",
+    "metadata": "problems/0726-number-of-atoms/metadata.json",
+    "sha256": "8257758076fabaea4dc57f7ffa1e26a366a8055e006f69e6ab04b050827955b7"
+  },
+  {
+    "id": "729",
+    "slug": "my-calendar-i",
+    "original": "problems/0729-my-calendar-i/original/Solution.java",
+    "metadata": "problems/0729-my-calendar-i/metadata.json",
+    "sha256": "8a3ca4a3ed967f7a9f839933bad6d013614de8ca9179103a271e997b7bff19d8"
+  },
+  {
+    "id": "731",
+    "slug": "my-calendar-ii",
+    "original": "problems/0731-my-calendar-ii/original/Solution.java",
+    "metadata": "problems/0731-my-calendar-ii/metadata.json",
+    "sha256": "df50270c81831cfe81b6bd799b5845b227e146368ce0ba8972360c4c0511470a"
+  },
+  {
+    "id": "744",
+    "slug": "find-smallest-letter-greater-than-target",
+    "original": "problems/0744-find-smallest-letter-greater-than-target/original/Solution.java",
+    "metadata": "problems/0744-find-smallest-letter-greater-than-target/metadata.json",
+    "sha256": "665415b7e3843875322c7cfe17c98034bb0065f808742277daf24a0286e45ff8"
+  },
+  {
+    "id": "761",
+    "slug": "special-binary-string",
+    "original": "problems/0761-special-binary-string/original/Solution.java",
+    "metadata": "problems/0761-special-binary-string/metadata.json",
+    "sha256": "c5ab8f28bac73d513c32c6b33a4ccd741e3a43b4bca2368fc2c717d4c96aa985"
+  },
+  {
+    "id": "762",
+    "slug": "prime-number-of-set-bits-in-binary-representation",
+    "original": "problems/0762-prime-number-of-set-bits-in-binary-representation/original/Solution.java",
+    "metadata": "problems/0762-prime-number-of-set-bits-in-binary-representation/metadata.json",
+    "sha256": "a49e00d72a33d327f38f9fb4f3b8a4774a6bf1b7405f187021f1b3fc3ccf2e57"
+  },
+  {
+    "id": "763",
+    "slug": "partition-labels",
+    "original": "problems/0763-partition-labels/original/Solution.java",
+    "metadata": "problems/0763-partition-labels/metadata.json",
+    "sha256": "e13b94cc589bf314f183c3b1c6eeb6a1788560e0e50d03ab2c91b0973f8eaf4e"
+  },
+  {
+    "id": "769",
+    "slug": "max-chunks-to-make-sorted",
+    "original": "problems/0769-max-chunks-to-make-sorted/original/Solution.java",
+    "metadata": "problems/0769-max-chunks-to-make-sorted/metadata.json",
+    "sha256": "dda44bc0f8922cb8d8fde486b12a21d1ff95549b0d5ffed7dc3631906851c309"
+  },
+  {
+    "id": "773",
+    "slug": "sliding-puzzle",
+    "original": "problems/0773-sliding-puzzle/original/Solution.java",
+    "metadata": "problems/0773-sliding-puzzle/metadata.json",
+    "sha256": "bd04b44952c4da309d5dead6071fbd7c427f83d3beb257711ceec1e77633bc6b"
+  },
+  {
+    "id": "788",
+    "slug": "rotated-digits",
+    "original": "problems/0788-rotated-digits/original/Solution.java",
+    "metadata": "problems/0788-rotated-digits/metadata.json",
+    "sha256": "966c6b93741d0eca5312b01467b2abd3e723ee268d9b478d2b3e7562d257b4d7"
+  },
+  {
+    "id": "796",
+    "slug": "rotate-string",
+    "original": "problems/0796-rotate-string/original/Solution.java",
+    "metadata": "problems/0796-rotate-string/metadata.json",
+    "sha256": "d11f579645c4f7a687cfdf1b74aa0063ff26e13930afaaa85e2cbe78dcdab5be"
+  },
+  {
+    "id": "799",
+    "slug": "champagne-tower",
+    "original": "problems/0799-champagne-tower/original/Solution.java",
+    "metadata": "problems/0799-champagne-tower/metadata.json",
+    "sha256": "c046152c51fb7f54645242b4b4ca7f7192a2a756d0cb73e61709b6a07fe13ef6"
+  },
+  {
+    "id": "802",
+    "slug": "find-eventual-safe-states",
+    "original": "problems/0802-find-eventual-safe-states/original/Solution.java",
+    "metadata": "problems/0802-find-eventual-safe-states/metadata.json",
+    "sha256": "9bde9c7df7b377c9d15d89dfeb2ebcc882d251843b1528cf0b55905b552f554f"
+  },
+  {
+    "id": "826",
+    "slug": "most-profit-assigning-work",
+    "original": "problems/0826-most-profit-assigning-work/original/Solution.java",
+    "metadata": "problems/0826-most-profit-assigning-work/metadata.json",
+    "sha256": "8b7a922e4ae77d4c238263243fd951f0d229628473c34cdbbf0b4cc505b722b7"
+  },
+  {
+    "id": "827",
+    "slug": "making-a-large-island",
+    "original": "problems/0827-making-a-large-island/original/Solution.java",
+    "metadata": "problems/0827-making-a-large-island/metadata.json",
+    "sha256": "19465cf9e54c0146cab06feccd42d52e6d0fdad3bc6b752f20248225b65c45b9"
+  },
+  {
+    "id": "840",
+    "slug": "magic-squares-in-grid",
+    "original": "problems/0840-magic-squares-in-grid/original/Solution.java",
+    "metadata": "problems/0840-magic-squares-in-grid/metadata.json",
+    "sha256": "41d773b6633aaf938df5fb9fccc3666d076ae77c1eb12c9e962ce293321e9eb5"
+  },
+  {
+    "id": "846",
+    "slug": "hand-of-straights",
+    "original": "problems/0846-hand-of-straights/original/Solution.java",
+    "metadata": "problems/0846-hand-of-straights/metadata.json",
+    "sha256": "8734b9c12b86c4195e8d1f2d3a552bc6135f313c03e6ff13e314566c4f1a3181"
+  },
+  {
+    "id": "860",
+    "slug": "lemonade-change",
+    "original": "problems/0860-lemonade-change/original/Solution.java",
+    "metadata": "problems/0860-lemonade-change/metadata.json",
+    "sha256": "74a39bcb5494c99e049126fc7e2f12b6ab9a5ec8235c27e4fbb7217733edc07e"
+  },
+  {
+    "id": "862",
+    "slug": "shortest-subarray-with-sum-at-least-k",
+    "original": "problems/0862-shortest-subarray-with-sum-at-least-k/original/Solution.java",
+    "metadata": "problems/0862-shortest-subarray-with-sum-at-least-k/metadata.json",
+    "sha256": "25554ae5bdf812cc09228af303bf5c0726c5cb618fba5527af5aa939c1ffc7bb"
+  },
+  {
+    "id": "865",
+    "slug": "smallest-subtree-with-all-the-deepest-nodes",
+    "original": "problems/0865-smallest-subtree-with-all-the-deepest-nodes/original/Solution.java",
+    "metadata": "problems/0865-smallest-subtree-with-all-the-deepest-nodes/metadata.json",
+    "sha256": "84a7951e414eca546269fa665c419fd829a7ac779b31f035fbfa2d72c42a4dd2"
+  },
+  {
+    "id": "868",
+    "slug": "binary-gap",
+    "original": "problems/0868-binary-gap/original/Solution.java",
+    "metadata": "problems/0868-binary-gap/metadata.json",
+    "sha256": "61d135f00dbea93e0d1c5168d251aedd6a91e7a7a70cb96f03df07d7c192f777"
+  },
+  {
+    "id": "873",
+    "slug": "length-of-longest-fibonacci-subsequence",
+    "original": "problems/0873-length-of-longest-fibonacci-subsequence/original/Solution.java",
+    "metadata": "problems/0873-length-of-longest-fibonacci-subsequence/metadata.json",
+    "sha256": "76585f0f93a4780abe715a2a08db9a996bfe523453335d107c8f3bdc68e9a4a1"
+  },
+  {
+    "id": "874",
+    "slug": "walking-robot-simulation",
+    "original": "problems/0874-walking-robot-simulation/original/Solution.java",
+    "metadata": "problems/0874-walking-robot-simulation/metadata.json",
+    "sha256": "453cd088da87858542297c87290165489c33c9891d2c21f3a0792a340288907b"
+  },
+  {
+    "id": "884",
+    "slug": "uncommon-words-from-two-sentences",
+    "original": "problems/0884-uncommon-words-from-two-sentences/original/Solution.java",
+    "metadata": "problems/0884-uncommon-words-from-two-sentences/metadata.json",
+    "sha256": "612a2b8d7355b0d030efb29deffba08781bfba16e088988c5a9aeb7b42a7a27b"
+  },
+  {
+    "id": "885",
+    "slug": "spiral-matrix-iii",
+    "original": "problems/0885-spiral-matrix-iii/original/Solution.java",
+    "metadata": "problems/0885-spiral-matrix-iii/metadata.json",
+    "sha256": "f60f824cba65cef9e1fe2ef4ba0a6e5619e166288e06b93cbdbd645737868b20"
+  },
+  {
+    "id": "889",
+    "slug": "construct-binary-tree-from-preorder-and-postorder-traversal",
+    "original": "problems/0889-construct-binary-tree-from-preorder-and-postorder-traversal/original/Solution.java",
+    "metadata": "problems/0889-construct-binary-tree-from-preorder-and-postorder-traversal/metadata.json",
+    "sha256": "e0b2992cc4efa793846f90b292a41af8517476a0f8f5e38ca1f4678fd0e4ad15"
+  },
+  {
+    "id": "912",
+    "slug": "sort-an-array",
+    "original": "problems/0912-sort-an-array/original/Solution.java",
+    "metadata": "problems/0912-sort-an-array/metadata.json",
+    "sha256": "835f9aa437c8a0ba8f8d56ecbe01220f6d93ab4f9954b0f7e8c619b17a977e9a"
+  },
+  {
+    "id": "916",
+    "slug": "word-subsets",
+    "original": "problems/0916-word-subsets/original/Solution.java",
+    "metadata": "problems/0916-word-subsets/metadata.json",
+    "sha256": "272d9f40d2ed7ce826f1f830e91a4f52968967f2ab3c2f4d837361e7398b0c0e"
+  },
+  {
+    "id": "921",
+    "slug": "minimum-add-to-make-parentheses-valid",
+    "original": "problems/0921-minimum-add-to-make-parentheses-valid/original/Solution.java",
+    "metadata": "problems/0921-minimum-add-to-make-parentheses-valid/metadata.json",
+    "sha256": "2d60787b95c310497bce5e04ac4af01c18736167678a49966f110d4178bf6114"
+  },
+  {
+    "id": "945",
+    "slug": "minimum-increment-to-make-array-unique",
+    "original": "problems/0945-minimum-increment-to-make-array-unique/original/Solution.java",
+    "metadata": "problems/0945-minimum-increment-to-make-array-unique/metadata.json",
+    "sha256": "5db033a38eed218f6fbd6e55664f7f881cd203a7d06df818cce862a3d6c0a734"
+  },
+  {
+    "id": "947",
+    "slug": "most-stones-removed-with-same-row-or-column",
+    "original": "problems/0947-most-stones-removed-with-same-row-or-column/original/Solution.java",
+    "metadata": "problems/0947-most-stones-removed-with-same-row-or-column/metadata.json",
+    "sha256": "88bc282ba936af1da7e32cfa88e63b51d4148f71e9d85bd2e5d6550532b7490c"
+  },
+  {
+    "id": "951",
+    "slug": "flip-equivalent-binary-trees",
+    "original": "problems/0951-flip-equivalent-binary-trees/original/Solution.java",
+    "metadata": "problems/0951-flip-equivalent-binary-trees/metadata.json",
+    "sha256": "e120205d55dc2a2f75090d359af8284e97cd15de6e1f79e5cc5b30fc91d0df86"
+  },
+  {
+    "id": "959",
+    "slug": "regions-cut-by-slashes",
+    "original": "problems/0959-regions-cut-by-slashes/original/Solution.java",
+    "metadata": "problems/0959-regions-cut-by-slashes/metadata.json",
+    "sha256": "ea1ea5aee5a20f78c8ea3dbc3193057a33525b0a54d08fb6d59b30ba224c023c"
+  },
+  {
+    "id": "961",
+    "slug": "n-repeated-element-in-size-2n-array",
+    "original": "problems/0961-n-repeated-element-in-size-2n-array/original/Solution.java",
+    "metadata": "problems/0961-n-repeated-element-in-size-2n-array/metadata.json",
+    "sha256": "d815371a721490d8f1ed6a8cc44f0eebb25baff7647758c93cb87b8b94d84e91"
+  },
+  {
+    "id": "962",
+    "slug": "maximum-width-ramp",
+    "original": "problems/0962-maximum-width-ramp/original/Solution.java",
+    "metadata": "problems/0962-maximum-width-ramp/metadata.json",
+    "sha256": "b4f9523abae71c3011cdc43bb63dc7b1c516ed147f062789d912fd39b04b278e"
+  },
+  {
+    "id": "974",
+    "slug": "subarray-sums-divisible-by-k",
+    "original": "problems/0974-subarray-sums-divisible-by-k/original/Solution.java",
+    "metadata": "problems/0974-subarray-sums-divisible-by-k/metadata.json",
+    "sha256": "4d0ff7b0d87e04072e0a8819e9c71f2878eb086766081d53fa1b7ca7f3de69e2"
+  },
+  {
+    "id": "983",
+    "slug": "minimum-cost-for-tickets",
+    "original": "problems/0983-minimum-cost-for-tickets/original/Solution.java",
+    "metadata": "problems/0983-minimum-cost-for-tickets/metadata.json",
+    "sha256": "13fdd7c247c45a61daba75bda3e8aad1990cef4832651f58ec1549786d5c1b24"
+  },
+  {
+    "id": "995",
+    "slug": "minimum-number-of-k-consecutive-bit-flips",
+    "original": "problems/0995-minimum-number-of-k-consecutive-bit-flips/original/Solution.java",
+    "metadata": "problems/0995-minimum-number-of-k-consecutive-bit-flips/metadata.json",
+    "sha256": "2e69c65afafd004a04700f93b05797f211fc7d0ed2eaa3079c630e2728e0b315"
+  },
+  {
+    "id": "1002",
+    "slug": "find-common-characters",
+    "original": "problems/1002-find-common-characters/original/Solution.java",
+    "metadata": "problems/1002-find-common-characters/metadata.json",
+    "sha256": "8a58ab136db4bad25f61afc86786d85cf7905e6465da041f393c7c0354116be3"
+  },
+  {
+    "id": "1009",
+    "slug": "complement-of-base-10-integer",
+    "original": "problems/1009-complement-of-base-10-integer/original/Solution.java",
+    "metadata": "problems/1009-complement-of-base-10-integer/metadata.json",
+    "sha256": "afcab1d93cb802f78f79356bb5ed4e3c477a5ff80d185856b776b56442a0fa10"
+  },
+  {
+    "id": "1014",
+    "slug": "best-sightseeing-pair",
+    "original": "problems/1014-best-sightseeing-pair/original/Solution.java",
+    "metadata": "problems/1014-best-sightseeing-pair/metadata.json",
+    "sha256": "3ea9d4b96f34118795c2c5b913e127e5bb8038a704b837b7fbed4b4b34ed3e3e"
+  },
+  {
+    "id": "1022",
+    "slug": "sum-of-root-to-leaf-binary-numbers",
+    "original": "problems/1022-sum-of-root-to-leaf-binary-numbers/original/Solution.java",
+    "metadata": "problems/1022-sum-of-root-to-leaf-binary-numbers/metadata.json",
+    "sha256": "1d6aaf357241eacad29928f71297ef8d0a9710e7ebd1f11559e3afabc8eab68f"
+  },
+  {
+    "id": "1028",
+    "slug": "recover-a-tree-from-preorder-traversal",
+    "original": "problems/1028-recover-a-tree-from-preorder-traversal/original/Solution.java",
+    "metadata": "problems/1028-recover-a-tree-from-preorder-traversal/metadata.json",
+    "sha256": "a4d0283d7fe55b1740eefa9b4fb48286672c1e67119f8abdb9c0fe8847dfd589"
+  },
+  {
+    "id": "1038",
+    "slug": "binary-search-tree-to-greater-sum-tree",
+    "original": "problems/1038-binary-search-tree-to-greater-sum-tree/original/Solution.java",
+    "metadata": "problems/1038-binary-search-tree-to-greater-sum-tree/metadata.json",
+    "sha256": "8f1e2142ae66f7e7d45ff7a065a55c2b2f91351a42042428c09813b604a02ce2"
+  },
+  {
+    "id": "1051",
+    "slug": "height-checker",
+    "original": "problems/1051-height-checker/original/Solution.java",
+    "metadata": "problems/1051-height-checker/metadata.json",
+    "sha256": "3102d904219b47f29108d246530d59c991e33f145254285d2ea849b5c06c76ae"
+  },
+  {
+    "id": "1052",
+    "slug": "grumpy-bookstore-owner",
+    "original": "problems/1052-grumpy-bookstore-owner/original/Solution.java",
+    "metadata": "problems/1052-grumpy-bookstore-owner/metadata.json",
+    "sha256": "647062bfb265b21fda7947d8c03995d5564484d85aae5f4e90283f6722590158"
+  },
+  {
+    "id": "1071",
+    "slug": "greatest-common-divisor-of-strings",
+    "original": "problems/1071-greatest-common-divisor-of-strings/original/Solution.java",
+    "metadata": "problems/1071-greatest-common-divisor-of-strings/metadata.json",
+    "sha256": "77d2547183af8ebd6bc0e410d681fb8b9000a4c78f76c3f9f007e838f947149f"
+  },
+  {
+    "id": "1072",
+    "slug": "flip-columns-for-maximum-number-of-equal-rows",
+    "original": "problems/1072-flip-columns-for-maximum-number-of-equal-rows/original/Solution.java",
+    "metadata": "problems/1072-flip-columns-for-maximum-number-of-equal-rows/metadata.json",
+    "sha256": "a80f75c63e3f60462f9190a69005b4a71b1386587ff4d88f046247342ccc3076"
+  },
+  {
+    "id": "1079",
+    "slug": "letter-tile-possibilities",
+    "original": "problems/1079-letter-tile-possibilities/original/Solution.java",
+    "metadata": "problems/1079-letter-tile-possibilities/metadata.json",
+    "sha256": "b92f6e8216e2f9936b5eba1d1ead937d7a58cc047d0f3e43d91ea7b23f1097ca"
+  },
+  {
+    "id": "1092",
+    "slug": "shortest-common-supersequence",
+    "original": "problems/1092-shortest-common-supersequence/original/Solution.java",
+    "metadata": "problems/1092-shortest-common-supersequence/metadata.json",
+    "sha256": "fd306f905e2b52565ca5d62da1bb8a7f76d847f6fca43bed0d03e57a2cd398a2"
+  },
+  {
+    "id": "1105",
+    "slug": "filling-bookcase-shelves",
+    "original": "problems/1105-filling-bookcase-shelves/original/Solution.java",
+    "metadata": "problems/1105-filling-bookcase-shelves/metadata.json",
+    "sha256": "b0fcd88b2ed92f84b9593990c0f052599ff982b5cd03db3f5ed524b77f25fa9d"
+  },
+  {
+    "id": "1106",
+    "slug": "parsing-a-boolean-expression",
+    "original": "problems/1106-parsing-a-boolean-expression/original/Solution.java",
+    "metadata": "problems/1106-parsing-a-boolean-expression/metadata.json",
+    "sha256": "e9e9f8e2055cd66382bdb28606afbdce23bec5054aae3c69d15f6617c161943f"
+  },
+  {
+    "id": "1110",
+    "slug": "delete-nodes-and-return-forest",
+    "original": "problems/1110-delete-nodes-and-return-forest/original/Solution.java",
+    "metadata": "problems/1110-delete-nodes-and-return-forest/metadata.json",
+    "sha256": "5f412ff9244fbbdddad8f62566a4fb49816d4c03bfb022c5ad25f5c6bfbef992"
+  },
+  {
+    "id": "1122",
+    "slug": "relative-sort-array",
+    "original": "problems/1122-relative-sort-array/original/Solution.java",
+    "metadata": "problems/1122-relative-sort-array/metadata.json",
+    "sha256": "d99043ece36e33f08659ca21723ae4bfa4384172973360fb02e8530743a5dfb2"
+  },
+  {
+    "id": "1123",
+    "slug": "lowest-common-ancestor-of-deepest-leaves",
+    "original": "problems/1123-lowest-common-ancestor-of-deepest-leaves/original/Solution.java",
+    "metadata": "problems/1123-lowest-common-ancestor-of-deepest-leaves/metadata.json",
+    "sha256": "065d51534d3125478513d9f4bb00642a66babda22e0888d16df3007a4dabd685"
+  },
+  {
+    "id": "1140",
+    "slug": "stone-game-ii",
+    "original": "problems/1140-stone-game-ii/original/Solution.java",
+    "metadata": "problems/1140-stone-game-ii/metadata.json",
+    "sha256": "8ba05088f642b13498359b1ee8afacbdd7259d14a820e103015e08354fd8040a"
+  },
+  {
+    "id": "1161",
+    "slug": "maximum-level-sum-of-a-binary-tree",
+    "original": "problems/1161-maximum-level-sum-of-a-binary-tree/original/Solution.java",
+    "metadata": "problems/1161-maximum-level-sum-of-a-binary-tree/metadata.json",
+    "sha256": "2efe1cdc0dc65e213ad08f38eb46be33cf389004397761abf7395dbbe34bd777"
+  },
+  {
+    "id": "1190",
+    "slug": "reverse-substrings-between-each-pair-of-parentheses",
+    "original": "problems/1190-reverse-substrings-between-each-pair-of-parentheses/original/Solution.java",
+    "metadata": "problems/1190-reverse-substrings-between-each-pair-of-parentheses/metadata.json",
+    "sha256": "1e2c770c22c8582920376812f963ba6cf755f24b4229fd725251fdfb30bcca14"
+  },
+  {
+    "id": "1200",
+    "slug": "minimum-absolute-difference",
+    "original": "problems/1200-minimum-absolute-difference/original/Solution.java",
+    "metadata": "problems/1200-minimum-absolute-difference/metadata.json",
+    "sha256": "ff2bbdc3877de9236970c8884816aacd17b0ce1732be7aabcdd91db4938757b7"
+  },
+  {
+    "id": "1233",
+    "slug": "remove-sub-folders-from-the-filesystem",
+    "original": "problems/1233-remove-sub-folders-from-the-filesystem/original/Solution.java",
+    "metadata": "problems/1233-remove-sub-folders-from-the-filesystem/metadata.json",
+    "sha256": "f131108f70a88e986b0fd046dadfaf01f14421e5fe78bcb17b818ee73108884b"
+  },
+  {
+    "id": "1248",
+    "slug": "count-number-of-nice-subarrays",
+    "original": "problems/1248-count-number-of-nice-subarrays/original/Solution.java",
+    "metadata": "problems/1248-count-number-of-nice-subarrays/metadata.json",
+    "sha256": "141d3fb1c4f122a3c4e58d8ed6148e077a48b8c3241dbcb0be64a7dbceb4be76"
+  },
+  {
+    "id": "1260",
+    "slug": "shift-2d-grid",
+    "original": "problems/1260-shift-2d-grid/original/Solution.java",
+    "metadata": "problems/1260-shift-2d-grid/metadata.json",
+    "sha256": "46ac4846b93c813ed2eedd1af2ea69636d210c7c4d044b0424f0257e54729ded"
+  },
+  {
+    "id": "1261",
+    "slug": "find-elements-in-a-contaminated-binary-tree",
+    "original": "problems/1261-find-elements-in-a-contaminated-binary-tree/original/Solution.java",
+    "metadata": "problems/1261-find-elements-in-a-contaminated-binary-tree/metadata.json",
+    "sha256": "2225375fddcdc3f7cfcf31412bd5c80ffb7b1203c6d25570141ba4ac4cc5ba11"
+  },
+  {
+    "id": "1266",
+    "slug": "minimum-time-visiting-all-points",
+    "original": "problems/1266-minimum-time-visiting-all-points/original/Solution.java",
+    "metadata": "problems/1266-minimum-time-visiting-all-points/metadata.json",
+    "sha256": "57cc4196257fd3db2ed9e7cfb3f12ee1798cc9f6fdc8b6d1be34065aa2cde205"
+  },
+  {
+    "id": "1267",
+    "slug": "count-servers-that-communicate",
+    "original": "problems/1267-count-servers-that-communicate/original/Solution.java",
+    "metadata": "problems/1267-count-servers-that-communicate/metadata.json",
+    "sha256": "89ea51efc7d837fab207f6b5c2f4e6345669c0c27d5e15d56e4ecde949de4749"
+  },
+  {
+    "id": "1277",
+    "slug": "count-square-submatrices-with-all-ones",
+    "original": "problems/1277-count-square-submatrices-with-all-ones/original/Solution.java",
+    "metadata": "problems/1277-count-square-submatrices-with-all-ones/metadata.json",
+    "sha256": "8d282ddae711b1ccf19c6b0330d0865c0749e82cb4c590037b107a72e3e7f0cc"
+  },
+  {
+    "id": "1292",
+    "slug": "maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold",
+    "original": "problems/1292-maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold/original/Solution.java",
+    "metadata": "problems/1292-maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold/metadata.json",
+    "sha256": "b2a2b2299d430ac00e85d7d6e352aaa759306eb218d5b8e8d69c2f6f8c492c10"
+  },
+  {
+    "id": "1310",
+    "slug": "xor-queries-of-a-subarray",
+    "original": "problems/1310-xor-queries-of-a-subarray/original/Solution.java",
+    "metadata": "problems/1310-xor-queries-of-a-subarray/metadata.json",
+    "sha256": "e31dffa8c6913ba567121c44d457af8d4a908a2c02357aaefb42ebb1249a989e"
+  },
+  {
+    "id": "1320",
+    "slug": "minimum-distance-to-type-a-word-using-two-fingers",
+    "original": "problems/1320-minimum-distance-to-type-a-word-using-two-fingers/original/Solution.java",
+    "metadata": "problems/1320-minimum-distance-to-type-a-word-using-two-fingers/metadata.json",
+    "sha256": "f4a3505415b677aaaf0742f60fbebab5375369d29d36281ff88e92176537aa22"
+  },
+  {
+    "id": "1331",
+    "slug": "rank-transform-of-an-array",
+    "original": "problems/1331-rank-transform-of-an-array/original/Solution.java",
+    "metadata": "problems/1331-rank-transform-of-an-array/metadata.json",
+    "sha256": "af481ee47403ecedfc8e6bf5ac8bdd213c221c072c30dc63a8c3560ab781f301"
+  },
+  {
+    "id": "1334",
+    "slug": "find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance",
+    "original": "problems/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/original/Solution.java",
+    "metadata": "problems/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/metadata.json",
+    "sha256": "6b8dbc31186b27458afcf46d4cd273524501529062946bb6f0f6837525f3dded"
+  },
+  {
+    "id": "1339",
+    "slug": "maximum-product-of-splitted-binary-tree",
+    "original": "problems/1339-maximum-product-of-splitted-binary-tree/original/Solution.java",
+    "metadata": "problems/1339-maximum-product-of-splitted-binary-tree/metadata.json",
+    "sha256": "58ce9cbd7e4df35dae2cc51bfd9982d702b8f3c44ae11d03727282ef6042dc81"
+  },
+  {
+    "id": "1346",
+    "slug": "check-if-n-and-its-double-exist",
+    "original": "problems/1346-check-if-n-and-its-double-exist/original/Solution.java",
+    "metadata": "problems/1346-check-if-n-and-its-double-exist/metadata.json",
+    "sha256": "33ab92a7b06c9380b3749eaa5e6a3578fe528ad1a4a93e27a96117269f960255"
+  },
+  {
+    "id": "1352",
+    "slug": "product-of-the-last-k-numbers",
+    "original": "problems/1352-product-of-the-last-k-numbers/original/Solution.java",
+    "metadata": "problems/1352-product-of-the-last-k-numbers/metadata.json",
+    "sha256": "7eb3f4d93514bf970cf4075e5dbb7e10e7a2c38740a08d1b80c9be5a21fc337d"
+  },
+  {
+    "id": "1356",
+    "slug": "sort-integers-by-the-number-of-1-bits",
+    "original": "problems/1356-sort-integers-by-the-number-of-1-bits/original/Solution.java",
+    "metadata": "problems/1356-sort-integers-by-the-number-of-1-bits/metadata.json",
+    "sha256": "7dc4afcfeb08f28e1955cb652d272f162fb6cfef1244db7f108987214c6e7234"
+  },
+  {
+    "id": "1358",
+    "slug": "number-of-substrings-containing-all-three-characters",
+    "original": "problems/1358-number-of-substrings-containing-all-three-characters/original/Solution.java",
+    "metadata": "problems/1358-number-of-substrings-containing-all-three-characters/metadata.json",
+    "sha256": "2035af70d0e73e32a8f69513399734b18e7047c69ccb35f0500fdd97093f3205"
+  },
+  {
+    "id": "1367",
+    "slug": "linked-list-in-binary-tree",
+    "original": "problems/1367-linked-list-in-binary-tree/original/Solution.java",
+    "metadata": "problems/1367-linked-list-in-binary-tree/metadata.json",
+    "sha256": "3758002c5529f11df7f82646bbdca3f0193a9bb95878a0b1cd6c4ca04e921f60"
+  },
+  {
+    "id": "1368",
+    "slug": "minimum-cost-to-make-at-least-one-valid-path-in-a-grid",
+    "original": "problems/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid/original/Solution.java",
+    "metadata": "problems/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid/metadata.json",
+    "sha256": "e8c5e3aa3523e19ca1f049d1cfe5dafd06dfc19db2484f6a05f2fa4e298a0b21"
+  },
+  {
+    "id": "1371",
+    "slug": "find-the-longest-substring-containing-vowels-in-even-counts",
+    "original": "problems/1371-find-the-longest-substring-containing-vowels-in-even-counts/original/Solution.java",
+    "metadata": "problems/1371-find-the-longest-substring-containing-vowels-in-even-counts/metadata.json",
+    "sha256": "dc686c9e6ea7eaf6bb8cc08eb06c62ef783fd3ea38efb3f3821d7d6e7f96e9ad"
+  },
+  {
+    "id": "1380",
+    "slug": "lucky-numbers-in-a-matrix",
+    "original": "problems/1380-lucky-numbers-in-a-matrix/original/Solution.java",
+    "metadata": "problems/1380-lucky-numbers-in-a-matrix/metadata.json",
+    "sha256": "51f4e2fcd07b85a8ab71285922477971fd5c5ac9d79769c256ce919441105692"
+  },
+  {
+    "id": "1381",
+    "slug": "design-a-stack-with-increment-operation",
+    "original": "problems/1381-design-a-stack-with-increment-operation/original/Solution.java",
+    "metadata": "problems/1381-design-a-stack-with-increment-operation/metadata.json",
+    "sha256": "4df44b01db7877aaf3f54b7c7f154d4817c2484917adc9adb4204bf907811179"
+  },
+  {
+    "id": "1382",
+    "slug": "balance-a-binary-search-tree",
+    "original": "problems/1382-balance-a-binary-search-tree/original/Solution.java",
+    "metadata": "problems/1382-balance-a-binary-search-tree/metadata.json",
+    "sha256": "20201099837acb1e52ae20663de104515f38c3fa175206fe99e1ed4053f14bc5"
+  },
+  {
+    "id": "1390",
+    "slug": "four-divisors",
+    "original": "problems/1390-four-divisors/original/Solution.java",
+    "metadata": "problems/1390-four-divisors/metadata.json",
+    "sha256": "76c4b04bd95ba9092dfafaa5bed0b0cf9dc2494677f26eb2889b7cbeeb12fac5"
+  },
+  {
+    "id": "1391",
+    "slug": "check-if-there-is-a-valid-path-in-a-grid",
+    "original": "problems/1391-check-if-there-is-a-valid-path-in-a-grid/original/Solution.java",
+    "metadata": "problems/1391-check-if-there-is-a-valid-path-in-a-grid/metadata.json",
+    "sha256": "b9da3145fa7fe2d29f54fa6eef99a0c242fd9fde66dba642407b95ba05a1a7e0"
+  },
+  {
+    "id": "1395",
+    "slug": "count-number-of-teams",
+    "original": "problems/1395-count-number-of-teams/original/Solution.java",
+    "metadata": "problems/1395-count-number-of-teams/metadata.json",
+    "sha256": "505ba22bf3a4c08858138e4095c1f94da5bdfa856f9027b51ef707d473738a80"
+  },
+  {
+    "id": "1399",
+    "slug": "count-largest-group",
+    "original": "problems/1399-count-largest-group/original/Solution.java",
+    "metadata": "problems/1399-count-largest-group/metadata.json",
+    "sha256": "7d284118868d50264da9daa0545e3be3175c686554491ffc4603989413cfe73d"
+  },
+  {
+    "id": "1400",
+    "slug": "construct-k-palindrome-strings",
+    "original": "problems/1400-construct-k-palindrome-strings/original/Solution.java",
+    "metadata": "problems/1400-construct-k-palindrome-strings/metadata.json",
+    "sha256": "89c6409f2fb3278139672c49fd3b4cecf5ce2fe6154cd1f52c8b656597e9cdde"
+  },
+  {
+    "id": "1404",
+    "slug": "number-of-steps-to-reduce-a-number-in-binary-representation-to-one",
+    "original": "problems/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one/original/Solution.java",
+    "metadata": "problems/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one/metadata.json",
+    "sha256": "d4edc6a941e5ba88352fa805a1a971802f0878a5093cebdaa38ed7b053a84220"
+  },
+  {
+    "id": "1405",
+    "slug": "longest-happy-string",
+    "original": "problems/1405-longest-happy-string/original/Solution.java",
+    "metadata": "problems/1405-longest-happy-string/metadata.json",
+    "sha256": "74d2c5569ece2028ced814ee35b8740561f0de05c73aa98f3b62728b362376a3"
+  },
+  {
+    "id": "1408",
+    "slug": "string-matching-in-an-array",
+    "original": "problems/1408-string-matching-in-an-array/original/Solution.java",
+    "metadata": "problems/1408-string-matching-in-an-array/metadata.json",
+    "sha256": "af643b05f858410a4a687deb00ba0a474978e1b6490f61b2a1301cec5fcfdafa"
+  },
+  {
+    "id": "1411",
+    "slug": "number-of-ways-to-paint-n-3-grid",
+    "original": "problems/1411-number-of-ways-to-paint-n-3-grid/original/Solution.java",
+    "metadata": "problems/1411-number-of-ways-to-paint-n-3-grid/metadata.json",
+    "sha256": "16a6716f1359befd0ffe6216dc95b6dcdb8f4b17562bea95978428c146e169c3"
+  },
+  {
+    "id": "1415",
+    "slug": "the-k-th-lexicographical-string-of-all-happy-strings-of-length-n",
+    "original": "problems/1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n/original/Solution.java",
+    "metadata": "problems/1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n/metadata.json",
+    "sha256": "152f0998f25fa582c0c5fdac56b6cb3b0b51904fe5ab30f3706ade4d7dd4dae3"
+  },
+  {
+    "id": "1422",
+    "slug": "maximum-score-after-splitting-a-string",
+    "original": "problems/1422-maximum-score-after-splitting-a-string/original/Solution.java",
+    "metadata": "problems/1422-maximum-score-after-splitting-a-string/metadata.json",
+    "sha256": "93a8ea32eaa80cc747c6c1c807dca8f041af404300e5c35ee74a6386cf107347"
+  },
+  {
+    "id": "1431",
+    "slug": "kids-with-the-greatest-number-of-candies",
+    "original": "problems/1431-kids-with-the-greatest-number-of-candies/original/Solution.java",
+    "metadata": "problems/1431-kids-with-the-greatest-number-of-candies/metadata.json",
+    "sha256": "8b1168b7430a955aec098524503510bf83f4165db5c338b5e5cd69226caa1de4"
+  },
+  {
+    "id": "1438",
+    "slug": "longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit",
+    "original": "problems/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/original/Solution.java",
+    "metadata": "problems/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/metadata.json",
+    "sha256": "d904c7f7509cade294ab59608805de00a618f579b7a1197d734736e4d9b32c05"
+  },
+  {
+    "id": "1455",
+    "slug": "check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence",
+    "original": "problems/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/original/Solution.java",
+    "metadata": "problems/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/metadata.json",
+    "sha256": "2e77f7dfd68d80a5bb39f1343474bb02bfedb6bdb5d300bc429ecdf10ecbe9b9"
+  },
+  {
+    "id": "1458",
+    "slug": "max-dot-product-of-two-subsequences",
+    "original": "problems/1458-max-dot-product-of-two-subsequences/original/Solution.java",
+    "metadata": "problems/1458-max-dot-product-of-two-subsequences/metadata.json",
+    "sha256": "04453dd46cba3d94868d9591ed1a19005e8b204fe0dd8e5c26b07fd4b9b44991"
+  },
+  {
+    "id": "1460",
+    "slug": "make-two-arrays-equal-by-reversing-subarrays",
+    "original": "problems/1460-make-two-arrays-equal-by-reversing-subarrays/original/Solution.java",
+    "metadata": "problems/1460-make-two-arrays-equal-by-reversing-subarrays/metadata.json",
+    "sha256": "b00586972c7d275ec489b792ec46d6422b92718a822435aecdc2ba037b8c3e66"
+  },
+  {
+    "id": "1461",
+    "slug": "check-if-a-string-contains-all-binary-codes-of-size-k",
+    "original": "problems/1461-check-if-a-string-contains-all-binary-codes-of-size-k/original/Solution.java",
+    "metadata": "problems/1461-check-if-a-string-contains-all-binary-codes-of-size-k/metadata.json",
+    "sha256": "97f5e22231277e97ba10bf8157ff8dd628bdc779aac672574c39566b2c7f43ac"
+  },
+  {
+    "id": "1462",
+    "slug": "course-schedule-iv",
+    "original": "problems/1462-course-schedule-iv/original/Solution.java",
+    "metadata": "problems/1462-course-schedule-iv/metadata.json",
+    "sha256": "c0a6c96edec896ff0675768d3251887b0a8dddd9d4340d295baa9886f74adcde"
+  },
+  {
+    "id": "1470",
+    "slug": "shuffle-the-array",
+    "original": "problems/1470-shuffle-the-array/original/Solution.java",
+    "metadata": "problems/1470-shuffle-the-array/metadata.json",
+    "sha256": "9c5dd64c13a4febacb1e6569187797ee8aeae64fa35bcc285a07bf3759ff6771"
+  },
+  {
+    "id": "1475",
+    "slug": "final-prices-with-a-special-discount-in-a-shop",
+    "original": "problems/1475-final-prices-with-a-special-discount-in-a-shop/original/Solution.java",
+    "metadata": "problems/1475-final-prices-with-a-special-discount-in-a-shop/metadata.json",
+    "sha256": "b9e6c6d3a4ceb6cbaea8b1d7a29c75cda62ea5aeae048598e2fbb80a1f811095"
+  },
+  {
+    "id": "1482",
+    "slug": "minimum-number-of-days-to-make-m-bouquets",
+    "original": "problems/1482-minimum-number-of-days-to-make-m-bouquets/original/Solution.java",
+    "metadata": "problems/1482-minimum-number-of-days-to-make-m-bouquets/metadata.json",
+    "sha256": "49d4b8932619ebc0752f854f5078fe16beb93256073db841c395e71a40ff3ad4"
+  },
+  {
+    "id": "1497",
+    "slug": "check-if-array-pairs-are-divisible-by-k",
+    "original": "problems/1497-check-if-array-pairs-are-divisible-by-k/original/Solution.java",
+    "metadata": "problems/1497-check-if-array-pairs-are-divisible-by-k/metadata.json",
+    "sha256": "1bd2bac21aa5f3382c81add8ca3ace56d2eee1d7cbfe0be14f52d532a1b8efe6"
+  },
+  {
+    "id": "1508",
+    "slug": "range-sum-of-sorted-subarray-sums",
+    "original": "problems/1508-range-sum-of-sorted-subarray-sums/original/Solution.java",
+    "metadata": "problems/1508-range-sum-of-sorted-subarray-sums/metadata.json",
+    "sha256": "5dbc6248034317c9623cfc795f26dce840c7716908c56535f3e623462eee7791"
+  },
+  {
+    "id": "1509",
+    "slug": "minimum-difference-between-largest-and-smallest-value-in-three-moves",
+    "original": "problems/1509-minimum-difference-between-largest-and-smallest-value-in-three-moves/original/Solution.java",
+    "metadata": "problems/1509-minimum-difference-between-largest-and-smallest-value-in-three-moves/metadata.json",
+    "sha256": "ead2a2668d2657f235938c5cb2cb438c3c946410f55446e31608e24b146da641"
+  },
+  {
+    "id": "1514",
+    "slug": "path-with-maximum-probability",
+    "original": "problems/1514-path-with-maximum-probability/original/Solution.java",
+    "metadata": "problems/1514-path-with-maximum-probability/metadata.json",
+    "sha256": "a3755f76f1fdfc6dc116ef643087c7141951dc7337d81c976d8818d8a9500d6a"
+  },
+  {
+    "id": "1518",
+    "slug": "water-bottles",
+    "original": "problems/1518-water-bottles/original/Solution.java",
+    "metadata": "problems/1518-water-bottles/metadata.json",
+    "sha256": "73bc5869d62ada4f099f1091c230947b929268b3f68ab47f43ba4cb317295d24"
+  },
+  {
+    "id": "1524",
+    "slug": "number-of-sub-arrays-with-odd-sum",
+    "original": "problems/1524-number-of-sub-arrays-with-odd-sum/original/Solution.java",
+    "metadata": "problems/1524-number-of-sub-arrays-with-odd-sum/metadata.json",
+    "sha256": "df7acff45bd265c088faf0ae0ec595efd14e3156740eb8f82f101dcb618ac23f"
+  },
+  {
+    "id": "1528",
+    "slug": "shuffle-string",
+    "original": "problems/1528-shuffle-string/original/Solution.java",
+    "metadata": "problems/1528-shuffle-string/metadata.json",
+    "sha256": "60c9c98a1b1a9d6a907b018d9c2b52265e26745a4a1aeaa8c94c13dfc3c74123"
+  },
+  {
+    "id": "1530",
+    "slug": "number-of-good-leaf-nodes-pairs",
+    "original": "problems/1530-number-of-good-leaf-nodes-pairs/original/Solution.java",
+    "metadata": "problems/1530-number-of-good-leaf-nodes-pairs/metadata.json",
+    "sha256": "59d0e02be2fe8b1b3d70b85ea15c3b1207a6861722b930aec03b66cd2639ffc1"
+  },
+  {
+    "id": "1534",
+    "slug": "count-good-triplets",
+    "original": "problems/1534-count-good-triplets/original/Solution.java",
+    "metadata": "problems/1534-count-good-triplets/metadata.json",
+    "sha256": "ae8fe509377953b2791aab6b3e178c5bbbf9333dfed0d8b6419f4a52a2e9fa19"
+  },
+  {
+    "id": "1536",
+    "slug": "minimum-swaps-to-arrange-a-binary-grid",
+    "original": "problems/1536-minimum-swaps-to-arrange-a-binary-grid/original/Solution.java",
+    "metadata": "problems/1536-minimum-swaps-to-arrange-a-binary-grid/metadata.json",
+    "sha256": "4c09baea06bd8db90be71592a0fec8a1c3bb079cf0a3e2cce7fad6674a3922f5"
+  },
+  {
+    "id": "1545",
+    "slug": "find-kth-bit-in-nth-binary-string",
+    "original": "problems/1545-find-kth-bit-in-nth-binary-string/original/Solution.java",
+    "metadata": "problems/1545-find-kth-bit-in-nth-binary-string/metadata.json",
+    "sha256": "80f83df2f0bcfb5549337a9965e41c8fe3bf9c73b40077e37a33885019a0f2d2"
+  },
+  {
+    "id": "1550",
+    "slug": "three-consecutive-odds",
+    "original": "problems/1550-three-consecutive-odds/original/Solution.java",
+    "metadata": "problems/1550-three-consecutive-odds/metadata.json",
+    "sha256": "4f206770d8739c96f3ac3990bf2b54a1462c704e6ff68f4a95ece88fde2f7e5e"
+  },
+  {
+    "id": "1552",
+    "slug": "magnetic-force-between-two-balls",
+    "original": "problems/1552-magnetic-force-between-two-balls/original/Solution.java",
+    "metadata": "problems/1552-magnetic-force-between-two-balls/metadata.json",
+    "sha256": "e892675f193ed9e226783f03476f559dc22d4568d42731ef172c32e72f3332ac"
+  },
+  {
+    "id": "1559",
+    "slug": "detect-cycles-in-2d-grid",
+    "original": "problems/1559-detect-cycles-in-2d-grid/original/Solution.java",
+    "metadata": "problems/1559-detect-cycles-in-2d-grid/metadata.json",
+    "sha256": "e46e0e6494314c642457bbbf5cf0bb6205bf34075f5ec98ad0b1070e9f37462e"
+  },
+  {
+    "id": "1568",
+    "slug": "minimum-number-of-days-to-disconnect-island",
+    "original": "problems/1568-minimum-number-of-days-to-disconnect-island/original/Solution.java",
+    "metadata": "problems/1568-minimum-number-of-days-to-disconnect-island/metadata.json",
+    "sha256": "55a58abe8c8bfedd9494dd7e4b71b55cdd39f5d4f031a522c51e3334c8c80d54"
+  },
+  {
+    "id": "1574",
+    "slug": "shortest-subarray-to-be-removed-to-make-array-sorted",
+    "original": "problems/1574-shortest-subarray-to-be-removed-to-make-array-sorted/original/Solution.java",
+    "metadata": "problems/1574-shortest-subarray-to-be-removed-to-make-array-sorted/metadata.json",
+    "sha256": "d7a0d5971ee42572670dac77a59d2fe22d467f11f3541277e95be8fdb2c274e1"
+  },
+  {
+    "id": "1579",
+    "slug": "remove-max-number-of-edges-to-keep-graph-fully-traversable",
+    "original": "problems/1579-remove-max-number-of-edges-to-keep-graph-fully-traversable/original/Solution.java",
+    "metadata": "problems/1579-remove-max-number-of-edges-to-keep-graph-fully-traversable/metadata.json",
+    "sha256": "a48c7ede6f68aa09090aecb0195348add545783809af26236456b2350befeadf"
+  },
+  {
+    "id": "1582",
+    "slug": "special-positions-in-a-binary-matrix",
+    "original": "problems/1582-special-positions-in-a-binary-matrix/original/Solution.java",
+    "metadata": "problems/1582-special-positions-in-a-binary-matrix/metadata.json",
+    "sha256": "ac39c7afcaec521f1bb795957a7b40fd49a4286f7c1bf8d83f14b79884878017"
+  },
+  {
+    "id": "1590",
+    "slug": "make-sum-divisible-by-p",
+    "original": "problems/1590-make-sum-divisible-by-p/original/Solution.java",
+    "metadata": "problems/1590-make-sum-divisible-by-p/metadata.json",
+    "sha256": "a46c42a978eac368a61c08cf691ad29e6b6b56ef9f405347f1e9cdc1f709b8d0"
+  },
+  {
+    "id": "1593",
+    "slug": "split-a-string-into-the-max-number-of-unique-substrings",
+    "original": "problems/1593-split-a-string-into-the-max-number-of-unique-substrings/original/Solution.java",
+    "metadata": "problems/1593-split-a-string-into-the-max-number-of-unique-substrings/metadata.json",
+    "sha256": "721c87ab3c0243c6c1ec7fc96e2bd8e07fb01ac9b12a46fea3b2c239dc501bf9"
+  },
+  {
+    "id": "1594",
+    "slug": "maximum-non-negative-product-in-a-matrix",
+    "original": "problems/1594-maximum-non-negative-product-in-a-matrix/original/Solution.java",
+    "metadata": "problems/1594-maximum-non-negative-product-in-a-matrix/metadata.json",
+    "sha256": "502e056bde40e0b9d88cc9c7f3f5743e93908d60b298bcc9eb745badb89b5007"
+  },
+  {
+    "id": "1598",
+    "slug": "crawler-log-folder",
+    "original": "problems/1598-crawler-log-folder/original/Solution.java",
+    "metadata": "problems/1598-crawler-log-folder/metadata.json",
+    "sha256": "77de61a1428812868af580d7295bb0ec74f907740d894144dafc51dc56dfb145"
+  },
+  {
+    "id": "1605",
+    "slug": "find-valid-matrix-given-row-and-column-sums",
+    "original": "problems/1605-find-valid-matrix-given-row-and-column-sums/original/Solution.java",
+    "metadata": "problems/1605-find-valid-matrix-given-row-and-column-sums/metadata.json",
+    "sha256": "f1aabf4ff9b49428564986d143b3e8c8fd21ece416387f142bf3f275087624b6"
+  },
+  {
+    "id": "1622",
+    "slug": "fancy-sequence",
+    "original": "problems/1622-fancy-sequence/original/Solution.java",
+    "metadata": "problems/1622-fancy-sequence/metadata.json",
+    "sha256": "61476c283a273a353eadebb01a2f0977f299163f784aa7d85fbb216fed3b7deb"
+  },
+  {
+    "id": "1636",
+    "slug": "sort-array-by-increasing-frequency",
+    "original": "problems/1636-sort-array-by-increasing-frequency/original/Solution.java",
+    "metadata": "problems/1636-sort-array-by-increasing-frequency/metadata.json",
+    "sha256": "d65c265d70b0260ee7580b79bcb116067d69586759590a2147c5093c2e5ed12b"
+  },
+  {
+    "id": "1639",
+    "slug": "number-of-ways-to-form-a-target-string-given-a-dictionary",
+    "original": "problems/1639-number-of-ways-to-form-a-target-string-given-a-dictionary/original/Solution.java",
+    "metadata": "problems/1639-number-of-ways-to-form-a-target-string-given-a-dictionary/metadata.json",
+    "sha256": "50b54f2df8bd8101a141116faa8db45de02efd151aca6139716dc815810593aa"
+  },
+  {
+    "id": "1641",
+    "slug": "count-sorted-vowel-strings",
+    "original": "problems/1641-count-sorted-vowel-strings/original/Solution.java",
+    "metadata": "problems/1641-count-sorted-vowel-strings/metadata.json",
+    "sha256": "0c1ea89bfbd69b95a13dc8c55504dab7862f4d1b8b2c96013cd11f47fa3b0e70"
+  },
+  {
+    "id": "1652",
+    "slug": "defuse-the-bomb",
+    "original": "problems/1652-defuse-the-bomb/original/Solution.java",
+    "metadata": "problems/1652-defuse-the-bomb/metadata.json",
+    "sha256": "db97b7bf52e41e08fd22bbe909306f86650bdc0c8a4bd119cb3ca4a317d969b1"
+  },
+  {
+    "id": "1653",
+    "slug": "minimum-deletions-to-make-string-balanced",
+    "original": "problems/1653-minimum-deletions-to-make-string-balanced/original/Solution.java",
+    "metadata": "problems/1653-minimum-deletions-to-make-string-balanced/metadata.json",
+    "sha256": "e2a3faaa4cbdb4b6952f42832072898cf54d41bb3c69bf989125d4f9125a5be5"
+  },
+  {
+    "id": "1671",
+    "slug": "minimum-number-of-removals-to-make-mountain-array",
+    "original": "problems/1671-minimum-number-of-removals-to-make-mountain-array/original/Solution.java",
+    "metadata": "problems/1671-minimum-number-of-removals-to-make-mountain-array/metadata.json",
+    "sha256": "9f90709e5b7bdf6e6201635a71139d22ce1a74b67482640755f3b41e6021405e"
+  },
+  {
+    "id": "1680",
+    "slug": "concatenation-of-consecutive-binary-numbers",
+    "original": "problems/1680-concatenation-of-consecutive-binary-numbers/original/Solution.java",
+    "metadata": "problems/1680-concatenation-of-consecutive-binary-numbers/metadata.json",
+    "sha256": "5d6557dd5561085d0906805cde6d1e9666fd04906f20e4531301b1ef409e3256"
+  },
+  {
+    "id": "1684",
+    "slug": "count-the-number-of-consistent-strings",
+    "original": "problems/1684-count-the-number-of-consistent-strings/original/Solution.java",
+    "metadata": "problems/1684-count-the-number-of-consistent-strings/metadata.json",
+    "sha256": "e502b09b542a6463e38e3d84740bb1114a4517f96c6632904bc73eb8cbd0f0d7"
+  },
+  {
+    "id": "1689",
+    "slug": "partitioning-into-minimum-number-of-deci-binary-numbers",
+    "original": "problems/1689-partitioning-into-minimum-number-of-deci-binary-numbers/original/Solution.java",
+    "metadata": "problems/1689-partitioning-into-minimum-number-of-deci-binary-numbers/metadata.json",
+    "sha256": "a9c087c8d928565371e9513b3d11376bae5970dc412cfc7a19c8a1a0ac1377ce"
+  },
+  {
+    "id": "1701",
+    "slug": "average-waiting-time",
+    "original": "problems/1701-average-waiting-time/original/Solution.java",
+    "metadata": "problems/1701-average-waiting-time/metadata.json",
+    "sha256": "edcf9085bdf86b44c5d37c60be4b6d0dc9e548a50c077274ec842a02678e09fb"
+  },
+  {
+    "id": "1717",
+    "slug": "maximum-score-from-removing-substrings",
+    "original": "problems/1717-maximum-score-from-removing-substrings/original/Solution.java",
+    "metadata": "problems/1717-maximum-score-from-removing-substrings/metadata.json",
+    "sha256": "d0f0defcc92db2224d8d1700703777f19d3433cafb1f9e224656984a93340bc3"
+  },
+  {
+    "id": "1718",
+    "slug": "construct-the-lexicographically-largest-valid-sequence",
+    "original": "problems/1718-construct-the-lexicographically-largest-valid-sequence/original/Solution.java",
+    "metadata": "problems/1718-construct-the-lexicographically-largest-valid-sequence/metadata.json",
+    "sha256": "0db9ccf3e3ac5cf42bfdb0f8903ef40a18dd3f653071216b0f167c155594e089"
+  },
+  {
+    "id": "1722",
+    "slug": "minimize-hamming-distance-after-swap-operations",
+    "original": "problems/1722-minimize-hamming-distance-after-swap-operations/original/Solution.java",
+    "metadata": "problems/1722-minimize-hamming-distance-after-swap-operations/metadata.json",
+    "sha256": "0bdfd3e798298b6609a2be2eab1df5f022a95fd75f5248f19abc51ccfdadd04f"
+  },
+  {
+    "id": "1726",
+    "slug": "tuple-with-same-product",
+    "original": "problems/1726-tuple-with-same-product/original/Solution.java",
+    "metadata": "problems/1726-tuple-with-same-product/metadata.json",
+    "sha256": "cb7cca1f3aecd800b47ed770befcab1621d17cf8feca5180b1550bad0f321e2d"
+  },
+  {
+    "id": "1727",
+    "slug": "largest-submatrix-with-rearrangements",
+    "original": "problems/1727-largest-submatrix-with-rearrangements/original/Solution.java",
+    "metadata": "problems/1727-largest-submatrix-with-rearrangements/metadata.json",
+    "sha256": "494ef401f74d1673a70659c20a61a82698363df86e754932bae88d81cca53fc4"
+  },
+  {
+    "id": "1752",
+    "slug": "check-if-array-is-sorted-and-rotated",
+    "original": "problems/1752-check-if-array-is-sorted-and-rotated/original/Solution.java",
+    "metadata": "problems/1752-check-if-array-is-sorted-and-rotated/metadata.json",
+    "sha256": "022005b4a8d59756bf3ad1a8d8c011be29a622c7bd999424cf0a80c52cbccc0c"
+  },
+  {
+    "id": "1758",
+    "slug": "minimum-changes-to-make-alternating-binary-string",
+    "original": "problems/1758-minimum-changes-to-make-alternating-binary-string/original/Solution.java",
+    "metadata": "problems/1758-minimum-changes-to-make-alternating-binary-string/metadata.json",
+    "sha256": "8f3b95782c616288778287f1e48bcee0a52daecab193449374bc30d19967caaf"
+  },
+  {
+    "id": "1760",
+    "slug": "minimum-limit-of-balls-in-a-bag",
+    "original": "problems/1760-minimum-limit-of-balls-in-a-bag/original/Solution.java",
+    "metadata": "problems/1760-minimum-limit-of-balls-in-a-bag/metadata.json",
+    "sha256": "9daac865344907766471fdc0415753aa765f7a68bbcce8d716e2077211670326"
+  },
+  {
+    "id": "1765",
+    "slug": "map-of-highest-peak",
+    "original": "problems/1765-map-of-highest-peak/original/Solution.java",
+    "metadata": "problems/1765-map-of-highest-peak/metadata.json",
+    "sha256": "92fe0326ce6146b8573b2d298ff78c3635136eb4051f7e13ea8e9f5e4459a353"
+  },
+  {
+    "id": "1768",
+    "slug": "merge-strings-alternately",
+    "original": "problems/1768-merge-strings-alternately/original/Solution.java",
+    "metadata": "problems/1768-merge-strings-alternately/metadata.json",
+    "sha256": "b8318a6071cd1463d23e4d2edb6c1f671a83bfe6f94509088994ac35537b151a"
+  },
+  {
+    "id": "1769",
+    "slug": "minimum-number-of-operations-to-move-all-balls-to-each-box",
+    "original": "problems/1769-minimum-number-of-operations-to-move-all-balls-to-each-box/original/Solution.java",
+    "metadata": "problems/1769-minimum-number-of-operations-to-move-all-balls-to-each-box/metadata.json",
+    "sha256": "97af6495bddaba58262b2fa17533e930717bdde15b0c48f7515cce2a5c112390"
+  },
+  {
+    "id": "1780",
+    "slug": "check-if-number-is-a-sum-of-powers-of-three",
+    "original": "problems/1780-check-if-number-is-a-sum-of-powers-of-three/original/Solution.java",
+    "metadata": "problems/1780-check-if-number-is-a-sum-of-powers-of-three/metadata.json",
+    "sha256": "91ad622748e21eceb384bf5bb68a567f5afec92da2884f3dac5d72601b547035"
+  },
+  {
+    "id": "1784",
+    "slug": "check-if-binary-string-has-at-most-one-segment-of-ones",
+    "original": "problems/1784-check-if-binary-string-has-at-most-one-segment-of-ones/original/Solution.java",
+    "metadata": "problems/1784-check-if-binary-string-has-at-most-one-segment-of-ones/metadata.json",
+    "sha256": "592712c923ee28a45347a00f0a946947a5365efb4932ef11591005c817305b21"
+  },
+  {
+    "id": "1790",
+    "slug": "check-if-one-string-swap-can-make-strings-equal",
+    "original": "problems/1790-check-if-one-string-swap-can-make-strings-equal/original/Solution.java",
+    "metadata": "problems/1790-check-if-one-string-swap-can-make-strings-equal/metadata.json",
+    "sha256": "3e3ed5ba43623d8416b5d839c85e5f9137420e0932b98b3ea769afa3946cfdcb"
+  },
+  {
+    "id": "1791",
+    "slug": "find-center-of-star-graph",
+    "original": "problems/1791-find-center-of-star-graph/original/Solution.java",
+    "metadata": "problems/1791-find-center-of-star-graph/metadata.json",
+    "sha256": "5d11d741ab4c04602f99b7ac15bae9b6d00006a685701b14812747f3f5c44903"
+  },
+  {
+    "id": "1792",
+    "slug": "maximum-average-pass-ratio",
+    "original": "problems/1792-maximum-average-pass-ratio/original/Solution.java",
+    "metadata": "problems/1792-maximum-average-pass-ratio/metadata.json",
+    "sha256": "0b8eaedb7f9e0ad9544a51ab6615b43217b04a3213152a351b4705784ebe4f95"
+  },
+  {
+    "id": "1800",
+    "slug": "maximum-ascending-subarray-sum",
+    "original": "problems/1800-maximum-ascending-subarray-sum/original/Solution.java",
+    "metadata": "problems/1800-maximum-ascending-subarray-sum/metadata.json",
+    "sha256": "d908dcd14ad1427cc798ce21cad8faa14b78f0435e697b89ca24723e773227c0"
+  },
+  {
+    "id": "1813",
+    "slug": "sentence-similarity-iii",
+    "original": "problems/1813-sentence-similarity-iii/original/Solution.java",
+    "metadata": "problems/1813-sentence-similarity-iii/metadata.json",
+    "sha256": "1e0598e897673a8b438ec36e9bce4a661637cef479b5f609c728ed30585f0b24"
+  },
+  {
+    "id": "1823",
+    "slug": "find-the-winner-of-the-circular-game",
+    "original": "problems/1823-find-the-winner-of-the-circular-game/original/Solution.java",
+    "metadata": "problems/1823-find-the-winner-of-the-circular-game/metadata.json",
+    "sha256": "6d6c12cbbfdf7648aaf21af638fe6aa1c3140bf1fda6e67d6d239835bc070c87"
+  },
+  {
+    "id": "1829",
+    "slug": "maximum-xor-for-each-query",
+    "original": "problems/1829-maximum-xor-for-each-query/original/Solution.java",
+    "metadata": "problems/1829-maximum-xor-for-each-query/metadata.json",
+    "sha256": "527f4633d97cbd884dcea478c27541985699a6c7e95ff31a7fce2ebeb750521c"
+  },
+  {
+    "id": "1848",
+    "slug": "minimum-distance-to-the-target-element",
+    "original": "problems/1848-minimum-distance-to-the-target-element/original/Solution.java",
+    "metadata": "problems/1848-minimum-distance-to-the-target-element/metadata.json",
+    "sha256": "836280519c02df755f50c9c48a166dfe91a8ebc9848c7c371c4a614ad8a4a59e"
+  },
+  {
+    "id": "1855",
+    "slug": "maximum-distance-between-a-pair-of-values",
+    "original": "problems/1855-maximum-distance-between-a-pair-of-values/original/Solution.java",
+    "metadata": "problems/1855-maximum-distance-between-a-pair-of-values/metadata.json",
+    "sha256": "bf75e5e408b6ca067193f57237f686a34d4c2ab1a8178f6fe589d2f7b7a72f32"
+  },
+  {
+    "id": "1861",
+    "slug": "rotating-the-box",
+    "original": "problems/1861-rotating-the-box/original/Solution.java",
+    "metadata": "problems/1861-rotating-the-box/metadata.json",
+    "sha256": "52e1abfdd709a3fd3b5e31fc724d66e6a09527f9415c2395c8cfd627c969b0d6"
+  },
+  {
+    "id": "1863",
+    "slug": "sum-of-all-subset-xor-totals",
+    "original": "problems/1863-sum-of-all-subset-xor-totals/original/Solution.java",
+    "metadata": "problems/1863-sum-of-all-subset-xor-totals/metadata.json",
+    "sha256": "d848e0fadc2206640890f351b19b8372f3e1d6ca8945dc7d23c0491f49c32ed5"
+  },
+  {
+    "id": "1877",
+    "slug": "minimize-maximum-pair-sum-in-array",
+    "original": "problems/1877-minimize-maximum-pair-sum-in-array/original/Solution.java",
+    "metadata": "problems/1877-minimize-maximum-pair-sum-in-array/metadata.json",
+    "sha256": "3e3c8c683a616d392b7f4db07996d3a7d62dfd66b0b085c0e223e38ab7a2df29"
+  },
+  {
+    "id": "1878",
+    "slug": "get-biggest-three-rhombus-sums-in-a-grid",
+    "original": "problems/1878-get-biggest-three-rhombus-sums-in-a-grid/original/Solution.java",
+    "metadata": "problems/1878-get-biggest-three-rhombus-sums-in-a-grid/metadata.json",
+    "sha256": "2f37a137d63b54498e735df326c7e7d1d165e650f20ab9b80ffbb923ac66f4b6"
+  },
+  {
+    "id": "1886",
+    "slug": "determine-whether-matrix-can-be-obtained-by-rotation",
+    "original": "problems/1886-determine-whether-matrix-can-be-obtained-by-rotation/original/Solution.java",
+    "metadata": "problems/1886-determine-whether-matrix-can-be-obtained-by-rotation/metadata.json",
+    "sha256": "aa85a83ff0dbb73d7dec3a256ffcd88b8f12ec71ec040a3c8fa68c75d9f5df59"
+  },
+  {
+    "id": "1888",
+    "slug": "minimum-number-of-flips-to-make-the-binary-string-alternating",
+    "original": "problems/1888-minimum-number-of-flips-to-make-the-binary-string-alternating/original/Solution.java",
+    "metadata": "problems/1888-minimum-number-of-flips-to-make-the-binary-string-alternating/metadata.json",
+    "sha256": "15cf99f78761b792fe4836f4b4363c4e58cc12a985832769872a27caeeba99e9"
+  },
+  {
+    "id": "1894",
+    "slug": "find-the-student-that-will-replace-the-chalk",
+    "original": "problems/1894-find-the-student-that-will-replace-the-chalk/original/Solution.java",
+    "metadata": "problems/1894-find-the-student-that-will-replace-the-chalk/metadata.json",
+    "sha256": "d58c9143bbb1bd1db390ff71bb558294d1a21d4025318a92ec27c7fd151f19e8"
+  },
+  {
+    "id": "1895",
+    "slug": "largest-magic-square",
+    "original": "problems/1895-largest-magic-square/original/Solution.java",
+    "metadata": "problems/1895-largest-magic-square/metadata.json",
+    "sha256": "4223ea5bdfdd4b78d62235f8f4b38bf6b425c3c1ada31d2e4ea8cedfbbecb6de"
+  },
+  {
+    "id": "1905",
+    "slug": "count-sub-islands",
+    "original": "problems/1905-count-sub-islands/original/Solution.java",
+    "metadata": "problems/1905-count-sub-islands/metadata.json",
+    "sha256": "800e6600ca38e76c39dc2aaabda85c8353d0cf5fd806d0e810d213f9d2548ab3"
+  },
+  {
+    "id": "1910",
+    "slug": "remove-all-occurrences-of-a-substring",
+    "original": "problems/1910-remove-all-occurrences-of-a-substring/original/Solution.java",
+    "metadata": "problems/1910-remove-all-occurrences-of-a-substring/metadata.json",
+    "sha256": "82c1c0ab6b564b884566c2b3262006a453e6ffe4f850bc00f6add0a6f003cac3"
+  },
+  {
+    "id": "1914",
+    "slug": "cyclically-rotating-a-grid",
+    "original": "problems/1914-cyclically-rotating-a-grid/original/Solution.java",
+    "metadata": "problems/1914-cyclically-rotating-a-grid/metadata.json",
+    "sha256": "f881d7b0791dc15133a33437b347035f8c21e4df4a9712312828ac142e335885"
+  },
+  {
+    "id": "1922",
+    "slug": "count-good-numbers",
+    "original": "problems/1922-count-good-numbers/original/Solution.java",
+    "metadata": "problems/1922-count-good-numbers/metadata.json",
+    "sha256": "789438061219ec27644045c4eadbbb4bbd2939d1758e095c2fefe2e051c06628"
+  },
+  {
+    "id": "1929",
+    "slug": "concatenation-of-array",
+    "original": "problems/1929-concatenation-of-array/original/Solution.java",
+    "metadata": "problems/1929-concatenation-of-array/metadata.json",
+    "sha256": "d5506ba3c0b27a261ef4db0ba62b003774a95896ade5606b35f9cb89e692e718"
+  },
+  {
+    "id": "1930",
+    "slug": "unique-length-3-palindromic-subsequences",
+    "original": "problems/1930-unique-length-3-palindromic-subsequences/original/Solution.java",
+    "metadata": "problems/1930-unique-length-3-palindromic-subsequences/metadata.json",
+    "sha256": "efbdc6b309c47e1646e249059e5cab8c31005d82254d0ab70f9d250ace81aa6a"
+  },
+  {
+    "id": "1937",
+    "slug": "maximum-number-of-points-with-cost",
+    "original": "problems/1937-maximum-number-of-points-with-cost/original/Solution.java",
+    "metadata": "problems/1937-maximum-number-of-points-with-cost/metadata.json",
+    "sha256": "1d5bcc337d46060d3a78efff51503ad879c91683faaa33bcb8f82fbe3637cc26"
+  },
+  {
+    "id": "1942",
+    "slug": "the-number-of-the-smallest-unoccupied-chair",
+    "original": "problems/1942-the-number-of-the-smallest-unoccupied-chair/original/Solution.java",
+    "metadata": "problems/1942-the-number-of-the-smallest-unoccupied-chair/metadata.json",
+    "sha256": "eca013a0898193b392e6505a2beaeacd2ccf43a2cc0ace8236f18a30de7298d0"
+  },
+  {
+    "id": "1945",
+    "slug": "sum-of-digits-of-string-after-convert",
+    "original": "problems/1945-sum-of-digits-of-string-after-convert/original/Solution.java",
+    "metadata": "problems/1945-sum-of-digits-of-string-after-convert/metadata.json",
+    "sha256": "9ea3c4e391b262f902bf4b4f1ceaecebf280a1ec1451811538b79eb04ab8ecfa"
+  },
+  {
+    "id": "1957",
+    "slug": "delete-characters-to-make-fancy-string",
+    "original": "problems/1957-delete-characters-to-make-fancy-string/original/Solution.java",
+    "metadata": "problems/1957-delete-characters-to-make-fancy-string/metadata.json",
+    "sha256": "0e971597942384db6bca5b4a0ac6730affcf7ae47876df3c40f7f14340a0108b"
+  },
+  {
+    "id": "1963",
+    "slug": "minimum-number-of-swaps-to-make-the-string-balanced",
+    "original": "problems/1963-minimum-number-of-swaps-to-make-the-string-balanced/original/Solution.java",
+    "metadata": "problems/1963-minimum-number-of-swaps-to-make-the-string-balanced/metadata.json",
+    "sha256": "f85b8a0aba4e9cbf5fa7483db77cda95a2fbb0df8804e3cd60e71904ff3bb39b"
+  },
+  {
+    "id": "1975",
+    "slug": "maximum-matrix-sum",
+    "original": "problems/1975-maximum-matrix-sum/original/Solution.java",
+    "metadata": "problems/1975-maximum-matrix-sum/metadata.json",
+    "sha256": "074a04827a303a3ca8e464edcf9001626bdfcc5487611bc7ccad6bc50f1413d3"
+  },
+  {
+    "id": "1976",
+    "slug": "number-of-ways-to-arrive-at-destination",
+    "original": "problems/1976-number-of-ways-to-arrive-at-destination/original/Solution.java",
+    "metadata": "problems/1976-number-of-ways-to-arrive-at-destination/metadata.json",
+    "sha256": "228255336d9da9569e16d0852e573ea9c0fc972696529467dd6358c295c963a8"
+  },
+  {
+    "id": "1980",
+    "slug": "find-unique-binary-string",
+    "original": "problems/1980-find-unique-binary-string/original/Solution.java",
+    "metadata": "problems/1980-find-unique-binary-string/metadata.json",
+    "sha256": "5ad3e83b834b13852b8b2a78ee4bc531dc216b671c4e66088c22cdf19bbad9b2"
+  },
+  {
+    "id": "1984",
+    "slug": "minimum-difference-between-highest-and-lowest-of-k-scores",
+    "original": "problems/1984-minimum-difference-between-highest-and-lowest-of-k-scores/original/Solution.java",
+    "metadata": "problems/1984-minimum-difference-between-highest-and-lowest-of-k-scores/metadata.json",
+    "sha256": "3cebe7d6fde4ac9a459863ee6bf562312b4c5ff72617615c92672f3355e06678"
+  },
+  {
+    "id": "2000",
+    "slug": "reverse-prefix-of-word",
+    "original": "problems/2000-reverse-prefix-of-word/original/Solution.java",
+    "metadata": "problems/2000-reverse-prefix-of-word/metadata.json",
+    "sha256": "3fc506d85a225d06b3e6d9c21cb1baa92a5db2e11360612a02c7765ef1cf665f"
+  },
+  {
+    "id": "2017",
+    "slug": "grid-game",
+    "original": "problems/2017-grid-game/original/Solution.java",
+    "metadata": "problems/2017-grid-game/metadata.json",
+    "sha256": "29ea6079cfaaf64f148e648fdbf6c02b9b683567f5d44b1d20df744d1fa747d8"
+  },
+  {
+    "id": "2022",
+    "slug": "convert-1d-array-into-2d-array",
+    "original": "problems/2022-convert-1d-array-into-2d-array/original/Solution.java",
+    "metadata": "problems/2022-convert-1d-array-into-2d-array/metadata.json",
+    "sha256": "aa2855f6975d4dfef15c2787b92bd3bfa01e83be6bf6819bc624185b9465b08c"
+  },
+  {
+    "id": "2028",
+    "slug": "find-missing-observations",
+    "original": "problems/2028-find-missing-observations/original/Solution.java",
+    "metadata": "problems/2028-find-missing-observations/metadata.json",
+    "sha256": "71575a7a191e74fa17c3968e8251deeaaf84a2bb33d839e5fb48212f02c1fd0e"
+  },
+  {
+    "id": "2033",
+    "slug": "minimum-operations-to-make-a-uni-value-grid",
+    "original": "problems/2033-minimum-operations-to-make-a-uni-value-grid/original/Solution.java",
+    "metadata": "problems/2033-minimum-operations-to-make-a-uni-value-grid/metadata.json",
+    "sha256": "d8a16c64d2e970b0d261c2f429906e5f7173b63cdd614c845a26b5221e6140f0"
+  },
+  {
+    "id": "2037",
+    "slug": "minimum-number-of-moves-to-seat-everyone",
+    "original": "problems/2037-minimum-number-of-moves-to-seat-everyone/original/Solution.java",
+    "metadata": "problems/2037-minimum-number-of-moves-to-seat-everyone/metadata.json",
+    "sha256": "dd0849b5af85efd579322dbddee620668a1962519d41e4be203f6e38111775fe"
+  },
+  {
+    "id": "2044",
+    "slug": "count-number-of-maximum-bitwise-or-subsets",
+    "original": "problems/2044-count-number-of-maximum-bitwise-or-subsets/original/Solution.java",
+    "metadata": "problems/2044-count-number-of-maximum-bitwise-or-subsets/metadata.json",
+    "sha256": "b524ba41accfd42bb3a2b3546f8776f00be8fcf080a022867a8a7f075e03db42"
+  },
+  {
+    "id": "2045",
+    "slug": "second-minimum-time-to-reach-destination",
+    "original": "problems/2045-second-minimum-time-to-reach-destination/original/Solution.java",
+    "metadata": "problems/2045-second-minimum-time-to-reach-destination/metadata.json",
+    "sha256": "adfd01a675b80992db600023a8f36b68baf92032a13b28bb2f7879a90a6bea10"
+  },
+  {
+    "id": "2053",
+    "slug": "kth-distinct-string-in-an-array",
+    "original": "problems/2053-kth-distinct-string-in-an-array/original/Solution.java",
+    "metadata": "problems/2053-kth-distinct-string-in-an-array/metadata.json",
+    "sha256": "3337eff77e4d1e11dd90ae5e7786672d41588c3cb0ed3a41577f8bab5c4b28f2"
+  },
+  {
+    "id": "2054",
+    "slug": "two-best-non-overlapping-events",
+    "original": "problems/2054-two-best-non-overlapping-events/original/Solution.java",
+    "metadata": "problems/2054-two-best-non-overlapping-events/metadata.json",
+    "sha256": "3225088142ec9d563af1b0885e79a7860a124caaabe9397fa1590a4a2912c2cf"
+  },
+  {
+    "id": "2058",
+    "slug": "find-the-minimum-and-maximum-number-of-nodes-between-critical-points",
+    "original": "problems/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points/original/Solution.java",
+    "metadata": "problems/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points/metadata.json",
+    "sha256": "af9a49848cef14034952efe1b54716e23690c62c6bb15ef971f169817813993f"
+  },
+  {
+    "id": "2064",
+    "slug": "minimized-maximum-of-products-distributed-to-any-store",
+    "original": "problems/2064-minimized-maximum-of-products-distributed-to-any-store/original/Solution.java",
+    "metadata": "problems/2064-minimized-maximum-of-products-distributed-to-any-store/metadata.json",
+    "sha256": "8c993aa35d3db9a91d477d60bad9e192dc7348cb0debc4dc929512abebd7620b"
+  },
+  {
+    "id": "2070",
+    "slug": "most-beautiful-item-for-each-query",
+    "original": "problems/2070-most-beautiful-item-for-each-query/original/Solution.java",
+    "metadata": "problems/2070-most-beautiful-item-for-each-query/metadata.json",
+    "sha256": "4b994f832d95ac52c8326d67d95d126c2169fff87f76ee394cba528dede01bfb"
+  },
+  {
+    "id": "2075",
+    "slug": "decode-the-slanted-ciphertext",
+    "original": "problems/2075-decode-the-slanted-ciphertext/original/Solution.java",
+    "metadata": "problems/2075-decode-the-slanted-ciphertext/metadata.json",
+    "sha256": "3aa354ba132ef392585a32fa106821a7f4be65e6aae7f6837778bd99b2f768d1"
+  },
+  {
+    "id": "2078",
+    "slug": "two-furthest-houses-with-different-colors",
+    "original": "problems/2078-two-furthest-houses-with-different-colors/original/Solution.java",
+    "metadata": "problems/2078-two-furthest-houses-with-different-colors/metadata.json",
+    "sha256": "88b485897ed5aab51b19cc86a07b8985b8bf19cf73a6cc1e529c6e8b734d8e12"
+  },
+  {
+    "id": "2096",
+    "slug": "step-by-step-directions-from-a-binary-tree-node-to-another",
+    "original": "problems/2096-step-by-step-directions-from-a-binary-tree-node-to-another/original/Solution.java",
+    "metadata": "problems/2096-step-by-step-directions-from-a-binary-tree-node-to-another/metadata.json",
+    "sha256": "0ded73d8971658e7f452c7720571b9cb0b5c224df2f4e7bf97f220e98e3a4d4e"
+  },
+  {
+    "id": "2097",
+    "slug": "valid-arrangement-of-pairs",
+    "original": "problems/2097-valid-arrangement-of-pairs/original/Solution.java",
+    "metadata": "problems/2097-valid-arrangement-of-pairs/metadata.json",
+    "sha256": "3e881aea591aff0c16e45a7d0c0a4ca6410d652d2e3aa2f68632c98f86fdf6f0"
+  },
+  {
+    "id": "2109",
+    "slug": "adding-spaces-to-a-string",
+    "original": "problems/2109-adding-spaces-to-a-string/original/Solution.java",
+    "metadata": "problems/2109-adding-spaces-to-a-string/metadata.json",
+    "sha256": "4f0cf8ba2d992b1b0668fa2b227a131d9791c4af8e0389806854df39bbc2eac1"
+  },
+  {
+    "id": "2115",
+    "slug": "find-all-possible-recipes-from-given-supplies",
+    "original": "problems/2115-find-all-possible-recipes-from-given-supplies/original/Solution.java",
+    "metadata": "problems/2115-find-all-possible-recipes-from-given-supplies/metadata.json",
+    "sha256": "5588c7aa8949dec0f1e299c5dcf31fc6a4c7357b282612ab1cdd2c22bcd09b1e"
+  },
+  {
+    "id": "2116",
+    "slug": "check-if-a-parentheses-string-can-be-valid",
+    "original": "problems/2116-check-if-a-parentheses-string-can-be-valid/original/Solution.java",
+    "metadata": "problems/2116-check-if-a-parentheses-string-can-be-valid/metadata.json",
+    "sha256": "aa791f8a802756057e3da1508cd98f6d90c18ad3baa3dd74bee0f25389b00921"
+  },
+  {
+    "id": "2127",
+    "slug": "maximum-employees-to-be-invited-to-a-meeting",
+    "original": "problems/2127-maximum-employees-to-be-invited-to-a-meeting/original/Solution.java",
+    "metadata": "problems/2127-maximum-employees-to-be-invited-to-a-meeting/metadata.json",
+    "sha256": "658b680c6854058dc0bad9e18973d142eee80f9dfa5377c4610facf82fe5da75"
+  },
+  {
+    "id": "2134",
+    "slug": "minimum-swaps-to-group-all-1s-together-ii",
+    "original": "problems/2134-minimum-swaps-to-group-all-1s-together-ii/original/Solution.java",
+    "metadata": "problems/2134-minimum-swaps-to-group-all-1s-together-ii/metadata.json",
+    "sha256": "37b1a506a636954f94dc75dfc5bc1ce93c55b65d723586fef2b2b8f55e8c7eb9"
+  },
+  {
+    "id": "2145",
+    "slug": "count-the-hidden-sequences",
+    "original": "problems/2145-count-the-hidden-sequences/original/Solution.java",
+    "metadata": "problems/2145-count-the-hidden-sequences/metadata.json",
+    "sha256": "84d227cd27db6ccb6b8807983bd1586be58cf1681986bb695bb0a6f7eb685660"
+  },
+  {
+    "id": "2161",
+    "slug": "partition-array-according-to-given-pivot",
+    "original": "problems/2161-partition-array-according-to-given-pivot/original/Solution.java",
+    "metadata": "problems/2161-partition-array-according-to-given-pivot/metadata.json",
+    "sha256": "05b63304c0b47ff9a5433cae19d51e308c9a685a815832bfe725effb0867fc3f"
+  },
+  {
+    "id": "2176",
+    "slug": "count-equal-and-divisible-pairs-in-an-array",
+    "original": "problems/2176-count-equal-and-divisible-pairs-in-an-array/original/Solution.java",
+    "metadata": "problems/2176-count-equal-and-divisible-pairs-in-an-array/metadata.json",
+    "sha256": "14caa1d2e4a32b182aa51236e581d1bf02a2e3aa666ca694181a01babad49603"
+  },
+  {
+    "id": "2179",
+    "slug": "count-good-triplets-in-an-array",
+    "original": "problems/2179-count-good-triplets-in-an-array/original/Solution.java",
+    "metadata": "problems/2179-count-good-triplets-in-an-array/metadata.json",
+    "sha256": "5672429b17200f4808692b7c5084e67aa215e957e98689ed3d14a2cd0b6d658e"
+  },
+  {
+    "id": "2181",
+    "slug": "merge-nodes-in-between-zeros",
+    "original": "problems/2181-merge-nodes-in-between-zeros/original/Solution.java",
+    "metadata": "problems/2181-merge-nodes-in-between-zeros/metadata.json",
+    "sha256": "787955e2d6b3a74de702fe160fa6cfdb35196d704e8a1cec93203e7ae31ff6a3"
+  },
+  {
+    "id": "2182",
+    "slug": "construct-string-with-repeat-limit",
+    "original": "problems/2182-construct-string-with-repeat-limit/original/Solution.java",
+    "metadata": "problems/2182-construct-string-with-repeat-limit/metadata.json",
+    "sha256": "c5b8a34f4a44a064cd1aaf208917b08e49419fc1a09b392dcdba7eeff1c06be2"
+  },
+  {
+    "id": "2185",
+    "slug": "counting-words-with-a-given-prefix",
+    "original": "problems/2185-counting-words-with-a-given-prefix/original/Solution.java",
+    "metadata": "problems/2185-counting-words-with-a-given-prefix/metadata.json",
+    "sha256": "ef181b0f0fae79bbe6d6d99206982a8e1b4215530e19215c166c9b7c7291ad39"
+  },
+  {
+    "id": "2191",
+    "slug": "sort-the-jumbled-numbers",
+    "original": "problems/2191-sort-the-jumbled-numbers/original/Solution.java",
+    "metadata": "problems/2191-sort-the-jumbled-numbers/metadata.json",
+    "sha256": "b49b64443ef00bc26e97329b476c4eb1993caad65410a1403751da3ebcfa95e5"
+  },
+  {
+    "id": "2192",
+    "slug": "all-ancestors-of-a-node-in-a-directed-acyclic-graph",
+    "original": "problems/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph/original/Solution.java",
+    "metadata": "problems/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph/metadata.json",
+    "sha256": "d204ce3338894080461b0b9a8d4c9db7548823994b93577e817c247f9c7928a4"
+  },
+  {
+    "id": "2196",
+    "slug": "create-binary-tree-from-descriptions",
+    "original": "problems/2196-create-binary-tree-from-descriptions/original/Solution.java",
+    "metadata": "problems/2196-create-binary-tree-from-descriptions/metadata.json",
+    "sha256": "3bc292e4eb7a5550cf6a65e8f9d39f0293fd70640b7992f57b177302984eb4a2"
+  },
+  {
+    "id": "2206",
+    "slug": "divide-array-into-equal-pairs",
+    "original": "problems/2206-divide-array-into-equal-pairs/original/Solution.java",
+    "metadata": "problems/2206-divide-array-into-equal-pairs/metadata.json",
+    "sha256": "97388dc294651478f311f066f9dde44b56f1fe6df080d68c820d822bf6cdfb4a"
+  },
+  {
+    "id": "2220",
+    "slug": "minimum-bit-flips-to-convert-number",
+    "original": "problems/2220-minimum-bit-flips-to-convert-number/original/Solution.java",
+    "metadata": "problems/2220-minimum-bit-flips-to-convert-number/metadata.json",
+    "sha256": "90700e5ef18195ac55e1a0c12232ea9a225d315aff8a3733ed437dd66907b40b"
+  },
+  {
+    "id": "2226",
+    "slug": "maximum-candies-allocated-to-k-children",
+    "original": "problems/2226-maximum-candies-allocated-to-k-children/original/Solution.java",
+    "metadata": "problems/2226-maximum-candies-allocated-to-k-children/metadata.json",
+    "sha256": "af0ee260863d1f378ee7c4520a77e808363e7503adc54cb35af134509981a515"
+  },
+  {
+    "id": "2243",
+    "slug": "calculate-digit-sum-of-a-string",
+    "original": "problems/2243-calculate-digit-sum-of-a-string/original/Solution.java",
+    "metadata": "problems/2243-calculate-digit-sum-of-a-string/metadata.json",
+    "sha256": "646ffd34a06c7c05d5d81d89430f4e122225295b585c83c5c1a296ae0051b561"
+  },
+  {
+    "id": "2257",
+    "slug": "count-unguarded-cells-in-the-grid",
+    "original": "problems/2257-count-unguarded-cells-in-the-grid/original/Solution.java",
+    "metadata": "problems/2257-count-unguarded-cells-in-the-grid/metadata.json",
+    "sha256": "ac54148fca7babe4072dfb8a63ac1a0ec6da689dbb0a9a80a956bd41a6a75d27"
+  },
+  {
+    "id": "2270",
+    "slug": "number-of-ways-to-split-array",
+    "original": "problems/2270-number-of-ways-to-split-array/original/Solution.java",
+    "metadata": "problems/2270-number-of-ways-to-split-array/metadata.json",
+    "sha256": "2d4f6c41da7abdcf33e82f93f370b663cd8854655ebf22ed8134223861720bf3"
+  },
+  {
+    "id": "2275",
+    "slug": "largest-combination-with-bitwise-and-greater-than-zero",
+    "original": "problems/2275-largest-combination-with-bitwise-and-greater-than-zero/original/Solution.java",
+    "metadata": "problems/2275-largest-combination-with-bitwise-and-greater-than-zero/metadata.json",
+    "sha256": "2f117d626df7d1c73344f6b48a2a5287a58ae00240bb1f48d65ab8a655a20e55"
+  },
+  {
+    "id": "2285",
+    "slug": "maximum-total-importance-of-roads",
+    "original": "problems/2285-maximum-total-importance-of-roads/original/Solution.java",
+    "metadata": "problems/2285-maximum-total-importance-of-roads/metadata.json",
+    "sha256": "d1b3e0598151f8aed6303b06f1cfed7ba3e68a6010b7c0aabba2bd1372178a8a"
+  },
+  {
+    "id": "2290",
+    "slug": "minimum-obstacle-removal-to-reach-corner",
+    "original": "problems/2290-minimum-obstacle-removal-to-reach-corner/original/Solution.java",
+    "metadata": "problems/2290-minimum-obstacle-removal-to-reach-corner/metadata.json",
+    "sha256": "9e5fa7152fe01a9cca0572ac16423b8e8c8ffedd9fcfe7e515d69583e5cd5600"
+  },
+  {
+    "id": "2326",
+    "slug": "spiral-matrix-iv",
+    "original": "problems/2326-spiral-matrix-iv/original/Solution.java",
+    "metadata": "problems/2326-spiral-matrix-iv/metadata.json",
+    "sha256": "ebe34c98dd3403db32ca4ad5bb8d9a22d55d294687eaad1970e5ac8ca7b5b6b3"
+  },
+  {
+    "id": "2337",
+    "slug": "move-pieces-to-obtain-a-string",
+    "original": "problems/2337-move-pieces-to-obtain-a-string/original/Solution.java",
+    "metadata": "problems/2337-move-pieces-to-obtain-a-string/metadata.json",
+    "sha256": "646c15ca385037bfb477a1f915918673fabcf1f873f56ad8d0df9c9f7a4e9117"
+  },
+  {
+    "id": "2338",
+    "slug": "count-the-number-of-ideal-arrays",
+    "original": "problems/2338-count-the-number-of-ideal-arrays/original/Solution.java",
+    "metadata": "problems/2338-count-the-number-of-ideal-arrays/metadata.json",
+    "sha256": "b1c561101f83faa203e96f6bb0d36dcab3a40de7c1f11e5dcc4d23c9f1698cb0"
+  },
+  {
+    "id": "2342",
+    "slug": "max-sum-of-a-pair-with-equal-sum-of-digits",
+    "original": "problems/2342-max-sum-of-a-pair-with-equal-sum-of-digits/original/Solution.java",
+    "metadata": "problems/2342-max-sum-of-a-pair-with-equal-sum-of-digits/metadata.json",
+    "sha256": "0e20cef9aa00db1a68cb0917b216467d855c5d4cbd3cd407fcf9bc2ad674d5e7"
+  },
+  {
+    "id": "2349",
+    "slug": "design-a-number-container-system",
+    "original": "problems/2349-design-a-number-container-system/original/Solution.java",
+    "metadata": "problems/2349-design-a-number-container-system/metadata.json",
+    "sha256": "d0d1211c92f95bf0ad87a06a438cadfac56985855992291433a0350a59203be5"
+  },
+  {
+    "id": "2364",
+    "slug": "count-number-of-bad-pairs",
+    "original": "problems/2364-count-number-of-bad-pairs/original/Solution.java",
+    "metadata": "problems/2364-count-number-of-bad-pairs/metadata.json",
+    "sha256": "b57f13ba23931770ccf4b6e36513a7385241e4ef8f003d8acacc0fd43fa18ef8"
+  },
+  {
+    "id": "2375",
+    "slug": "construct-smallest-number-from-di-string",
+    "original": "problems/2375-construct-smallest-number-from-di-string/original/Solution.java",
+    "metadata": "problems/2375-construct-smallest-number-from-di-string/metadata.json",
+    "sha256": "a6d987ca43d8242a3655e98228a8a7bb8f2126087ac672633b6cc6654aa34c11"
+  },
+  {
+    "id": "2379",
+    "slug": "minimum-recolors-to-get-k-consecutive-black-blocks",
+    "original": "problems/2379-minimum-recolors-to-get-k-consecutive-black-blocks/original/Solution.java",
+    "metadata": "problems/2379-minimum-recolors-to-get-k-consecutive-black-blocks/metadata.json",
+    "sha256": "ed1f257f9ef73b362725b8f214367b5e738e743378eff8dc64f29784945660d1"
+  },
+  {
+    "id": "2381",
+    "slug": "shifting-letters-ii",
+    "original": "problems/2381-shifting-letters-ii/original/Solution.java",
+    "metadata": "problems/2381-shifting-letters-ii/metadata.json",
+    "sha256": "06e502af9b4dee865f165b8bd11dacaf72cddff698d40048abd45c2d061ab114"
+  },
+  {
+    "id": "2392",
+    "slug": "build-a-matrix-with-conditions",
+    "original": "problems/2392-build-a-matrix-with-conditions/original/Solution.java",
+    "metadata": "problems/2392-build-a-matrix-with-conditions/metadata.json",
+    "sha256": "79c0e47256631062f061e6ad0cfdaee83475e9359535f62bf055ba960bc01a3e"
+  },
+  {
+    "id": "2401",
+    "slug": "longest-nice-subarray",
+    "original": "problems/2401-longest-nice-subarray/original/Solution.java",
+    "metadata": "problems/2401-longest-nice-subarray/metadata.json",
+    "sha256": "b2ca364409f950694b663376e763d32f249a90c33bd89eb8dd77277abca1bfb4"
+  },
+  {
+    "id": "2406",
+    "slug": "divide-intervals-into-minimum-number-of-groups",
+    "original": "problems/2406-divide-intervals-into-minimum-number-of-groups/original/Solution.java",
+    "metadata": "problems/2406-divide-intervals-into-minimum-number-of-groups/metadata.json",
+    "sha256": "c77228b7d6aa08a685024c59c94e9e1074b668bd76de65ffb8f0a0ca74213709"
+  },
+  {
+    "id": "2415",
+    "slug": "reverse-odd-levels-of-binary-tree",
+    "original": "problems/2415-reverse-odd-levels-of-binary-tree/original/Solution.java",
+    "metadata": "problems/2415-reverse-odd-levels-of-binary-tree/metadata.json",
+    "sha256": "fcec12408f633bc8043b244438b7089c9cf1982ab9c0687b2e59cebe98dc3477"
+  },
+  {
+    "id": "2416",
+    "slug": "sum-of-prefix-scores-of-strings",
+    "original": "problems/2416-sum-of-prefix-scores-of-strings/original/Solution.java",
+    "metadata": "problems/2416-sum-of-prefix-scores-of-strings/metadata.json",
+    "sha256": "fc694ebf6528777af7e0607ac028d96302a7027d7c7c6334591eb7cd4e328d58"
+  },
+  {
+    "id": "2418",
+    "slug": "sort-the-people",
+    "original": "problems/2418-sort-the-people/original/Solution.java",
+    "metadata": "problems/2418-sort-the-people/metadata.json",
+    "sha256": "8e98a9b3a027dcaed63bfd6a616a830c0130aaa2a7842efd210af20c384c3bd7"
+  },
+  {
+    "id": "2419",
+    "slug": "longest-subarray-with-maximum-bitwise-and",
+    "original": "problems/2419-longest-subarray-with-maximum-bitwise-and/original/Solution.java",
+    "metadata": "problems/2419-longest-subarray-with-maximum-bitwise-and/metadata.json",
+    "sha256": "c7b631b58e46568397da1427ca7456497fba2dbd714918c55b616a56a4effb78"
+  },
+  {
+    "id": "2425",
+    "slug": "bitwise-xor-of-all-pairings",
+    "original": "problems/2425-bitwise-xor-of-all-pairings/original/Solution.java",
+    "metadata": "problems/2425-bitwise-xor-of-all-pairings/metadata.json",
+    "sha256": "c8eabb3636592f4a2f6fcfffdac44ce3969135f3be46859ccd35c7ad0f42ded6"
+  },
+  {
+    "id": "2429",
+    "slug": "minimize-xor",
+    "original": "problems/2429-minimize-xor/original/Solution.java",
+    "metadata": "problems/2429-minimize-xor/metadata.json",
+    "sha256": "da5ecf1ac4777c45aa01fa34113cb08e739c0f85052f4fed6fb843d647b6d181"
+  },
+  {
+    "id": "2441",
+    "slug": "largest-positive-integer-that-exists-with-its-negative",
+    "original": "problems/2441-largest-positive-integer-that-exists-with-its-negative/original/Solution.java",
+    "metadata": "problems/2441-largest-positive-integer-that-exists-with-its-negative/metadata.json",
+    "sha256": "9a7f667803ff68cec4093299464720719a89788b8635806045db1b6aed2cd46f"
+  },
+  {
+    "id": "2452",
+    "slug": "words-within-two-edits-of-dictionary",
+    "original": "problems/2452-words-within-two-edits-of-dictionary/original/Solution.java",
+    "metadata": "problems/2452-words-within-two-edits-of-dictionary/metadata.json",
+    "sha256": "fbfc596cb9894c062629bccc18b2954726be68747f5b09e9342d87e641279e98"
+  },
+  {
+    "id": "2458",
+    "slug": "height-of-binary-tree-after-subtree-removal-queries",
+    "original": "problems/2458-height-of-binary-tree-after-subtree-removal-queries/original/Solution.java",
+    "metadata": "problems/2458-height-of-binary-tree-after-subtree-removal-queries/metadata.json",
+    "sha256": "3e8673ed51b2e73b9e19da9a71e60f5973675b34c0f8ad0250af429f6de85f70"
+  },
+  {
+    "id": "2460",
+    "slug": "apply-operations-to-an-array",
+    "original": "problems/2460-apply-operations-to-an-array/original/Solution.java",
+    "metadata": "problems/2460-apply-operations-to-an-array/metadata.json",
+    "sha256": "603f2de2b2efc2a6797afe19b41c45929581447027665ff84cdcf67ee12f74b0"
+  },
+  {
+    "id": "2461",
+    "slug": "maximum-sum-of-distinct-subarrays-with-length-k",
+    "original": "problems/2461-maximum-sum-of-distinct-subarrays-with-length-k/original/Solution.java",
+    "metadata": "problems/2461-maximum-sum-of-distinct-subarrays-with-length-k/metadata.json",
+    "sha256": "005f367c2d729160d30fbb359af2b9700185c60648634dbf7a1d3c39ac3e0754"
+  },
+  {
+    "id": "2463",
+    "slug": "minimum-total-distance-traveled",
+    "original": "problems/2463-minimum-total-distance-traveled/original/Solution.java",
+    "metadata": "problems/2463-minimum-total-distance-traveled/metadata.json",
+    "sha256": "99ed72b1f8a3d705ca124ea9defb8d1fe04e445a2c96021eb9ef99bc254a6ce6"
+  },
+  {
+    "id": "2466",
+    "slug": "count-ways-to-build-good-strings",
+    "original": "problems/2466-count-ways-to-build-good-strings/original/Solution.java",
+    "metadata": "problems/2466-count-ways-to-build-good-strings/metadata.json",
+    "sha256": "379ae8e6e978e8b4f13acf22513983889801e26d6717810cdea5c4003f2da980"
+  },
+  {
+    "id": "2467",
+    "slug": "most-profitable-path-in-a-tree",
+    "original": "problems/2467-most-profitable-path-in-a-tree/original/Solution.java",
+    "metadata": "problems/2467-most-profitable-path-in-a-tree/metadata.json",
+    "sha256": "652a3fde7011334107865dd1ae8c5381c74cc2ce61610f06ac313d43cd337a71"
+  },
+  {
+    "id": "2471",
+    "slug": "minimum-number-of-operations-to-sort-a-binary-tree-by-level",
+    "original": "problems/2471-minimum-number-of-operations-to-sort-a-binary-tree-by-level/original/Solution.java",
+    "metadata": "problems/2471-minimum-number-of-operations-to-sort-a-binary-tree-by-level/metadata.json",
+    "sha256": "8c265ee257194777103e07567d99011bf341cae3b1338d5c7842f4593243e33b"
+  },
+  {
+    "id": "2486",
+    "slug": "append-characters-to-string-to-make-subsequence",
+    "original": "problems/2486-append-characters-to-string-to-make-subsequence/original/Solution.java",
+    "metadata": "problems/2486-append-characters-to-string-to-make-subsequence/metadata.json",
+    "sha256": "bb87f015c9ad93fd483870d37325c0386ed1745de90d7f216b6b9138a56c74bd"
+  },
+  {
+    "id": "2490",
+    "slug": "circular-sentence",
+    "original": "problems/2490-circular-sentence/original/Solution.java",
+    "metadata": "problems/2490-circular-sentence/metadata.json",
+    "sha256": "e39e56cfb34b9b09bfee8c741a71a15c50e474cae21259f110a78dda5eeeaf7b"
+  },
+  {
+    "id": "2491",
+    "slug": "divide-players-into-teams-of-equal-skill",
+    "original": "problems/2491-divide-players-into-teams-of-equal-skill/original/Solution.java",
+    "metadata": "problems/2491-divide-players-into-teams-of-equal-skill/metadata.json",
+    "sha256": "f7663e9909b3d6069dbabf189be602bae7f5d8b3cda7f049094e7696a167aedc"
+  },
+  {
+    "id": "2493",
+    "slug": "divide-nodes-into-the-maximum-number-of-groups",
+    "original": "problems/2493-divide-nodes-into-the-maximum-number-of-groups/original/Solution.java",
+    "metadata": "problems/2493-divide-nodes-into-the-maximum-number-of-groups/metadata.json",
+    "sha256": "dc8a46165bf92b7effd14cd832a790cb00ebaf3a41cd97d08d205bd613f211d2"
+  },
+  {
+    "id": "2501",
+    "slug": "longest-square-streak-in-an-array",
+    "original": "problems/2501-longest-square-streak-in-an-array/original/Solution.java",
+    "metadata": "problems/2501-longest-square-streak-in-an-array/metadata.json",
+    "sha256": "3bae93a31f2cd2074acfd0eb7bf707bb44181b4b6b896b5dfb6f30c6e54cb508"
+  },
+  {
+    "id": "2503",
+    "slug": "maximum-number-of-points-from-grid-queries",
+    "original": "problems/2503-maximum-number-of-points-from-grid-queries/original/Solution.java",
+    "metadata": "problems/2503-maximum-number-of-points-from-grid-queries/metadata.json",
+    "sha256": "0f37ea40a44b801e1973975b12a4130734cb16b93d774fd7f76948cd738d36d9"
+  },
+  {
+    "id": "2515",
+    "slug": "shortest-distance-to-target-string-in-a-circular-array",
+    "original": "problems/2515-shortest-distance-to-target-string-in-a-circular-array/original/Solution.java",
+    "metadata": "problems/2515-shortest-distance-to-target-string-in-a-circular-array/metadata.json",
+    "sha256": "d6a7cfcafb0aae8ee4dbef7cbab122653ca3d89e8fec1d57efce11398cdec90d"
+  },
+  {
+    "id": "2516",
+    "slug": "take-k-of-each-character-from-left-and-right",
+    "original": "problems/2516-take-k-of-each-character-from-left-and-right/original/Solution.java",
+    "metadata": "problems/2516-take-k-of-each-character-from-left-and-right/metadata.json",
+    "sha256": "8e0b296b5589659b133f78606ecb23567a40d5b4d8a4c73bfb312f68b39f24f6"
+  },
+  {
+    "id": "2523",
+    "slug": "closest-prime-numbers-in-range",
+    "original": "problems/2523-closest-prime-numbers-in-range/original/Solution.java",
+    "metadata": "problems/2523-closest-prime-numbers-in-range/metadata.json",
+    "sha256": "a8910fe86e17038be11e61cb57280e52f9468bab126574683c9702d4ce251243"
+  },
+  {
+    "id": "2529",
+    "slug": "maximum-count-of-positive-integer-and-negative-integer",
+    "original": "problems/2529-maximum-count-of-positive-integer-and-negative-integer/original/Solution.java",
+    "metadata": "problems/2529-maximum-count-of-positive-integer-and-negative-integer/metadata.json",
+    "sha256": "ed42774bab7c7f85d3fd330f81950467929cdc211d454e5325fbf61b61ff2306"
+  },
+  {
+    "id": "2530",
+    "slug": "maximal-score-after-applying-k-operations",
+    "original": "problems/2530-maximal-score-after-applying-k-operations/original/Solution.java",
+    "metadata": "problems/2530-maximal-score-after-applying-k-operations/metadata.json",
+    "sha256": "bf6e5a16823f4023d2c909d09029ed87999c88abb2a5e2f26014460703c0d412"
+  },
+  {
+    "id": "2537",
+    "slug": "count-the-number-of-good-subarrays",
+    "original": "problems/2537-count-the-number-of-good-subarrays/original/Solution.java",
+    "metadata": "problems/2537-count-the-number-of-good-subarrays/metadata.json",
+    "sha256": "a8a4e77e81b5a0450c4d774ef081754a9ccef828dbc985e09ef2cdc4f2060d8f"
+  },
+  {
+    "id": "2551",
+    "slug": "put-marbles-in-bags",
+    "original": "problems/2551-put-marbles-in-bags/original/Solution.java",
+    "metadata": "problems/2551-put-marbles-in-bags/metadata.json",
+    "sha256": "d442c9b3f1453415baf17059009f61aba8462d2b9e689b0f0ab1bef62b77a07d"
+  },
+  {
+    "id": "2554",
+    "slug": "maximum-number-of-integers-to-choose-from-a-range-i",
+    "original": "problems/2554-maximum-number-of-integers-to-choose-from-a-range-i/original/Solution.java",
+    "metadata": "problems/2554-maximum-number-of-integers-to-choose-from-a-range-i/metadata.json",
+    "sha256": "af142167f6c3d28824d92af886d565e2022f94ef66e5815a89b45ae124cb8c30"
+  },
+  {
+    "id": "2558",
+    "slug": "take-gifts-from-the-richest-pile",
+    "original": "problems/2558-take-gifts-from-the-richest-pile/original/Solution.java",
+    "metadata": "problems/2558-take-gifts-from-the-richest-pile/metadata.json",
+    "sha256": "dc282fb16a800fe29dee14cd57fd648dfab12057dc26fad1613dfde6b2de905a"
+  },
+  {
+    "id": "2559",
+    "slug": "count-vowel-strings-in-ranges",
+    "original": "problems/2559-count-vowel-strings-in-ranges/original/Solution.java",
+    "metadata": "problems/2559-count-vowel-strings-in-ranges/metadata.json",
+    "sha256": "4f671d05cac4af81d59b4a1bdf052424cb0c0ff2a3f4240b1389545f0ed71d1c"
+  },
+  {
+    "id": "2560",
+    "slug": "house-robber-iv",
+    "original": "problems/2560-house-robber-iv/original/Solution.java",
+    "metadata": "problems/2560-house-robber-iv/metadata.json",
+    "sha256": "5d17ab2c0d81a64dd6eae9594306b3b1290af12cfd3647746a20431e71f35f1e"
+  },
+  {
+    "id": "2563",
+    "slug": "count-the-number-of-fair-pairs",
+    "original": "problems/2563-count-the-number-of-fair-pairs/original/Solution.java",
+    "metadata": "problems/2563-count-the-number-of-fair-pairs/metadata.json",
+    "sha256": "d85f0c3695dbb5d5614950dc6aa9c1fb29928869a4f00188ea4b26de37d7c773"
+  },
+  {
+    "id": "2570",
+    "slug": "merge-two-2d-arrays-by-summing-values",
+    "original": "problems/2570-merge-two-2d-arrays-by-summing-values/original/Solution.java",
+    "metadata": "problems/2570-merge-two-2d-arrays-by-summing-values/metadata.json",
+    "sha256": "657e87447ff43023583b4694272fc01d15294df0a9c6c3c0c4084385ee76c241"
+  },
+  {
+    "id": "2573",
+    "slug": "find-the-string-with-lcp",
+    "original": "problems/2573-find-the-string-with-lcp/original/Solution.java",
+    "metadata": "problems/2573-find-the-string-with-lcp/metadata.json",
+    "sha256": "9882ced3f07356b13592c079db13e55d17b16234c743c9a975f869643b5c655f"
+  },
+  {
+    "id": "2577",
+    "slug": "minimum-time-to-visit-a-cell-in-a-grid",
+    "original": "problems/2577-minimum-time-to-visit-a-cell-in-a-grid/original/Solution.java",
+    "metadata": "problems/2577-minimum-time-to-visit-a-cell-in-a-grid/metadata.json",
+    "sha256": "0674144126428b8e38988973c04b9e6f4462ba537fce264efd05a47284e0dbbe"
+  },
+  {
+    "id": "2579",
+    "slug": "count-total-number-of-colored-cells",
+    "original": "problems/2579-count-total-number-of-colored-cells/original/Solution.java",
+    "metadata": "problems/2579-count-total-number-of-colored-cells/metadata.json",
+    "sha256": "0a95d6f20c56b403ec7cb633277f1fb651b1781ada40d600ce71294c4e3353ee"
+  },
+  {
+    "id": "2582",
+    "slug": "pass-the-pillow",
+    "original": "problems/2582-pass-the-pillow/original/Solution.java",
+    "metadata": "problems/2582-pass-the-pillow/metadata.json",
+    "sha256": "e31488a4d81da02b35ec551e9597aacfff32c995dd1a866bdba403fd0e774930"
+  },
+  {
+    "id": "2583",
+    "slug": "kth-largest-sum-in-a-binary-tree",
+    "original": "problems/2583-kth-largest-sum-in-a-binary-tree/original/Solution.java",
+    "metadata": "problems/2583-kth-largest-sum-in-a-binary-tree/metadata.json",
+    "sha256": "c4fd23c9e37d094b88c5eb401e6c5c370087731761637fa4c2b15d4317ae6a5d"
+  },
+  {
+    "id": "2593",
+    "slug": "find-score-of-an-array-after-marking-all-elements",
+    "original": "problems/2593-find-score-of-an-array-after-marking-all-elements/original/Solution.java",
+    "metadata": "problems/2593-find-score-of-an-array-after-marking-all-elements/metadata.json",
+    "sha256": "ac2ea069d61446956a1264d38a7267c398e830edfb73f9dacbb231646d455243"
+  },
+  {
+    "id": "2594",
+    "slug": "minimum-time-to-repair-cars",
+    "original": "problems/2594-minimum-time-to-repair-cars/original/Solution.java",
+    "metadata": "problems/2594-minimum-time-to-repair-cars/metadata.json",
+    "sha256": "75e870f1a2dcf85a6c9ffb927f46f7c0893bd95f5b1d25f46c8415aacbc1ff04"
+  },
+  {
+    "id": "2601",
+    "slug": "prime-subtraction-operation",
+    "original": "problems/2601-prime-subtraction-operation/original/Solution.java",
+    "metadata": "problems/2601-prime-subtraction-operation/metadata.json",
+    "sha256": "a90ca232e1ddf652f8723c0c0c3c09a493ae240e0730c652a29a6a39081f5fc2"
+  },
+  {
+    "id": "2615",
+    "slug": "sum-of-distances",
+    "original": "problems/2615-sum-of-distances/original/Solution.java",
+    "metadata": "problems/2615-sum-of-distances/metadata.json",
+    "sha256": "9b4a1d06e244a6949c76cf3cb526e9f8b97e59f49de0fae6a8114517d7273b38"
+  },
+  {
+    "id": "2620",
+    "slug": "counter",
+    "original": "problems/2620-counter/original/solution.js",
+    "metadata": "problems/2620-counter/metadata.json",
+    "sha256": "fe25edb75e3b75386e69178fa88d5ba748211dbb25019b9f1709de7ce6408ceb"
+  },
+  {
+    "id": "2641",
+    "slug": "cousins-in-binary-tree-ii",
+    "original": "problems/2641-cousins-in-binary-tree-ii/original/Solution.java",
+    "metadata": "problems/2641-cousins-in-binary-tree-ii/metadata.json",
+    "sha256": "16b71b9112bda2da5ecf6f24fcd0b96a27ad3f1174b1a009413061bd2b904175"
+  },
+  {
+    "id": "2657",
+    "slug": "find-the-prefix-common-array-of-two-arrays",
+    "original": "problems/2657-find-the-prefix-common-array-of-two-arrays/original/Solution.java",
+    "metadata": "problems/2657-find-the-prefix-common-array-of-two-arrays/metadata.json",
+    "sha256": "5f8986767e83b5c45b99c4f7cba8fe935637c9e159833be7eeab5e46049855d1"
+  },
+  {
+    "id": "2658",
+    "slug": "maximum-number-of-fish-in-a-grid",
+    "original": "problems/2658-maximum-number-of-fish-in-a-grid/original/Solution.java",
+    "metadata": "problems/2658-maximum-number-of-fish-in-a-grid/metadata.json",
+    "sha256": "ab466811efaa649974bf4445326032701cdaf440cd6f7aa78430c7a711005d2c"
+  },
+  {
+    "id": "2661",
+    "slug": "first-completely-painted-row-or-column",
+    "original": "problems/2661-first-completely-painted-row-or-column/original/Solution.java",
+    "metadata": "problems/2661-first-completely-painted-row-or-column/metadata.json",
+    "sha256": "019468348534a7ddb78e77fad77713a051c75397082d5656707a413f519a6307"
+  },
+  {
+    "id": "2665",
+    "slug": "counter-ii",
+    "original": "problems/2665-counter-ii/original/solution.js",
+    "metadata": "problems/2665-counter-ii/metadata.json",
+    "sha256": "b9b5ed313b0998c438931719574ec706243454091de948b38166ee0e63495ceb"
+  },
+  {
+    "id": "2667",
+    "slug": "create-hello-world-function",
+    "original": "problems/2667-create-hello-world-function/original/solution.js",
+    "metadata": "problems/2667-create-hello-world-function/metadata.json",
+    "sha256": "4fa46125047a253f3f96c918188358e2db3aee632157be8ef16f9b956f6873c9"
+  },
+  {
+    "id": "2678",
+    "slug": "number-of-senior-citizens",
+    "original": "problems/2678-number-of-senior-citizens/original/Solution.java",
+    "metadata": "problems/2678-number-of-senior-citizens/metadata.json",
+    "sha256": "7ce101585289918d3b855a7bde465fba1b1584dcdfd71a00b2408444218feb0f"
+  },
+  {
+    "id": "2683",
+    "slug": "neighboring-bitwise-xor",
+    "original": "problems/2683-neighboring-bitwise-xor/original/Solution.java",
+    "metadata": "problems/2683-neighboring-bitwise-xor/metadata.json",
+    "sha256": "87cc017f1683dc0f11f458a0c518b7ab89de1b6aaedf756dff74b0256c3743fd"
+  },
+  {
+    "id": "2684",
+    "slug": "maximum-number-of-moves-in-a-grid",
+    "original": "problems/2684-maximum-number-of-moves-in-a-grid/original/Solution.java",
+    "metadata": "problems/2684-maximum-number-of-moves-in-a-grid/metadata.json",
+    "sha256": "a28fd04f0b0bd7ca05cbe8532ac294ae0cb7bcfaa4ebabb1d0e8d253ff2f0ce4"
+  },
+  {
+    "id": "2685",
+    "slug": "count-the-number-of-complete-components",
+    "original": "problems/2685-count-the-number-of-complete-components/original/Solution.java",
+    "metadata": "problems/2685-count-the-number-of-complete-components/metadata.json",
+    "sha256": "7633def8e2c95f206eff199ef947b9dfd6389c6d091bbda8ba69ad69fd0cd227"
+  },
+  {
+    "id": "2696",
+    "slug": "minimum-string-length-after-removing-substrings",
+    "original": "problems/2696-minimum-string-length-after-removing-substrings/original/Solution.java",
+    "metadata": "problems/2696-minimum-string-length-after-removing-substrings/metadata.json",
+    "sha256": "20ac47e68a40e2eb0b2dc3071697e48ec5b9a863a9a95c446893647366e5d8b3"
+  },
+  {
+    "id": "2698",
+    "slug": "find-the-punishment-number-of-an-integer",
+    "original": "problems/2698-find-the-punishment-number-of-an-integer/original/Solution.java",
+    "metadata": "problems/2698-find-the-punishment-number-of-an-integer/metadata.json",
+    "sha256": "a05024988d70991c7cb96df148bd0424b0cfc2c24784680e657af69ea8c36bc5"
+  },
+  {
+    "id": "2699",
+    "slug": "modify-graph-edge-weights",
+    "original": "problems/2699-modify-graph-edge-weights/original/Solution.java",
+    "metadata": "problems/2699-modify-graph-edge-weights/metadata.json",
+    "sha256": "c8d1e2f219f5dc5daa34b5d26f23e5a58a7a559301ab03ce7963e7241eda0d84"
+  },
+  {
+    "id": "2704",
+    "slug": "to-be-or-not-to-be",
+    "original": "problems/2704-to-be-or-not-to-be/original/solution.js",
+    "metadata": "problems/2704-to-be-or-not-to-be/metadata.json",
+    "sha256": "f4b5860e54ac4a8f4e084283f97acbc324b112fe23c26b844da9eeecae3e0e4f"
+  },
+  {
+    "id": "2707",
+    "slug": "extra-characters-in-a-string",
+    "original": "problems/2707-extra-characters-in-a-string/original/Solution.java",
+    "metadata": "problems/2707-extra-characters-in-a-string/metadata.json",
+    "sha256": "edb525920b236f157785b7a050ddab5344aee09a6c35868127c001af1e40d999"
+  },
+  {
+    "id": "2751",
+    "slug": "robot-collisions",
+    "original": "problems/2751-robot-collisions/original/Solution.java",
+    "metadata": "problems/2751-robot-collisions/metadata.json",
+    "sha256": "1ffe885bdc3a8c9df2f0b1c1e1bbed79ddfd7ad4593ca3bc111970f962638447"
+  },
+  {
+    "id": "2762",
+    "slug": "continuous-subarrays",
+    "original": "problems/2762-continuous-subarrays/original/Solution.java",
+    "metadata": "problems/2762-continuous-subarrays/metadata.json",
+    "sha256": "538852ff1cbd4f9e7b5a5ab33cc2d1ddd11e72c21d7cbb95f20ed33d7bacbe97"
+  },
+  {
+    "id": "2770",
+    "slug": "maximum-number-of-jumps-to-reach-the-last-index",
+    "original": "problems/2770-maximum-number-of-jumps-to-reach-the-last-index/original/Solution.java",
+    "metadata": "problems/2770-maximum-number-of-jumps-to-reach-the-last-index/metadata.json",
+    "sha256": "3a4489678100a269c385feaf11f8979e6779df1b8d17924aeb6d8737e1d7192a"
+  },
+  {
+    "id": "2779",
+    "slug": "maximum-beauty-of-an-array-after-applying-operation",
+    "original": "problems/2779-maximum-beauty-of-an-array-after-applying-operation/original/Solution.java",
+    "metadata": "problems/2779-maximum-beauty-of-an-array-after-applying-operation/metadata.json",
+    "sha256": "6ca667e4b34c8c0692ff09d0e672b4a979bd1132e01daf6313b8d251e351d3ca"
+  },
+  {
+    "id": "2780",
+    "slug": "minimum-index-of-a-valid-split",
+    "original": "problems/2780-minimum-index-of-a-valid-split/original/Solution.java",
+    "metadata": "problems/2780-minimum-index-of-a-valid-split/metadata.json",
+    "sha256": "252287c1d821b73af48d35e175d7757e70dd65f7c9dfe4cf9cf5e2ae368c4b67"
+  },
+  {
+    "id": "2807",
+    "slug": "insert-greatest-common-divisors-in-linked-list",
+    "original": "problems/2807-insert-greatest-common-divisors-in-linked-list/original/Solution.java",
+    "metadata": "problems/2807-insert-greatest-common-divisors-in-linked-list/metadata.json",
+    "sha256": "27e6ca0c4172960dec56da03dcb6c0bd2d8da6c017b2782ae981ba4b2489aeb6"
+  },
+  {
+    "id": "2818",
+    "slug": "apply-operations-to-maximize-score",
+    "original": "problems/2818-apply-operations-to-maximize-score/original/Solution.java",
+    "metadata": "problems/2818-apply-operations-to-maximize-score/metadata.json",
+    "sha256": "415efcdb8233c941a8814f050d0de20489f3070a43d1a7ffd183795caf46c598"
+  },
+  {
+    "id": "2825",
+    "slug": "make-string-a-subsequence-using-cyclic-increments",
+    "original": "problems/2825-make-string-a-subsequence-using-cyclic-increments/original/Solution.java",
+    "metadata": "problems/2825-make-string-a-subsequence-using-cyclic-increments/metadata.json",
+    "sha256": "9337b3ee14debd3c076e5a0f020d7ad15178e0e0bbf708870da7ee3956a041ae"
+  },
+  {
+    "id": "2833",
+    "slug": "furthest-point-from-origin",
+    "original": "problems/2833-furthest-point-from-origin/original/Solution.java",
+    "metadata": "problems/2833-furthest-point-from-origin/metadata.json",
+    "sha256": "b5b3f4e08f6d6146b7e87cbbbc9de1691bb39160c736fa18c9d85ebfc349bd1b"
+  },
+  {
+    "id": "2839",
+    "slug": "check-if-strings-can-be-made-equal-with-operations-i",
+    "original": "problems/2839-check-if-strings-can-be-made-equal-with-operations-i/original/Solution.java",
+    "metadata": "problems/2839-check-if-strings-can-be-made-equal-with-operations-i/metadata.json",
+    "sha256": "ab2bbb321c98e8a517b6fa9d77b3df52bf737b1ecc64877ee998b7362843d398"
+  },
+  {
+    "id": "2840",
+    "slug": "check-if-strings-can-be-made-equal-with-operations-ii",
+    "original": "problems/2840-check-if-strings-can-be-made-equal-with-operations-ii/original/Solution.java",
+    "metadata": "problems/2840-check-if-strings-can-be-made-equal-with-operations-ii/metadata.json",
+    "sha256": "bc4d7ba00fb165b8b4b9ff654b0c595913e4bb6e9c7e713fc6727e84bb84c49b"
+  },
+  {
+    "id": "2843",
+    "slug": "count-symmetric-integers",
+    "original": "problems/2843-count-symmetric-integers/original/Solution.java",
+    "metadata": "problems/2843-count-symmetric-integers/metadata.json",
+    "sha256": "fbc3b70d898990bf051dc32006179e8c3f020008480765b46d74a4f399797fcd"
+  },
+  {
+    "id": "2872",
+    "slug": "maximum-number-of-k-divisible-components",
+    "original": "problems/2872-maximum-number-of-k-divisible-components/original/Solution.java",
+    "metadata": "problems/2872-maximum-number-of-k-divisible-components/metadata.json",
+    "sha256": "72da381cd7838583451778393199f8ec6360a271f1246dad5d6ff6b931eda030"
+  },
+  {
+    "id": "2873",
+    "slug": "maximum-value-of-an-ordered-triplet-i",
+    "original": "problems/2873-maximum-value-of-an-ordered-triplet-i/original/Solution.java",
+    "metadata": "problems/2873-maximum-value-of-an-ordered-triplet-i/metadata.json",
+    "sha256": "820fb1da3c31825cb3da571c0fb667d0694883701c513f6aade3240c5accf713"
+  },
+  {
+    "id": "2874",
+    "slug": "maximum-value-of-an-ordered-triplet-ii",
+    "original": "problems/2874-maximum-value-of-an-ordered-triplet-ii/original/Solution.java",
+    "metadata": "problems/2874-maximum-value-of-an-ordered-triplet-ii/metadata.json",
+    "sha256": "4d1b139b17665ee3bd62a547d42efcc61ef7e9f3c5188e1730b0ea0b87fbcecb"
+  },
+  {
+    "id": "2906",
+    "slug": "construct-product-matrix",
+    "original": "problems/2906-construct-product-matrix/original/Solution.java",
+    "metadata": "problems/2906-construct-product-matrix/metadata.json",
+    "sha256": "9b9803b444f29a94b6c0a4b0e1b5f2eaf1aa6b91c77bd20b5b39e0708c4776a3"
+  },
+  {
+    "id": "2914",
+    "slug": "minimum-number-of-changes-to-make-binary-string-beautiful",
+    "original": "problems/2914-minimum-number-of-changes-to-make-binary-string-beautiful/original/Solution.java",
+    "metadata": "problems/2914-minimum-number-of-changes-to-make-binary-string-beautiful/metadata.json",
+    "sha256": "c6056c50ac7aad241603574987aff20c108767bf5b079c201f872bd08f12030d"
+  },
+  {
+    "id": "2924",
+    "slug": "find-champion-ii",
+    "original": "problems/2924-find-champion-ii/original/Solution.java",
+    "metadata": "problems/2924-find-champion-ii/metadata.json",
+    "sha256": "58636e24394849368e8692693d9f6d3c7e625f4f7af4c9e8a5f3293c9cc97a0a"
+  },
+  {
+    "id": "2938",
+    "slug": "separate-black-and-white-balls",
+    "original": "problems/2938-separate-black-and-white-balls/original/Solution.java",
+    "metadata": "problems/2938-separate-black-and-white-balls/metadata.json",
+    "sha256": "e9fa3c156e9df9728d34ade1bcddb9b8ef8936a9ffc3062d4e7f5b430f817bc2"
+  },
+  {
+    "id": "2940",
+    "slug": "find-building-where-alice-and-bob-can-meet",
+    "original": "problems/2940-find-building-where-alice-and-bob-can-meet/original/Solution.java",
+    "metadata": "problems/2940-find-building-where-alice-and-bob-can-meet/metadata.json",
+    "sha256": "511096c724a673d69b607ef577e55d011719e1c5d08854fbbd0a1a993dbcd475"
+  },
+  {
+    "id": "2943",
+    "slug": "maximize-area-of-square-hole-in-grid",
+    "original": "problems/2943-maximize-area-of-square-hole-in-grid/original/Solution.java",
+    "metadata": "problems/2943-maximize-area-of-square-hole-in-grid/metadata.json",
+    "sha256": "466c5814c94e4d4a6bfcbf2fea404857726d7b1b04a56057ca23aa55bf85282b"
+  },
+  {
+    "id": "2946",
+    "slug": "matrix-similarity-after-cyclic-shifts",
+    "original": "problems/2946-matrix-similarity-after-cyclic-shifts/original/Solution.java",
+    "metadata": "problems/2946-matrix-similarity-after-cyclic-shifts/metadata.json",
+    "sha256": "0fb0575685a2eef8380140b74cd5b2619637467fbcb71f69733015de5fc26576"
+  },
+  {
+    "id": "2948",
+    "slug": "make-lexicographically-smallest-array-by-swapping-elements",
+    "original": "problems/2948-make-lexicographically-smallest-array-by-swapping-elements/original/Solution.java",
+    "metadata": "problems/2948-make-lexicographically-smallest-array-by-swapping-elements/metadata.json",
+    "sha256": "c7766f8fb0db23f9c984dd422c263525cf4a1aee1d49acfe17e8a161ca898ca5"
+  },
+  {
+    "id": "2965",
+    "slug": "find-missing-and-repeated-values",
+    "original": "problems/2965-find-missing-and-repeated-values/original/Solution.java",
+    "metadata": "problems/2965-find-missing-and-repeated-values/metadata.json",
+    "sha256": "2d57f987b82446fe0f63c79e299a59f0716c42627e33578c7f4eedad586fb06f"
+  },
+  {
+    "id": "2975",
+    "slug": "maximum-square-area-by-removing-fences-from-a-field",
+    "original": "problems/2975-maximum-square-area-by-removing-fences-from-a-field/original/Solution.java",
+    "metadata": "problems/2975-maximum-square-area-by-removing-fences-from-a-field/metadata.json",
+    "sha256": "eca3abdeaf3ee794152e6ec2b12d96538f4fff942264ad10b0f10e9ab2880cab"
+  },
+  {
+    "id": "2976",
+    "slug": "minimum-cost-to-convert-string-i",
+    "original": "problems/2976-minimum-cost-to-convert-string-i/original/Solution.java",
+    "metadata": "problems/2976-minimum-cost-to-convert-string-i/metadata.json",
+    "sha256": "f43aec63618d36e1bd094718564e230851c636441ba2671fdb84103a5426035e"
+  },
+  {
+    "id": "2977",
+    "slug": "minimum-cost-to-convert-string-ii",
+    "original": "problems/2977-minimum-cost-to-convert-string-ii/original/Solution.java",
+    "metadata": "problems/2977-minimum-cost-to-convert-string-ii/metadata.json",
+    "sha256": "91fc1294be99d64ffa10701b4a36c050cc87fd488fe4717e38b313a7c6b154d1"
+  },
+  {
+    "id": "2981",
+    "slug": "find-longest-special-substring-that-occurs-thrice-i",
+    "original": "problems/2981-find-longest-special-substring-that-occurs-thrice-i/original/Solution.java",
+    "metadata": "problems/2981-find-longest-special-substring-that-occurs-thrice-i/metadata.json",
+    "sha256": "2a14094a0d4306e1a219be7b63a63a80a13668b3bcfa5c897f77451afe05444a"
+  },
+  {
+    "id": "2999",
+    "slug": "count-the-number-of-powerful-integers",
+    "original": "problems/2999-count-the-number-of-powerful-integers/original/Solution.java",
+    "metadata": "problems/2999-count-the-number-of-powerful-integers/metadata.json",
+    "sha256": "cc81834bee598ff29847ae3ce58a8edf1f190fd7eea3aa3f0bd03c35b8b1de8b"
+  },
+  {
+    "id": "3010",
+    "slug": "divide-an-array-into-subarrays-with-minimum-cost-i",
+    "original": "problems/3010-divide-an-array-into-subarrays-with-minimum-cost-i/original/Solution.java",
+    "metadata": "problems/3010-divide-an-array-into-subarrays-with-minimum-cost-i/metadata.json",
+    "sha256": "c3662487b0706a26fb75ed052b42a561e5944f98a69de61c7047c06c55a3063d"
+  },
+  {
+    "id": "3011",
+    "slug": "find-if-array-can-be-sorted",
+    "original": "problems/3011-find-if-array-can-be-sorted/original/Solution.java",
+    "metadata": "problems/3011-find-if-array-can-be-sorted/metadata.json",
+    "sha256": "903caf3cfacee4b7bd9bb246727f0f75cb9f369739e3ce6dc7098523efb9099b"
+  },
+  {
+    "id": "3013",
+    "slug": "divide-an-array-into-subarrays-with-minimum-cost-ii",
+    "original": "problems/3013-divide-an-array-into-subarrays-with-minimum-cost-ii/original/Solution.java",
+    "metadata": "problems/3013-divide-an-array-into-subarrays-with-minimum-cost-ii/metadata.json",
+    "sha256": "4d1bc667c2dd309fd233a64b44af3693babbfceb4be588f74bba4d3f1f0074ab"
+  },
+  {
+    "id": "3016",
+    "slug": "minimum-number-of-pushes-to-type-word-ii",
+    "original": "problems/3016-minimum-number-of-pushes-to-type-word-ii/original/Solution.java",
+    "metadata": "problems/3016-minimum-number-of-pushes-to-type-word-ii/metadata.json",
+    "sha256": "016a73fba995510bb67f566c9d985bb4517d48dcf8df54c26fa961c63787d8f2"
+  },
+  {
+    "id": "3042",
+    "slug": "count-prefix-and-suffix-pairs-i",
+    "original": "problems/3042-count-prefix-and-suffix-pairs-i/original/Solution.java",
+    "metadata": "problems/3042-count-prefix-and-suffix-pairs-i/metadata.json",
+    "sha256": "9ba6702db072cd44e1388e5b2af4c890ba312a59b7d6d0a279e522956435e8e6"
+  },
+  {
+    "id": "3043",
+    "slug": "find-the-length-of-the-longest-common-prefix",
+    "original": "problems/3043-find-the-length-of-the-longest-common-prefix/original/Solution.java",
+    "metadata": "problems/3043-find-the-length-of-the-longest-common-prefix/metadata.json",
+    "sha256": "402dcf617e9b0522397370e6d3b3b062a952d5a9ecd085a21c78a16de146eb37"
+  },
+  {
+    "id": "3047",
+    "slug": "find-the-largest-area-of-square-inside-two-rectangles",
+    "original": "problems/3047-find-the-largest-area-of-square-inside-two-rectangles/original/Solution.java",
+    "metadata": "problems/3047-find-the-largest-area-of-square-inside-two-rectangles/metadata.json",
+    "sha256": "7c039614fd435a86ca1c140bbcdffe28cca995564faf68f384625acec3a82c1e"
+  },
+  {
+    "id": "3066",
+    "slug": "minimum-operations-to-exceed-threshold-value-ii",
+    "original": "problems/3066-minimum-operations-to-exceed-threshold-value-ii/original/Solution.java",
+    "metadata": "problems/3066-minimum-operations-to-exceed-threshold-value-ii/metadata.json",
+    "sha256": "a7dd5438f9595374c346eb83d5e4ac65015d5fa85b29d8f54e549da2fd8e5882"
+  },
+  {
+    "id": "3070",
+    "slug": "count-submatrices-with-top-left-element-and-sum-less-than-k",
+    "original": "problems/3070-count-submatrices-with-top-left-element-and-sum-less-than-k/original/Solution.java",
+    "metadata": "problems/3070-count-submatrices-with-top-left-element-and-sum-less-than-k/metadata.json",
+    "sha256": "3c3ad7215bda078c9ea6c7c197a63658cd3e57f93ba865daa43ad9c5f8c879c4"
+  },
+  {
+    "id": "3097",
+    "slug": "shortest-subarray-with-or-at-least-k-ii",
+    "original": "problems/3097-shortest-subarray-with-or-at-least-k-ii/original/Solution.java",
+    "metadata": "problems/3097-shortest-subarray-with-or-at-least-k-ii/metadata.json",
+    "sha256": "50b473c8acb1da818db39339206e5875a74c70dae858ff5bca3d652ee877909d"
+  },
+  {
+    "id": "3105",
+    "slug": "longest-strictly-increasing-or-strictly-decreasing-subarray",
+    "original": "problems/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/original/Solution.java",
+    "metadata": "problems/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/metadata.json",
+    "sha256": "5fa73f2b0667b45a2ac6052a57a3e8a938b934de80a385f161edefd68154dd7f"
+  },
+  {
+    "id": "3108",
+    "slug": "minimum-cost-walk-in-weighted-graph",
+    "original": "problems/3108-minimum-cost-walk-in-weighted-graph/original/Solution.java",
+    "metadata": "problems/3108-minimum-cost-walk-in-weighted-graph/metadata.json",
+    "sha256": "43cc167a870358880d9352703351777bb3e8790968fcf20e8be2df2891d50f5b"
+  },
+  {
+    "id": "3110",
+    "slug": "score-of-a-string",
+    "original": "problems/3110-score-of-a-string/original/Solution.java",
+    "metadata": "problems/3110-score-of-a-string/metadata.json",
+    "sha256": "4339719f4560aa7dba092ff599dda18202965cde9270364b4a5ad1ba5dd11816"
+  },
+  {
+    "id": "3129",
+    "slug": "find-all-possible-stable-binary-arrays-i",
+    "original": "problems/3129-find-all-possible-stable-binary-arrays-i/original/Solution.java",
+    "metadata": "problems/3129-find-all-possible-stable-binary-arrays-i/metadata.json",
+    "sha256": "a1bd79a25e44ef9281e658c1fef7415ae3c113651689dc0390986b1ba3519319"
+  },
+  {
+    "id": "3133",
+    "slug": "minimum-array-end",
+    "original": "problems/3133-minimum-array-end/original/Solution.java",
+    "metadata": "problems/3133-minimum-array-end/metadata.json",
+    "sha256": "7d5d1736d898b75738aff7e18394303ef1f44a1f0256de73501fa0a83cf5e3ee"
+  },
+  {
+    "id": "3151",
+    "slug": "special-array-i",
+    "original": "problems/3151-special-array-i/original/Solution.java",
+    "metadata": "problems/3151-special-array-i/metadata.json",
+    "sha256": "3c19a0987a8084d506f10581cc1eebd6c450291171d03f1dbb5b4aa3a6c9c894"
+  },
+  {
+    "id": "3152",
+    "slug": "special-array-ii",
+    "original": "problems/3152-special-array-ii/original/Solution.java",
+    "metadata": "problems/3152-special-array-ii/metadata.json",
+    "sha256": "5bb2624f7f749dc92fdb10060ec523e6431143a830103ca8266c6f6e6d09e848"
+  },
+  {
+    "id": "3160",
+    "slug": "find-the-number-of-distinct-colors-among-the-balls",
+    "original": "problems/3160-find-the-number-of-distinct-colors-among-the-balls/original/Solution.java",
+    "metadata": "problems/3160-find-the-number-of-distinct-colors-among-the-balls/metadata.json",
+    "sha256": "0e0f1f955f3daa31649c67526058cc820d5d9fb9786f197a6d14d3e3221a2d17"
+  },
+  {
+    "id": "3163",
+    "slug": "string-compression-iii",
+    "original": "problems/3163-string-compression-iii/original/Solution.java",
+    "metadata": "problems/3163-string-compression-iii/metadata.json",
+    "sha256": "21a30bbb1c81aa85820c75eaf4dbc2ba2fa95d2e6d1f703dd8e64941c78b1f64"
+  },
+  {
+    "id": "3169",
+    "slug": "count-days-without-meetings",
+    "original": "problems/3169-count-days-without-meetings/original/Solution.java",
+    "metadata": "problems/3169-count-days-without-meetings/metadata.json",
+    "sha256": "447889ad9e8bce25d613b992d931b51b96001a81fe48b7bcbd25ebda580d773b"
+  },
+  {
+    "id": "3174",
+    "slug": "clear-digits",
+    "original": "problems/3174-clear-digits/original/Solution.java",
+    "metadata": "problems/3174-clear-digits/metadata.json",
+    "sha256": "548599b3475c9decb9998feaa2b9f0ed9e3b9c460be53edf09ac8b5b50407a9c"
+  },
+  {
+    "id": "3184",
+    "slug": "count-pairs-that-form-a-complete-day-i",
+    "original": "problems/3184-count-pairs-that-form-a-complete-day-i/original/Solution.java",
+    "metadata": "problems/3184-count-pairs-that-form-a-complete-day-i/metadata.json",
+    "sha256": "0ce7c271604f4686e21632731db2d54ae219eefc664af18229194356602f2909"
+  },
+  {
+    "id": "3191",
+    "slug": "minimum-operations-to-make-binary-array-elements-equal-to-one-i",
+    "original": "problems/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i/original/Solution.java",
+    "metadata": "problems/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i/metadata.json",
+    "sha256": "8ddb2d9b6e9f00ff9c69db531ab9399ea0c148ae5a605b81344f41f482173838"
+  },
+  {
+    "id": "3203",
+    "slug": "find-minimum-diameter-after-merging-two-trees",
+    "original": "problems/3203-find-minimum-diameter-after-merging-two-trees/original/Solution.java",
+    "metadata": "problems/3203-find-minimum-diameter-after-merging-two-trees/metadata.json",
+    "sha256": "54b2ec9d1d920ff0a957c0647fdd89ae2fc05045486153b5bc631321a73fe858"
+  },
+  {
+    "id": "3208",
+    "slug": "alternating-groups-ii",
+    "original": "problems/3208-alternating-groups-ii/original/Solution.java",
+    "metadata": "problems/3208-alternating-groups-ii/metadata.json",
+    "sha256": "5c48f109e498ff52774d8f5c478af00b006d070234e2f0a7ec987f280dc9112b"
+  },
+  {
+    "id": "3212",
+    "slug": "count-submatrices-with-equal-frequency-of-x-and-y",
+    "original": "problems/3212-count-submatrices-with-equal-frequency-of-x-and-y/original/Solution.java",
+    "metadata": "problems/3212-count-submatrices-with-equal-frequency-of-x-and-y/metadata.json",
+    "sha256": "bd9f979d21301a95518d40115d83fce054750407c604e2876c89c912e3c4d82d"
+  },
+  {
+    "id": "3217",
+    "slug": "delete-nodes-from-linked-list-present-in-array",
+    "original": "problems/3217-delete-nodes-from-linked-list-present-in-array/original/Solution.java",
+    "metadata": "problems/3217-delete-nodes-from-linked-list-present-in-array/metadata.json",
+    "sha256": "370ef688939da6ce9a2b6942cadce2761bb1cb04855a90147503f658ce3fc3b9"
+  },
+  {
+    "id": "3223",
+    "slug": "minimum-length-of-string-after-operations",
+    "original": "problems/3223-minimum-length-of-string-after-operations/original/Solution.java",
+    "metadata": "problems/3223-minimum-length-of-string-after-operations/metadata.json",
+    "sha256": "3581b787963d7459cb8899e36cd3b0c383b1417408cb9997dec555c7e00ff8f3"
+  },
+  {
+    "id": "3225",
+    "slug": "maximum-score-from-grid-operations",
+    "original": "problems/3225-maximum-score-from-grid-operations/original/Solution.java",
+    "metadata": "problems/3225-maximum-score-from-grid-operations/metadata.json",
+    "sha256": "a04d2d20b6f16d7dff8c93ee1404aa771ba5ee073b6c05580c9e9ad11908e2a0"
+  },
+  {
+    "id": "3243",
+    "slug": "shortest-distance-after-road-addition-queries-i",
+    "original": "problems/3243-shortest-distance-after-road-addition-queries-i/original/Solution.java",
+    "metadata": "problems/3243-shortest-distance-after-road-addition-queries-i/metadata.json",
+    "sha256": "fa03dc0263bef50f82e14e4b393e7d950579d0059907b003ff54afccb1210971"
+  },
+  {
+    "id": "3254",
+    "slug": "find-the-power-of-k-size-subarrays-i",
+    "original": "problems/3254-find-the-power-of-k-size-subarrays-i/original/Solution.java",
+    "metadata": "problems/3254-find-the-power-of-k-size-subarrays-i/metadata.json",
+    "sha256": "f8d334e81fb8b5c669a9e154f8c8114c5dd40ea568396beec9e19b78ba8847c1"
+  },
+  {
+    "id": "3264",
+    "slug": "final-array-state-after-k-multiplication-operations-i",
+    "original": "problems/3264-final-array-state-after-k-multiplication-operations-i/original/Solution.java",
+    "metadata": "problems/3264-final-array-state-after-k-multiplication-operations-i/metadata.json",
+    "sha256": "67de6062c25a5b4130c797063eb5a823ee349f0bbdabeaacd82b9171cd754c28"
+  },
+  {
+    "id": "3272",
+    "slug": "find-the-count-of-good-integers",
+    "original": "problems/3272-find-the-count-of-good-integers/original/Solution.java",
+    "metadata": "problems/3272-find-the-count-of-good-integers/metadata.json",
+    "sha256": "69f69b4872f70dc625cfe7276123b6ece5127d48248691b7bf9de75382e57042"
+  },
+  {
+    "id": "3296",
+    "slug": "minimum-number-of-seconds-to-make-mountain-height-zero",
+    "original": "problems/3296-minimum-number-of-seconds-to-make-mountain-height-zero/original/Solution.java",
+    "metadata": "problems/3296-minimum-number-of-seconds-to-make-mountain-height-zero/metadata.json",
+    "sha256": "3c1012b456d87292bd08d1434f02075fe9c7b712a713e7842dfecf4c1b95b112"
+  },
+  {
+    "id": "3306",
+    "slug": "count-of-substrings-containing-every-vowel-and-k-consonants-ii",
+    "original": "problems/3306-count-of-substrings-containing-every-vowel-and-k-consonants-ii/original/Solution.java",
+    "metadata": "problems/3306-count-of-substrings-containing-every-vowel-and-k-consonants-ii/metadata.json",
+    "sha256": "d112d19c05ec2ee38d0552a2baa744b6f84c250dd1215ae5958e9467129fcc7c"
+  },
+  {
+    "id": "3314",
+    "slug": "construct-the-minimum-bitwise-array-i",
+    "original": "problems/3314-construct-the-minimum-bitwise-array-i/original/Solution.java",
+    "metadata": "problems/3314-construct-the-minimum-bitwise-array-i/metadata.json",
+    "sha256": "a437c2d45eb70b5aba9457cadcdfd2107b77ef4c7dccc81917602e5350d2e2f4"
+  },
+  {
+    "id": "3315",
+    "slug": "construct-the-minimum-bitwise-array-ii",
+    "original": "problems/3315-construct-the-minimum-bitwise-array-ii/original/Solution.java",
+    "metadata": "problems/3315-construct-the-minimum-bitwise-array-ii/metadata.json",
+    "sha256": "e2dab7f043845c2c6317bb402308362d963b52f27f1c8374be66f528c565a2db"
+  },
+  {
+    "id": "3356",
+    "slug": "zero-array-transformation-ii",
+    "original": "problems/3356-zero-array-transformation-ii/original/Solution.java",
+    "metadata": "problems/3356-zero-array-transformation-ii/metadata.json",
+    "sha256": "070305f289fafc9af5b3cd31b608d860555ea731ab7fae8bb4ab9619a867968c"
+  },
+  {
+    "id": "3375",
+    "slug": "minimum-operations-to-make-array-values-equal-to-k",
+    "original": "problems/3375-minimum-operations-to-make-array-values-equal-to-k/original/Solution.java",
+    "metadata": "problems/3375-minimum-operations-to-make-array-values-equal-to-k/metadata.json",
+    "sha256": "105652d63a117892fccb4b2100516fd8a2a536dd79c7290cbfe3c14f50ec8c6b"
+  },
+  {
+    "id": "3379",
+    "slug": "transformed-array",
+    "original": "problems/3379-transformed-array/original/Solution.java",
+    "metadata": "problems/3379-transformed-array/metadata.json",
+    "sha256": "18b36c21e444d196e2146a920fee11de32d12cc8677bc2a85f5e7e494288a7e5"
+  },
+  {
+    "id": "3394",
+    "slug": "check-if-grid-can-be-cut-into-sections",
+    "original": "problems/3394-check-if-grid-can-be-cut-into-sections/original/Solution.java",
+    "metadata": "problems/3394-check-if-grid-can-be-cut-into-sections/metadata.json",
+    "sha256": "f31cd32b30ec6c6449852452352badaf8465f1fbaf3fe64923a1080a29f673f3"
+  },
+  {
+    "id": "3396",
+    "slug": "minimum-number-of-operations-to-make-elements-in-array-distinct",
+    "original": "problems/3396-minimum-number-of-operations-to-make-elements-in-array-distinct/original/Solution.java",
+    "metadata": "problems/3396-minimum-number-of-operations-to-make-elements-in-array-distinct/metadata.json",
+    "sha256": "a184ed036cffeb8bf75bfe4abf61fe94821f3d8325d26affba911be75eea17a5"
+  },
+  {
+    "id": "3418",
+    "slug": "maximum-amount-of-money-robot-can-earn",
+    "original": "problems/3418-maximum-amount-of-money-robot-can-earn/original/Solution.java",
+    "metadata": "problems/3418-maximum-amount-of-money-robot-can-earn/metadata.json",
+    "sha256": "1c43d28a3d9e3b380286bb87b546dd3142499550b760b05084cdd523ac72695d"
+  },
+  {
+    "id": "3453",
+    "slug": "separate-squares-i",
+    "original": "problems/3453-separate-squares-i/original/Solution.java",
+    "metadata": "problems/3453-separate-squares-i/metadata.json",
+    "sha256": "1cfbe76d061505935f9ccd8dcda7beb40b6c776609ed758d97473c043c10b444"
+  },
+  {
+    "id": "3454",
+    "slug": "separate-squares-ii",
+    "original": "problems/3454-separate-squares-ii/original/Solution.java",
+    "metadata": "problems/3454-separate-squares-ii/metadata.json",
+    "sha256": "85aa3159d0cdc9ca18cc340427dabfcc5cdd89d9923c109518dbdbc798a875f9"
+  },
+  {
+    "id": "3464",
+    "slug": "maximize-the-distance-between-points-on-a-square",
+    "original": "problems/3464-maximize-the-distance-between-points-on-a-square/original/Solution.java",
+    "metadata": "problems/3464-maximize-the-distance-between-points-on-a-square/metadata.json",
+    "sha256": "610367dfd30affdcd961214d87664cfb9c5bb89a092d367cd0d4c66d77df4fcd"
+  },
+  {
+    "id": "3474",
+    "slug": "lexicographically-smallest-generated-string",
+    "original": "problems/3474-lexicographically-smallest-generated-string/original/Solution.java",
+    "metadata": "problems/3474-lexicographically-smallest-generated-string/metadata.json",
+    "sha256": "7d8cc1580626382dc1ba365691aeefd71d3ac180f47bcfd0036cae74228d2e28"
+  },
+  {
+    "id": "3488",
+    "slug": "closest-equal-element-queries",
+    "original": "problems/3488-closest-equal-element-queries/original/Solution.java",
+    "metadata": "problems/3488-closest-equal-element-queries/metadata.json",
+    "sha256": "7b13b2ec8f97f738287d5e81cd429fa680c9c1b2d7796ff835af1ead0c8eaefe"
+  },
+  {
+    "id": "3507",
+    "slug": "minimum-pair-removal-to-sort-array-i",
+    "original": "problems/3507-minimum-pair-removal-to-sort-array-i/original/Solution.java",
+    "metadata": "problems/3507-minimum-pair-removal-to-sort-array-i/metadata.json",
+    "sha256": "630bacc431812ff48d2dfaaaf8c32ca4cbea35044a186b72460c01a91b10cc8d"
+  },
+  {
+    "id": "3510",
+    "slug": "minimum-pair-removal-to-sort-array-ii",
+    "original": "problems/3510-minimum-pair-removal-to-sort-array-ii/original/Solution.java",
+    "metadata": "problems/3510-minimum-pair-removal-to-sort-array-ii/metadata.json",
+    "sha256": "a1f195171a62b1bdfa8b41d8855288ef10905ad3e635892a33496b76b2d5db4a"
+  },
+  {
+    "id": "3546",
+    "slug": "equal-sum-grid-partition-i",
+    "original": "problems/3546-equal-sum-grid-partition-i/original/Solution.java",
+    "metadata": "problems/3546-equal-sum-grid-partition-i/metadata.json",
+    "sha256": "3c10cccab25bf8a33fb5ffbae71ae8fea0318a60d594368bef4ad2388414bf0b"
+  },
+  {
+    "id": "3548",
+    "slug": "equal-sum-grid-partition-ii",
+    "original": "problems/3548-equal-sum-grid-partition-ii/original/Solution.java",
+    "metadata": "problems/3548-equal-sum-grid-partition-ii/metadata.json",
+    "sha256": "d4f3bf91b5344b417203d7a744759ba3b9d25912e351dbf6e56fbec59922f234"
+  },
+  {
+    "id": "3567",
+    "slug": "minimum-absolute-difference-in-sliding-submatrix",
+    "original": "problems/3567-minimum-absolute-difference-in-sliding-submatrix/original/Solution.java",
+    "metadata": "problems/3567-minimum-absolute-difference-in-sliding-submatrix/metadata.json",
+    "sha256": "6f3b3a929ed5fbd13d9a0fd4f94d670646bbf7b468acd08869a9cb493f2a8649"
+  },
+  {
+    "id": "3577",
+    "slug": "count-the-number-of-computer-unlocking-permutations",
+    "original": "problems/3577-count-the-number-of-computer-unlocking-permutations/original/Solution.java",
+    "metadata": "problems/3577-count-the-number-of-computer-unlocking-permutations/metadata.json",
+    "sha256": "7ab204f6618830b1fc37fcf5d74197df235a50969049a8668f451f8a48b1fb81"
+  },
+  {
+    "id": "3600",
+    "slug": "maximize-spanning-tree-stability-with-upgrades",
+    "original": "problems/3600-maximize-spanning-tree-stability-with-upgrades/original/Solution.java",
+    "metadata": "problems/3600-maximize-spanning-tree-stability-with-upgrades/metadata.json",
+    "sha256": "476db24bfe60c393f54998e00192a728fa910e31096c361ac4e64307cb860e58"
+  },
+  {
+    "id": "3629",
+    "slug": "minimum-jumps-to-reach-end-via-prime-teleportation",
+    "original": "problems/3629-minimum-jumps-to-reach-end-via-prime-teleportation/original/Solution.java",
+    "metadata": "problems/3629-minimum-jumps-to-reach-end-via-prime-teleportation/metadata.json",
+    "sha256": "c456106d0bfc23d69757675f713e6b7c78af99bcb269200bb6d6602cd19c460d"
+  },
+  {
+    "id": "3634",
+    "slug": "minimum-removals-to-balance-array",
+    "original": "problems/3634-minimum-removals-to-balance-array/original/Solution.java",
+    "metadata": "problems/3634-minimum-removals-to-balance-array/metadata.json",
+    "sha256": "a55f3dc8a01df2f7f841ef52c3cd0cc8b1fe56544efdd4af240d0f6d8938251c"
+  },
+  {
+    "id": "3637",
+    "slug": "trionic-array-i",
+    "original": "problems/3637-trionic-array-i/original/Solution.java",
+    "metadata": "problems/3637-trionic-array-i/metadata.json",
+    "sha256": "3e64422ff78db818490f7ef2fe2c99cf0c3613a6bc86b59b5f8d1ce74da2a5a3"
+  },
+  {
+    "id": "3640",
+    "slug": "trionic-array-ii",
+    "original": "problems/3640-trionic-array-ii/original/Solution.java",
+    "metadata": "problems/3640-trionic-array-ii/metadata.json",
+    "sha256": "545bcd0b489a3927434118d92e9afcbb453cd1310348134238f6912974b19e09"
+  },
+  {
+    "id": "3643",
+    "slug": "flip-square-submatrix-vertically",
+    "original": "problems/3643-flip-square-submatrix-vertically/original/Solution.java",
+    "metadata": "problems/3643-flip-square-submatrix-vertically/metadata.json",
+    "sha256": "f3a05c3b5611203a04dcab593d42220c39c56d2c0c54b0d67d090fa190fbd99f"
+  },
+  {
+    "id": "3650",
+    "slug": "minimum-cost-path-with-edge-reversals",
+    "original": "problems/3650-minimum-cost-path-with-edge-reversals/original/Solution.java",
+    "metadata": "problems/3650-minimum-cost-path-with-edge-reversals/metadata.json",
+    "sha256": "d19fe9097a75fc4cf5e79c5fd3ad95a1a16dea2540bd2d9423fba037958e2392"
+  },
+  {
+    "id": "3651",
+    "slug": "minimum-cost-path-with-teleportations",
+    "original": "problems/3651-minimum-cost-path-with-teleportations/original/Solution.java",
+    "metadata": "problems/3651-minimum-cost-path-with-teleportations/metadata.json",
+    "sha256": "1f87a56baeb2543fac394e6f9c631f09d0833a7a867ddb594463f0d4afb5cfc8"
+  },
+  {
+    "id": "3653",
+    "slug": "xor-after-range-multiplication-queries-i",
+    "original": "problems/3653-xor-after-range-multiplication-queries-i/original/Solution.java",
+    "metadata": "problems/3653-xor-after-range-multiplication-queries-i/metadata.json",
+    "sha256": "2bc0d44cc89faf371759c96c7629d44eb0c4692de893009005483b913b798051"
+  },
+  {
+    "id": "3655",
+    "slug": "xor-after-range-multiplication-queries-ii",
+    "original": "problems/3655-xor-after-range-multiplication-queries-ii/original/Solution.java",
+    "metadata": "problems/3655-xor-after-range-multiplication-queries-ii/metadata.json",
+    "sha256": "2f246115875f04d8a999fed83ec2c4d95feee99fc9b668481421869ebc0a4abb"
+  },
+  {
+    "id": "3661",
+    "slug": "maximum-walls-destroyed-by-robots",
+    "original": "problems/3661-maximum-walls-destroyed-by-robots/original/Solution.java",
+    "metadata": "problems/3661-maximum-walls-destroyed-by-robots/metadata.json",
+    "sha256": "d4a9641b01ca70ba69196835af8ef74254770fcc20f7fa5e92f7018493af75e3"
+  },
+  {
+    "id": "3666",
+    "slug": "minimum-operations-to-equalize-binary-string",
+    "original": "problems/3666-minimum-operations-to-equalize-binary-string/original/Solution.java",
+    "metadata": "problems/3666-minimum-operations-to-equalize-binary-string/metadata.json",
+    "sha256": "858c9a5a50236c64f471241781845c5ce22e8b2b27d1163bc6fef7c4a5ee0f59"
+  },
+  {
+    "id": "3713",
+    "slug": "longest-balanced-substring-i",
+    "original": "problems/3713-longest-balanced-substring-i/original/Solution.java",
+    "metadata": "problems/3713-longest-balanced-substring-i/metadata.json",
+    "sha256": "91ae24a69fa3c30f80381148245b0024b0ebd2e2a5af66e3a965068130a3d1ed"
+  },
+  {
+    "id": "3714",
+    "slug": "longest-balanced-substring-ii",
+    "original": "problems/3714-longest-balanced-substring-ii/original/Solution.java",
+    "metadata": "problems/3714-longest-balanced-substring-ii/metadata.json",
+    "sha256": "b0486aede5f77cf715476a9728ef508c9d293db026a79a73ff7bc2d690c443d6"
+  },
+  {
+    "id": "3719",
+    "slug": "longest-balanced-subarray-i",
+    "original": "problems/3719-longest-balanced-subarray-i/original/Solution.java",
+    "metadata": "problems/3719-longest-balanced-subarray-i/metadata.json",
+    "sha256": "0267fe2d022d33c5cf997a8fa2fe25a30f72abe31f11316b7a3818204232aee3"
+  },
+  {
+    "id": "3736",
+    "slug": "minimum-moves-to-equal-array-elements-iii",
+    "original": "problems/3736-minimum-moves-to-equal-array-elements-iii/original/Solution.java",
+    "metadata": "problems/3736-minimum-moves-to-equal-array-elements-iii/metadata.json",
+    "sha256": "121eef9a3ad90ad02ddc6a15dc70c54e3e8f8d39dfe3c487840d5f0b71242062"
+  },
+  {
+    "id": "3740",
+    "slug": "minimum-distance-between-three-equal-elements-i",
+    "original": "problems/3740-minimum-distance-between-three-equal-elements-i/original/Solution.java",
+    "metadata": "problems/3740-minimum-distance-between-three-equal-elements-i/metadata.json",
+    "sha256": "3fb379cc99647c683b1420bedffd99de58d90ca37aa03968187357f6e9bab267"
+  },
+  {
+    "id": "3741",
+    "slug": "minimum-distance-between-three-equal-elements-ii",
+    "original": "problems/3741-minimum-distance-between-three-equal-elements-ii/original/Solution.java",
+    "metadata": "problems/3741-minimum-distance-between-three-equal-elements-ii/metadata.json",
+    "sha256": "3499b4f2fe3709c2367be2a9bc83d39d9ebcfcafc7de73a7713b2a6cb6aad071"
+  },
+  {
+    "id": "3742",
+    "slug": "maximum-path-score-in-a-grid",
+    "original": "problems/3742-maximum-path-score-in-a-grid/original/Solution.java",
+    "metadata": "problems/3742-maximum-path-score-in-a-grid/metadata.json",
+    "sha256": "98c19ff5f7f9618b329997fef3ca69aa5d5a4be59908a05f9c4ae8119acbd626"
+  },
+  {
+    "id": "3783",
+    "slug": "mirror-distance-of-an-integer",
+    "original": "problems/3783-mirror-distance-of-an-integer/original/Solution.java",
+    "metadata": "problems/3783-mirror-distance-of-an-integer/metadata.json",
+    "sha256": "2af58b7e5c99123a1ddaab189e388e32e216d3b4f860e016287ec70763ee624f"
+  }
+]

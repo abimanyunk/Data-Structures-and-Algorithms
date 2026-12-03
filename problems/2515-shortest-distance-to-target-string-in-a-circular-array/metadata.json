@@ -1,0 +1,24 @@
+{
+  "frontendId": "2515",
+  "title": "Shortest Distance to Target String in a Circular Array",
+  "titleSlug": "shortest-distance-to-target-string-in-a-circular-array",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2026-04-15T18:09:13+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    }
+  ],
+  "submissionId": "1979452861",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-04-15T18:09:13.000Z"
+}

@@ -1,0 +1,40 @@
+{
+  "frontendId": "802",
+  "title": "Find Eventual Safe States",
+  "titleSlug": "find-eventual-safe-states",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2025-02-03T17:11:59+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search"
+    },
+    {
+      "name": "Graph Theory",
+      "slug": "graph"
+    },
+    {
+      "name": "Topological Sort",
+      "slug": "topological-sort"
+    },
+    {
+      "name": "Kosaraju's Algorithm",
+      "slug": "kosarajus-algorithm"
+    },
+    {
+      "name": "Tarjan's SCC Algorithm",
+      "slug": "tarjans-scc-algorithm"
+    }
+  ],
+  "submissionId": "1530047006",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-02-03T17:11:59.000Z"
+}

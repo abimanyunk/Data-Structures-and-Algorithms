@@ -1,0 +1,24 @@
+{
+  "frontendId": "2872",
+  "title": "Maximum Number of K-Divisible Components",
+  "titleSlug": "maximum-number-of-k-divisible-components",
+  "difficulty": "HARD",
+  "lastSubmittedAt": "2024-12-21T16:44:51+00:00",
+  "numSubmitted": 2,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Tree",
+      "slug": "tree"
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    }
+  ],
+  "submissionId": "1484741569",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-12-21T16:44:51.000Z"
+}

@@ -1,0 +1,20 @@
+{
+  "frontendId": "1550",
+  "title": "Three Consecutive Odds",
+  "titleSlug": "three-consecutive-odds",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2024-07-01T10:08:01+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    }
+  ],
+  "submissionId": "1305711164",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-07-01T10:08:01.000Z"
+}

@@ -1,0 +1,36 @@
+{
+  "frontendId": "2707",
+  "title": "Extra Characters in a String",
+  "titleSlug": "extra-characters-in-a-string",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-09-23T17:00:15+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    },
+    {
+      "name": "Trie",
+      "slug": "trie"
+    }
+  ],
+  "submissionId": "1399815350",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-09-23T17:00:15.000Z"
+}

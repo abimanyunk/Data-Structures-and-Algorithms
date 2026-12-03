@@ -1,0 +1,28 @@
+{
+  "frontendId": "396",
+  "title": "Rotate Function",
+  "titleSlug": "rotate-function",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2026-05-01T17:38:23+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    }
+  ],
+  "submissionId": "1992770509",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-05-01T17:38:23.000Z"
+}

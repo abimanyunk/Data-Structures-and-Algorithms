@@ -1,0 +1,40 @@
+{
+  "frontendId": "2762",
+  "title": "Continuous Subarrays",
+  "titleSlug": "continuous-subarrays",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-12-14T17:09:47+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Queue",
+      "slug": "queue"
+    },
+    {
+      "name": "Sliding Window",
+      "slug": "sliding-window"
+    },
+    {
+      "name": "Heap (Priority Queue)",
+      "slug": "heap-priority-queue"
+    },
+    {
+      "name": "Ordered Set",
+      "slug": "ordered-set"
+    },
+    {
+      "name": "Monotonic Queue",
+      "slug": "monotonic-queue"
+    }
+  ],
+  "submissionId": "1478741488",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-12-14T17:09:47.000Z"
+}

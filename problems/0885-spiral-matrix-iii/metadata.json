@@ -1,0 +1,28 @@
+{
+  "frontendId": "885",
+  "title": "Spiral Matrix III",
+  "titleSlug": "spiral-matrix-iii",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-08-08T18:19:27+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    },
+    {
+      "name": "Simulation",
+      "slug": "simulation"
+    }
+  ],
+  "submissionId": "1349206967",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-08-08T18:19:27.000Z"
+}

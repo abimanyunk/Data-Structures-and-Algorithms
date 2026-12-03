@@ -1,0 +1,28 @@
+{
+  "frontendId": "1895",
+  "title": "Largest Magic Square",
+  "titleSlug": "largest-magic-square",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2026-01-18T16:47:57+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum"
+    }
+  ],
+  "submissionId": "1889076286",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-01-18T16:47:57.000Z"
+}

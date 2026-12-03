@@ -1,0 +1,32 @@
+{
+  "frontendId": "1367",
+  "title": "Linked List in Binary Tree",
+  "titleSlug": "linked-list-in-binary-tree",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-09-07T17:12:28+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Linked List",
+      "slug": "linked-list"
+    },
+    {
+      "name": "Tree",
+      "slug": "tree"
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree"
+    }
+  ],
+  "submissionId": "1382300247",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-09-07T17:12:28.000Z"
+}

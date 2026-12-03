@@ -1,0 +1,36 @@
+{
+  "frontendId": "1391",
+  "title": "Check if There is a Valid Path in a Grid",
+  "titleSlug": "check-if-there-is-a-valid-path-in-a-grid",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2026-04-27T17:36:42+00:00",
+  "numSubmitted": 3,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search"
+    },
+    {
+      "name": "Union-Find",
+      "slug": "union-find"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    }
+  ],
+  "submissionId": "1989614272",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-04-27T17:36:41.000Z"
+}

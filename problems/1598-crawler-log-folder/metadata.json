@@ -1,0 +1,28 @@
+{
+  "frontendId": "1598",
+  "title": "Crawler Log Folder",
+  "titleSlug": "crawler-log-folder",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2024-07-10T08:39:43+00:00",
+  "numSubmitted": 2,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Stack",
+      "slug": "stack"
+    }
+  ],
+  "submissionId": "1316172200",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-07-10T08:39:43.000Z"
+}

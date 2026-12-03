@@ -1,0 +1,28 @@
+{
+  "frontendId": "1381",
+  "title": "Design a Stack With Increment Operation",
+  "titleSlug": "design-a-stack-with-increment-operation",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-09-30T13:38:46+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Stack",
+      "slug": "stack"
+    },
+    {
+      "name": "Design",
+      "slug": "design"
+    }
+  ],
+  "submissionId": "1407116540",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-09-30T13:38:46.000Z"
+}

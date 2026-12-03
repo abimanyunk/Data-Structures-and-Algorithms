@@ -1,0 +1,24 @@
+{
+  "frontendId": "1579",
+  "title": "Remove Max Number of Edges to Keep Graph Fully Traversable",
+  "titleSlug": "remove-max-number-of-edges-to-keep-graph-fully-traversable",
+  "difficulty": "HARD",
+  "lastSubmittedAt": "2024-06-30T16:53:15+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Union-Find",
+      "slug": "union-find"
+    },
+    {
+      "name": "Graph Theory",
+      "slug": "graph"
+    }
+  ],
+  "submissionId": "1305006891",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-06-30T16:53:15.000Z"
+}

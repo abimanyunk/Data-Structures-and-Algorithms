@@ -1,0 +1,24 @@
+{
+  "frontendId": "2678",
+  "title": "Number of Senior Citizens",
+  "titleSlug": "number-of-senior-citizens",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2024-08-01T13:01:51+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    }
+  ],
+  "submissionId": "1340703700",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-08-01T13:01:51.000Z"
+}

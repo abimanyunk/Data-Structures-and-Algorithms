@@ -1,0 +1,28 @@
+{
+  "frontendId": "3010",
+  "title": "Divide an Array Into Subarrays With Minimum Cost I",
+  "titleSlug": "divide-an-array-into-subarrays-with-minimum-cost-i",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2026-02-01T17:02:03+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    },
+    {
+      "name": "Enumeration",
+      "slug": "enumeration"
+    }
+  ],
+  "submissionId": "1904592995",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-02-01T17:02:02.000Z"
+}

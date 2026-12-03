@@ -1,0 +1,20 @@
+{
+  "frontendId": "2220",
+  "title": "Minimum Bit Flips to Convert Number",
+  "titleSlug": "minimum-bit-flips-to-convert-number",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2024-09-11T16:37:58+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Bit Manipulation",
+      "slug": "bit-manipulation"
+    }
+  ],
+  "submissionId": "1386759743",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-09-11T16:37:58.000Z"
+}

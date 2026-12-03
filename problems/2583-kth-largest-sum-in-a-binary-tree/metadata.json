@@ -1,0 +1,32 @@
+{
+  "frontendId": "2583",
+  "title": "Kth Largest Sum in a Binary Tree",
+  "titleSlug": "kth-largest-sum-in-a-binary-tree",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-10-22T16:33:30+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Tree",
+      "slug": "tree"
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree"
+    }
+  ],
+  "submissionId": "1430596373",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-10-22T16:33:30.000Z"
+}

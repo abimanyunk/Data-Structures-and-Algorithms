@@ -1,0 +1,36 @@
+{
+  "frontendId": "3016",
+  "title": "Minimum Number of Pushes to Type Word II",
+  "titleSlug": "minimum-number-of-pushes-to-type-word-ii",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-08-06T10:49:07+00:00",
+  "numSubmitted": 4,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    },
+    {
+      "name": "Counting",
+      "slug": "counting"
+    }
+  ],
+  "submissionId": "1346444655",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-08-06T10:49:07.000Z"
+}

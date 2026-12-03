@@ -1,0 +1,24 @@
+{
+  "frontendId": "3741",
+  "title": "Minimum Distance Between Three Equal Elements II",
+  "titleSlug": "minimum-distance-between-three-equal-elements-ii",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2026-04-11T17:34:37+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    }
+  ],
+  "submissionId": "1975646744",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-04-11T17:34:36.000Z"
+}

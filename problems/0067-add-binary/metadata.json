@@ -1,0 +1,32 @@
+{
+  "frontendId": "67",
+  "title": "Add Binary",
+  "titleSlug": "add-binary",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2026-02-15T18:04:26+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Bit Manipulation",
+      "slug": "bit-manipulation"
+    },
+    {
+      "name": "Simulation",
+      "slug": "simulation"
+    }
+  ],
+  "submissionId": "1920320380",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-02-15T18:04:26.000Z"
+}

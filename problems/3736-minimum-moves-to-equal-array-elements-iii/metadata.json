@@ -1,0 +1,24 @@
+{
+  "frontendId": "3736",
+  "title": "Minimum Moves to Equal Array Elements III",
+  "titleSlug": "minimum-moves-to-equal-array-elements-iii",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2026-11-04T15:18:36+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Math",
+      "slug": "math"
+    }
+  ],
+  "submissionId": "2189435392",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-11-04T15:18:36.000Z"
+}

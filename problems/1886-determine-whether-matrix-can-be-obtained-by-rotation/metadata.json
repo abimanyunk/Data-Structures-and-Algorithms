@@ -1,0 +1,24 @@
+{
+  "frontendId": "1886",
+  "title": "Determine Whether Matrix Can Be Obtained By Rotation",
+  "titleSlug": "determine-whether-matrix-can-be-obtained-by-rotation",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2026-03-22T16:40:23+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    }
+  ],
+  "submissionId": "1955935949",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-03-22T16:40:23.000Z"
+}

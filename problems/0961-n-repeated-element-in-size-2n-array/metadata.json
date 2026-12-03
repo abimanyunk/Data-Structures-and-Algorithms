@@ -1,0 +1,28 @@
+{
+  "frontendId": "961",
+  "title": "N-Repeated Element in Size 2N Array",
+  "titleSlug": "n-repeated-element-in-size-2n-array",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2026-01-06T16:50:31+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Pigeonhole Principle",
+      "slug": "pigeonhole-principle"
+    }
+  ],
+  "submissionId": "1876695365",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-01-06T16:50:31.000Z"
+}

@@ -1,0 +1,24 @@
+{
+  "frontendId": "27",
+  "title": "Remove Element",
+  "titleSlug": "remove-element",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2024-07-29T13:31:16+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    }
+  ],
+  "submissionId": "1337298133",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-07-29T13:31:16.000Z"
+}

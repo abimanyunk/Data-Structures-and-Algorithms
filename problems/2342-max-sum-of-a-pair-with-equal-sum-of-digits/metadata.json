@@ -1,0 +1,32 @@
+{
+  "frontendId": "2342",
+  "title": "Max Sum of a Pair With Equal Sum of Digits",
+  "titleSlug": "max-sum-of-a-pair-with-equal-sum-of-digits",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2025-02-12T19:29:48+00:00",
+  "numSubmitted": 4,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    },
+    {
+      "name": "Heap (Priority Queue)",
+      "slug": "heap-priority-queue"
+    }
+  ],
+  "submissionId": "1540905914",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-02-12T19:29:48.000Z"
+}

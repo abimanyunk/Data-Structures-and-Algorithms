@@ -1,0 +1,28 @@
+{
+  "frontendId": "1536",
+  "title": "Minimum Swaps to Arrange a Binary Grid",
+  "titleSlug": "minimum-swaps-to-arrange-a-binary-grid",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2026-03-02T18:29:34+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    }
+  ],
+  "submissionId": "1935997572",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-03-02T18:29:33.000Z"
+}

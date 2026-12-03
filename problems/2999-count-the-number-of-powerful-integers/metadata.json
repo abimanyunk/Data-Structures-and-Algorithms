@@ -1,0 +1,28 @@
+{
+  "frontendId": "2999",
+  "title": "Count the Number of Powerful Integers",
+  "titleSlug": "count-the-number-of-powerful-integers",
+  "difficulty": "HARD",
+  "lastSubmittedAt": "2025-04-10T16:45:35+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    }
+  ],
+  "submissionId": "1602869303",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-04-10T16:45:34.000Z"
+}

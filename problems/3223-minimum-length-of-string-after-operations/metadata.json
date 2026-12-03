@@ -1,0 +1,28 @@
+{
+  "frontendId": "3223",
+  "title": "Minimum Length of String After Operations",
+  "titleSlug": "minimum-length-of-string-after-operations",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2025-01-13T17:36:38+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Counting",
+      "slug": "counting"
+    }
+  ],
+  "submissionId": "1507507364",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-01-13T17:36:38.000Z"
+}

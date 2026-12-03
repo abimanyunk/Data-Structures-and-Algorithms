@@ -1,0 +1,24 @@
+{
+  "frontendId": "1",
+  "title": "Two Sum",
+  "titleSlug": "two-sum",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2024-07-27T18:22:20+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    }
+  ],
+  "submissionId": "1335396540",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-07-27T18:22:20.000Z"
+}

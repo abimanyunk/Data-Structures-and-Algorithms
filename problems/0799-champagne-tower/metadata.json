@@ -1,0 +1,20 @@
+{
+  "frontendId": "799",
+  "title": "Champagne Tower",
+  "titleSlug": "champagne-tower",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2026-02-14T16:47:25+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    }
+  ],
+  "submissionId": "1919217763",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-02-14T16:47:25.000Z"
+}

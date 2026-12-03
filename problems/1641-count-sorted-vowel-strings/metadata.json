@@ -1,0 +1,28 @@
+{
+  "frontendId": "1641",
+  "title": "Count Sorted Vowel Strings",
+  "titleSlug": "count-sorted-vowel-strings",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-11-17T12:46:07+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    },
+    {
+      "name": "Combinatorics",
+      "slug": "combinatorics"
+    }
+  ],
+  "submissionId": "1455282842",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-11-17T12:46:07.000Z"
+}

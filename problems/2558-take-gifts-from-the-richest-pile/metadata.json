@@ -1,0 +1,28 @@
+{
+  "frontendId": "2558",
+  "title": "Take Gifts From the Richest Pile",
+  "titleSlug": "take-gifts-from-the-richest-pile",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2024-12-12T18:38:29+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Heap (Priority Queue)",
+      "slug": "heap-priority-queue"
+    },
+    {
+      "name": "Simulation",
+      "slug": "simulation"
+    }
+  ],
+  "submissionId": "1477253285",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-12-12T18:38:29.000Z"
+}

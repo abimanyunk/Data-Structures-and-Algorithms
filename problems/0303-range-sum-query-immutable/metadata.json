@@ -1,0 +1,28 @@
+{
+  "frontendId": "303",
+  "title": "Range Sum Query - Immutable",
+  "titleSlug": "range-sum-query-immutable",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2025-06-11T04:03:55+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Design",
+      "slug": "design"
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum"
+    }
+  ],
+  "submissionId": "1660388742",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-06-11T04:03:54.000Z"
+}

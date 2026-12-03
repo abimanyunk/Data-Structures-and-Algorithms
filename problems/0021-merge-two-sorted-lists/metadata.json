@@ -1,0 +1,24 @@
+{
+  "frontendId": "21",
+  "title": "Merge Two Sorted Lists",
+  "titleSlug": "merge-two-sorted-lists",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2025-07-22T04:57:27+00:00",
+  "numSubmitted": 3,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Linked List",
+      "slug": "linked-list"
+    },
+    {
+      "name": "Recursion",
+      "slug": "recursion"
+    }
+  ],
+  "submissionId": "1706748669",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-07-22T04:57:27.000Z"
+}

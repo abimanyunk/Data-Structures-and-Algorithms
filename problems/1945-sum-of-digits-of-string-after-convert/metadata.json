@@ -1,0 +1,24 @@
+{
+  "frontendId": "1945",
+  "title": "Sum of Digits of String After Convert",
+  "titleSlug": "sum-of-digits-of-string-after-convert",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2024-09-03T17:40:57+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Simulation",
+      "slug": "simulation"
+    }
+  ],
+  "submissionId": "1377984474",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-09-03T17:40:57.000Z"
+}

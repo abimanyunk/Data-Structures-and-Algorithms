@@ -1,0 +1,24 @@
+{
+  "frontendId": "1411",
+  "title": "Number of Ways to Paint N × 3 Grid",
+  "titleSlug": "number-of-ways-to-paint-n-3-grid",
+  "difficulty": "HARD",
+  "lastSubmittedAt": "2026-01-06T16:51:37+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    },
+    {
+      "name": "Graph Coloring",
+      "slug": "graph-coloring"
+    }
+  ],
+  "submissionId": "1876696849",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-01-06T16:51:37.000Z"
+}

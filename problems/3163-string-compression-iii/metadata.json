@@ -1,0 +1,20 @@
+{
+  "frontendId": "3163",
+  "title": "String Compression III",
+  "titleSlug": "string-compression-iii",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-11-04T13:17:15+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "String",
+      "slug": "string"
+    }
+  ],
+  "submissionId": "1442753499",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-11-04T13:17:15.000Z"
+}

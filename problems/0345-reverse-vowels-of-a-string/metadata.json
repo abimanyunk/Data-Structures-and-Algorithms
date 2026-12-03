@@ -1,0 +1,24 @@
+{
+  "frontendId": "345",
+  "title": "Reverse Vowels of a String",
+  "titleSlug": "reverse-vowels-of-a-string",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2024-04-12T12:21:38+00:00",
+  "numSubmitted": 10,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    }
+  ],
+  "submissionId": "1230334904",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-04-12T12:21:38.000Z"
+}

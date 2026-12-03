@@ -1,0 +1,28 @@
+{
+  "frontendId": "1358",
+  "title": "Number of Substrings Containing All Three Characters",
+  "titleSlug": "number-of-substrings-containing-all-three-characters",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2025-03-11T16:56:06+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Sliding Window",
+      "slug": "sliding-window"
+    }
+  ],
+  "submissionId": "1570479096",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-03-11T16:56:06.000Z"
+}

@@ -1,0 +1,32 @@
+{
+  "frontendId": "1530",
+  "title": "Number of Good Leaf Nodes Pairs",
+  "titleSlug": "number-of-good-leaf-nodes-pairs",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-07-18T18:01:55+00:00",
+  "numSubmitted": 2,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Tree",
+      "slug": "tree"
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree"
+    },
+    {
+      "name": "DP on Trees",
+      "slug": "dp-on-trees"
+    }
+  ],
+  "submissionId": "1325496848",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-07-18T18:01:55.000Z"
+}

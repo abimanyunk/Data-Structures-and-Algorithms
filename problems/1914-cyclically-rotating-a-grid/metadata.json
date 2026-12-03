@@ -1,0 +1,28 @@
+{
+  "frontendId": "1914",
+  "title": "Cyclically Rotating a Grid",
+  "titleSlug": "cyclically-rotating-a-grid",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2026-05-09T17:13:55+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    },
+    {
+      "name": "Simulation",
+      "slug": "simulation"
+    }
+  ],
+  "submissionId": "1999093011",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-05-09T17:13:54.000Z"
+}

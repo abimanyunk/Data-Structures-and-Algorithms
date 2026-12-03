@@ -1,0 +1,28 @@
+{
+  "frontendId": "1277",
+  "title": "Count Square Submatrices with All Ones",
+  "titleSlug": "count-square-submatrices-with-all-ones",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-11-02T13:19:02+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    }
+  ],
+  "submissionId": "1440784794",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-11-02T13:19:02.000Z"
+}

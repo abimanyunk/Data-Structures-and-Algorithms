@@ -1,0 +1,28 @@
+{
+  "frontendId": "1399",
+  "title": "Count Largest Group",
+  "titleSlug": "count-largest-group",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2025-04-23T18:09:47+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Counting",
+      "slug": "counting"
+    }
+  ],
+  "submissionId": "1615931316",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-04-23T18:09:46.000Z"
+}

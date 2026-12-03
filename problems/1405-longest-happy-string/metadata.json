@@ -1,0 +1,28 @@
+{
+  "frontendId": "1405",
+  "title": "Longest Happy String",
+  "titleSlug": "longest-happy-string",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-10-16T17:49:37+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "Heap (Priority Queue)",
+      "slug": "heap-priority-queue"
+    }
+  ],
+  "submissionId": "1424543931",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-10-16T17:49:37.000Z"
+}

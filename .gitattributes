@@ -1,0 +1,2 @@
+# Retain original submission bytes across platforms and Git settings.
+problems/**/original/* -text -filter -ident

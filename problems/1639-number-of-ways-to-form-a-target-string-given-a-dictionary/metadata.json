@@ -1,0 +1,28 @@
+{
+  "frontendId": "1639",
+  "title": "Number of Ways to Form a Target String Given a Dictionary",
+  "titleSlug": "number-of-ways-to-form-a-target-string-given-a-dictionary",
+  "difficulty": "HARD",
+  "lastSubmittedAt": "2024-12-29T16:43:27+00:00",
+  "numSubmitted": 3,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    }
+  ],
+  "submissionId": "1491711866",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-12-29T16:43:27.000Z"
+}

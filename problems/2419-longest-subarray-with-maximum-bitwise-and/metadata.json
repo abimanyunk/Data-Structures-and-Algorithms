@@ -1,0 +1,28 @@
+{
+  "frontendId": "2419",
+  "title": "Longest Subarray With Maximum Bitwise AND",
+  "titleSlug": "longest-subarray-with-maximum-bitwise-and",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-09-14T17:44:40+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Bit Manipulation",
+      "slug": "bit-manipulation"
+    },
+    {
+      "name": "Brainteaser",
+      "slug": "brainteaser"
+    }
+  ],
+  "submissionId": "1390162729",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-09-14T17:44:40.000Z"
+}

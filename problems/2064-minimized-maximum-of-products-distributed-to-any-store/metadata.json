@@ -1,0 +1,28 @@
+{
+  "frontendId": "2064",
+  "title": "Minimized Maximum of Products Distributed to Any Store",
+  "titleSlug": "minimized-maximum-of-products-distributed-to-any-store",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-11-14T17:13:08+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    }
+  ],
+  "submissionId": "1452786529",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-11-14T17:13:08.000Z"
+}

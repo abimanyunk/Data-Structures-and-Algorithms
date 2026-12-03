@@ -1,0 +1,24 @@
+{
+  "frontendId": "40",
+  "title": "Combination Sum II",
+  "titleSlug": "combination-sum-ii",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-08-14T18:38:22+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Backtracking",
+      "slug": "backtracking"
+    }
+  ],
+  "submissionId": "1355739587",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-08-14T18:38:22.000Z"
+}

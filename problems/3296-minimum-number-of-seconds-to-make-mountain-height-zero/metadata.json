@@ -1,0 +1,36 @@
+{
+  "frontendId": "3296",
+  "title": "Minimum Number of Seconds to Make Mountain Height Zero",
+  "titleSlug": "minimum-number-of-seconds-to-make-mountain-height-zero",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2026-03-13T16:43:45+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "Heap (Priority Queue)",
+      "slug": "heap-priority-queue"
+    }
+  ],
+  "submissionId": "1947200633",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-03-13T16:43:45.000Z"
+}

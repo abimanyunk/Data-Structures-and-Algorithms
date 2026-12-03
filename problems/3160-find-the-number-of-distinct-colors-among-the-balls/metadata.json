@@ -1,0 +1,28 @@
+{
+  "frontendId": "3160",
+  "title": "Find the Number of Distinct Colors Among the Balls",
+  "titleSlug": "find-the-number-of-distinct-colors-among-the-balls",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2025-03-31T17:02:06+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Simulation",
+      "slug": "simulation"
+    }
+  ],
+  "submissionId": "1592258205",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-03-31T17:02:06.000Z"
+}

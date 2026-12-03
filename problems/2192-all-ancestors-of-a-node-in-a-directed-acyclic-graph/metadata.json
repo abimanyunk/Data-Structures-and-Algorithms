@@ -1,0 +1,36 @@
+{
+  "frontendId": "2192",
+  "title": "All Ancestors of a Node in a Directed Acyclic Graph",
+  "titleSlug": "all-ancestors-of-a-node-in-a-directed-acyclic-graph",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-06-29T16:54:23+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search"
+    },
+    {
+      "name": "Graph Theory",
+      "slug": "graph"
+    },
+    {
+      "name": "Topological Sort",
+      "slug": "topological-sort"
+    },
+    {
+      "name": "Directed Acyclic Graph",
+      "slug": "directed-acyclic-graph"
+    }
+  ],
+  "submissionId": "1304056533",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-06-29T16:54:23.000Z"
+}

@@ -1,0 +1,20 @@
+{
+  "frontendId": "2058",
+  "title": "Find the Minimum and Maximum Number of Nodes Between Critical Points",
+  "titleSlug": "find-the-minimum-and-maximum-number-of-nodes-between-critical-points",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-07-05T12:03:09+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Linked List",
+      "slug": "linked-list"
+    }
+  ],
+  "submissionId": "1310424174",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-07-05T12:03:09.000Z"
+}

@@ -1,0 +1,36 @@
+{
+  "frontendId": "494",
+  "title": "Target Sum",
+  "titleSlug": "target-sum",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-12-26T16:50:15+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    },
+    {
+      "name": "Backtracking",
+      "slug": "backtracking"
+    },
+    {
+      "name": "Knapsack Problem",
+      "slug": "knapsack-problem"
+    },
+    {
+      "name": "0-1 Knapsack",
+      "slug": "0-1-knapsack"
+    }
+  ],
+  "submissionId": "1489045146",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-12-26T16:50:15.000Z"
+}

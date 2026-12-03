@@ -1,0 +1,28 @@
+{
+  "frontendId": "1942",
+  "title": "The Number of the Smallest Unoccupied Chair",
+  "titleSlug": "the-number-of-the-smallest-unoccupied-chair",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-10-11T16:57:18+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Heap (Priority Queue)",
+      "slug": "heap-priority-queue"
+    }
+  ],
+  "submissionId": "1419210511",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-10-11T16:57:18.000Z"
+}

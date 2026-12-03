@@ -1,0 +1,24 @@
+{
+  "frontendId": "3453",
+  "title": "Separate Squares I",
+  "titleSlug": "separate-squares-i",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2026-01-13T19:09:00+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    }
+  ],
+  "submissionId": "1884186138",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-01-13T19:09:00.000Z"
+}

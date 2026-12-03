@@ -1,0 +1,36 @@
+{
+  "frontendId": "1508",
+  "title": "Range Sum of Sorted Subarray Sums",
+  "titleSlug": "range-sum-of-sorted-subarray-sums",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-08-04T17:16:01+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum"
+    }
+  ],
+  "submissionId": "1344502761",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-08-04T17:16:01.000Z"
+}

@@ -1,0 +1,28 @@
+{
+  "frontendId": "3097",
+  "title": "Shortest Subarray With OR at Least K II",
+  "titleSlug": "shortest-subarray-with-or-at-least-k-ii",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-11-10T16:40:08+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Bit Manipulation",
+      "slug": "bit-manipulation"
+    },
+    {
+      "name": "Sliding Window",
+      "slug": "sliding-window"
+    }
+  ],
+  "submissionId": "1448827294",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-11-10T16:40:08.000Z"
+}

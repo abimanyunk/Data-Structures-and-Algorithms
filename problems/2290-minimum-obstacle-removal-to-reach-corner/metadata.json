@@ -1,0 +1,48 @@
+{
+  "frontendId": "2290",
+  "title": "Minimum Obstacle Removal to Reach Corner",
+  "titleSlug": "minimum-obstacle-removal-to-reach-corner",
+  "difficulty": "HARD",
+  "lastSubmittedAt": "2024-11-28T16:56:27+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search"
+    },
+    {
+      "name": "Graph Theory",
+      "slug": "graph"
+    },
+    {
+      "name": "Heap (Priority Queue)",
+      "slug": "heap-priority-queue"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    },
+    {
+      "name": "Shortest Path",
+      "slug": "shortest-path"
+    },
+    {
+      "name": "0-1 BFS",
+      "slug": "0-1-bfs"
+    },
+    {
+      "name": "Dijkstra's Algorithm",
+      "slug": "dijkstra"
+    }
+  ],
+  "submissionId": "1465174578",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-11-28T16:56:27.000Z"
+}

@@ -1,0 +1,36 @@
+{
+  "frontendId": "1559",
+  "title": "Detect Cycles in 2D Grid",
+  "titleSlug": "detect-cycles-in-2d-grid",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2026-04-26T17:46:38+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search"
+    },
+    {
+      "name": "Union-Find",
+      "slug": "union-find"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    }
+  ],
+  "submissionId": "1988834077",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-04-26T17:46:38.000Z"
+}

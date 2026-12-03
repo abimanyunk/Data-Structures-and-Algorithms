@@ -1,0 +1,24 @@
+{
+  "frontendId": "26",
+  "title": "Remove Duplicates from Sorted Array",
+  "titleSlug": "remove-duplicates-from-sorted-array",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2024-07-30T05:41:02+00:00",
+  "numSubmitted": 3,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    }
+  ],
+  "submissionId": "1338055485",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-07-30T05:41:02.000Z"
+}

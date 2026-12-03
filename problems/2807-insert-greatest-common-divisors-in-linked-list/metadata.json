@@ -1,0 +1,28 @@
+{
+  "frontendId": "2807",
+  "title": "Insert Greatest Common Divisors in Linked List",
+  "titleSlug": "insert-greatest-common-divisors-in-linked-list",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-09-10T19:27:36+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Linked List",
+      "slug": "linked-list"
+    },
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Number Theory",
+      "slug": "number-theory"
+    }
+  ],
+  "submissionId": "1385797845",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-09-10T19:27:36.000Z"
+}

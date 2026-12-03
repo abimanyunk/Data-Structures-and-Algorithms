@@ -1,0 +1,28 @@
+{
+  "frontendId": "1590",
+  "title": "Make Sum Divisible by P",
+  "titleSlug": "make-sum-divisible-by-p",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-10-04T04:16:18+00:00",
+  "numSubmitted": 2,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum"
+    }
+  ],
+  "submissionId": "1411159078",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-10-04T04:16:18.000Z"
+}

@@ -1,0 +1,32 @@
+{
+  "frontendId": "567",
+  "title": "Permutation in String",
+  "titleSlug": "permutation-in-string",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-10-05T17:06:29+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Sliding Window",
+      "slug": "sliding-window"
+    }
+  ],
+  "submissionId": "1412796961",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-10-05T17:06:29.000Z"
+}

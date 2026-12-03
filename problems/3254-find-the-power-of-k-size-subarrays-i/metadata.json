@@ -1,0 +1,24 @@
+{
+  "frontendId": "3254",
+  "title": "Find the Power of K-Size Subarrays I",
+  "titleSlug": "find-the-power-of-k-size-subarrays-i",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-11-16T18:18:57+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Sliding Window",
+      "slug": "sliding-window"
+    }
+  ],
+  "submissionId": "1454556925",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-11-16T18:18:57.000Z"
+}

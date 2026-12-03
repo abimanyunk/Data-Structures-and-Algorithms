@@ -1,0 +1,36 @@
+{
+  "frontendId": "1514",
+  "title": "Path with Maximum Probability",
+  "titleSlug": "path-with-maximum-probability",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-09-01T04:16:34+00:00",
+  "numSubmitted": 2,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Graph Theory",
+      "slug": "graph"
+    },
+    {
+      "name": "Heap (Priority Queue)",
+      "slug": "heap-priority-queue"
+    },
+    {
+      "name": "Shortest Path",
+      "slug": "shortest-path"
+    },
+    {
+      "name": "Dijkstra's Algorithm",
+      "slug": "dijkstra"
+    }
+  ],
+  "submissionId": "1374949390",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-09-01T04:16:34.000Z"
+}

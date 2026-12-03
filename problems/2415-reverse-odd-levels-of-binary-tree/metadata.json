@@ -1,0 +1,32 @@
+{
+  "frontendId": "2415",
+  "title": "Reverse Odd Levels of Binary Tree",
+  "titleSlug": "reverse-odd-levels-of-binary-tree",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-12-20T16:21:39+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Tree",
+      "slug": "tree"
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search"
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree"
+    }
+  ],
+  "submissionId": "1483883847",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-12-20T16:21:39.000Z"
+}

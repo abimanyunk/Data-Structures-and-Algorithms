@@ -1,0 +1,28 @@
+{
+  "frontendId": "2657",
+  "title": "Find the Prefix Common Array of Two Arrays",
+  "titleSlug": "find-the-prefix-common-array-of-two-arrays",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2026-05-20T08:01:19+00:00",
+  "numSubmitted": 2,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Bit Manipulation",
+      "slug": "bit-manipulation"
+    }
+  ],
+  "submissionId": "2007957223",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-05-20T08:01:19.000Z"
+}

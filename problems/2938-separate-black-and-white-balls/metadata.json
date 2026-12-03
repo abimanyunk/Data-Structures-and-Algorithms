@@ -1,0 +1,28 @@
+{
+  "frontendId": "2938",
+  "title": "Separate Black and White Balls",
+  "titleSlug": "separate-black-and-white-balls",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-10-15T16:50:02+00:00",
+  "numSubmitted": 2,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    }
+  ],
+  "submissionId": "1423397382",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-10-15T16:50:02.000Z"
+}

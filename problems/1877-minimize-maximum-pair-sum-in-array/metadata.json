@@ -1,0 +1,32 @@
+{
+  "frontendId": "1877",
+  "title": "Minimize Maximum Pair Sum in Array",
+  "titleSlug": "minimize-maximum-pair-sum-in-array",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2026-01-24T18:20:08+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "submissionId": "1895641255",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-01-24T18:20:07.000Z"
+}

@@ -1,0 +1,28 @@
+{
+  "frontendId": "3070",
+  "title": "Count Submatrices with Top-Left Element and Sum Less Than k",
+  "titleSlug": "count-submatrices-with-top-left-element-and-sum-less-than-k",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2026-03-18T17:41:07+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum"
+    }
+  ],
+  "submissionId": "1952354058",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-03-18T17:41:06.000Z"
+}

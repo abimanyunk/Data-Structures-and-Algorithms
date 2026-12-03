@@ -1,0 +1,28 @@
+{
+  "frontendId": "1310",
+  "title": "XOR Queries of a Subarray",
+  "titleSlug": "xor-queries-of-a-subarray",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-09-13T17:36:03+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Bit Manipulation",
+      "slug": "bit-manipulation"
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum"
+    }
+  ],
+  "submissionId": "1389013003",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-09-13T17:36:03.000Z"
+}

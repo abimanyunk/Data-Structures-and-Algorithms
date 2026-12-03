@@ -1,0 +1,24 @@
+{
+  "frontendId": "1380",
+  "title": "Lucky Numbers in a Matrix",
+  "titleSlug": "lucky-numbers-in-a-matrix",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2024-07-19T17:49:24+00:00",
+  "numSubmitted": 2,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    }
+  ],
+  "submissionId": "1326534020",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-07-19T17:49:24.000Z"
+}

@@ -1,0 +1,36 @@
+{
+  "frontendId": "23",
+  "title": "Merge k Sorted Lists",
+  "titleSlug": "merge-k-sorted-lists",
+  "difficulty": "HARD",
+  "lastSubmittedAt": "2025-07-23T04:42:34+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Linked List",
+      "slug": "linked-list"
+    },
+    {
+      "name": "Divide and Conquer",
+      "slug": "divide-and-conquer"
+    },
+    {
+      "name": "Heap (Priority Queue)",
+      "slug": "heap-priority-queue"
+    },
+    {
+      "name": "Merge Sort",
+      "slug": "merge-sort"
+    },
+    {
+      "name": "Tournament Sort",
+      "slug": "tournament-sort"
+    }
+  ],
+  "submissionId": "1708010866",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-07-23T04:42:34.000Z"
+}

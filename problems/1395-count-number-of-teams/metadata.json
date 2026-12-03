@@ -1,0 +1,32 @@
+{
+  "frontendId": "1395",
+  "title": "Count Number of Teams",
+  "titleSlug": "count-number-of-teams",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-07-29T17:13:26+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    },
+    {
+      "name": "Binary Indexed Tree",
+      "slug": "binary-indexed-tree"
+    },
+    {
+      "name": "Segment Tree",
+      "slug": "segment-tree"
+    }
+  ],
+  "submissionId": "1337537657",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-07-29T17:13:26.000Z"
+}

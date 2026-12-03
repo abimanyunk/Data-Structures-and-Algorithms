@@ -1,0 +1,20 @@
+{
+  "frontendId": "2839",
+  "title": "Check if Strings Can be Made Equal With Operations I",
+  "titleSlug": "check-if-strings-can-be-made-equal-with-operations-i",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2026-03-29T16:41:13+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "String",
+      "slug": "string"
+    }
+  ],
+  "submissionId": "1963043558",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-03-29T16:41:12.000Z"
+}

@@ -1,0 +1,28 @@
+{
+  "frontendId": "3567",
+  "title": "Minimum Absolute Difference in Sliding Submatrix",
+  "titleSlug": "minimum-absolute-difference-in-sliding-submatrix",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2026-03-20T16:52:22+00:00",
+  "numSubmitted": 2,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    }
+  ],
+  "submissionId": "1954112143",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-03-20T16:52:21.000Z"
+}

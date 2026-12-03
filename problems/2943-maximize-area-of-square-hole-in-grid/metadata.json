@@ -1,0 +1,24 @@
+{
+  "frontendId": "2943",
+  "title": "Maximize Area of Square Hole in Grid",
+  "titleSlug": "maximize-area-of-square-hole-in-grid",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2026-01-15T16:40:57+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "submissionId": "1886013829",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-01-15T16:40:56.000Z"
+}

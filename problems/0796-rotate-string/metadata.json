@@ -1,0 +1,24 @@
+{
+  "frontendId": "796",
+  "title": "Rotate String",
+  "titleSlug": "rotate-string",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2026-05-03T17:20:13+00:00",
+  "numSubmitted": 2,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "String Matching",
+      "slug": "string-matching"
+    }
+  ],
+  "submissionId": "1994365708",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-05-03T17:20:12.000Z"
+}

@@ -1,0 +1,28 @@
+{
+  "frontendId": "2463",
+  "title": "Minimum Total Distance Traveled",
+  "titleSlug": "minimum-total-distance-traveled",
+  "difficulty": "HARD",
+  "lastSubmittedAt": "2026-04-14T17:55:11+00:00",
+  "numSubmitted": 2,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "submissionId": "1978534041",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-04-14T17:55:10.000Z"
+}

@@ -1,0 +1,28 @@
+{
+  "frontendId": "2530",
+  "title": "Maximal Score After Applying K Operations",
+  "titleSlug": "maximal-score-after-applying-k-operations",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-10-14T15:51:48+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "Heap (Priority Queue)",
+      "slug": "heap-priority-queue"
+    }
+  ],
+  "submissionId": "1422176408",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-10-14T15:51:48.000Z"
+}

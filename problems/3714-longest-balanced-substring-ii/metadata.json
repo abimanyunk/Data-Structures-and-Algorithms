@@ -1,0 +1,28 @@
+{
+  "frontendId": "3714",
+  "title": "Longest Balanced Substring II",
+  "titleSlug": "longest-balanced-substring-ii",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2026-02-13T17:10:03+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum"
+    }
+  ],
+  "submissionId": "1918227424",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-02-13T17:10:03.000Z"
+}

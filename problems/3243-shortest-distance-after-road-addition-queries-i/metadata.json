@@ -1,0 +1,28 @@
+{
+  "frontendId": "3243",
+  "title": "Shortest Distance After Road Addition Queries I",
+  "titleSlug": "shortest-distance-after-road-addition-queries-i",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-11-27T16:42:26+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search"
+    },
+    {
+      "name": "Graph Theory",
+      "slug": "graph"
+    }
+  ],
+  "submissionId": "1464364999",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-11-27T16:42:26.000Z"
+}

@@ -1,0 +1,48 @@
+{
+  "frontendId": "1123",
+  "title": "Lowest Common Ancestor of Deepest Leaves",
+  "titleSlug": "lowest-common-ancestor-of-deepest-leaves",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2025-04-04T18:28:01+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Tree",
+      "slug": "tree"
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search"
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree"
+    },
+    {
+      "name": "Binary Lifting",
+      "slug": "binary-lifting"
+    },
+    {
+      "name": "Lowest Common Ancestor",
+      "slug": "lowest-common-ancestor"
+    },
+    {
+      "name": "DP on Trees",
+      "slug": "dp-on-trees"
+    }
+  ],
+  "submissionId": "1596837110",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-04-04T18:28:01.000Z"
+}

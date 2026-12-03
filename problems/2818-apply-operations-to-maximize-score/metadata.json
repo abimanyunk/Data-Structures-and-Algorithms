@@ -1,0 +1,44 @@
+{
+  "frontendId": "2818",
+  "title": "Apply Operations to Maximize Score",
+  "titleSlug": "apply-operations-to-maximize-score",
+  "difficulty": "HARD",
+  "lastSubmittedAt": "2025-03-29T17:17:27+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Stack",
+      "slug": "stack"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    },
+    {
+      "name": "Monotonic Stack",
+      "slug": "monotonic-stack"
+    },
+    {
+      "name": "Number Theory",
+      "slug": "number-theory"
+    }
+  ],
+  "submissionId": "1590289601",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-03-29T17:17:26.000Z"
+}

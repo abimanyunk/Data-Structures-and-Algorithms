@@ -1,0 +1,36 @@
+{
+  "frontendId": "1110",
+  "title": "Delete Nodes And Return Forest",
+  "titleSlug": "delete-nodes-and-return-forest",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-07-18T10:17:16+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Tree",
+      "slug": "tree"
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree"
+    }
+  ],
+  "submissionId": "1325059350",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-07-18T10:17:16.000Z"
+}

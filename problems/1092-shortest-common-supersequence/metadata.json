@@ -1,0 +1,28 @@
+{
+  "frontendId": "1092",
+  "title": "Shortest Common Supersequence ",
+  "titleSlug": "shortest-common-supersequence",
+  "difficulty": "HARD",
+  "lastSubmittedAt": "2025-02-28T16:26:39+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    },
+    {
+      "name": "Longest Common Subsequence",
+      "slug": "longest-common-subsequence"
+    }
+  ],
+  "submissionId": "1558338661",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-02-28T16:26:38.000Z"
+}

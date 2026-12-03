@@ -1,0 +1,36 @@
+{
+  "frontendId": "826",
+  "title": "Most Profit Assigning Work",
+  "titleSlug": "most-profit-assigning-work",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-06-18T13:36:10+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "submissionId": "1292434322",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-06-18T13:36:10.000Z"
+}

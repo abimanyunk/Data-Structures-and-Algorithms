@@ -1,0 +1,24 @@
+{
+  "frontendId": "2226",
+  "title": "Maximum Candies Allocated to K Children",
+  "titleSlug": "maximum-candies-allocated-to-k-children",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2025-03-14T17:18:49+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    }
+  ],
+  "submissionId": "1573734474",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-03-14T17:18:48.000Z"
+}

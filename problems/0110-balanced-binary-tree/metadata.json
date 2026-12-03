@@ -1,0 +1,28 @@
+{
+  "frontendId": "110",
+  "title": "Balanced Binary Tree",
+  "titleSlug": "balanced-binary-tree",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2026-02-08T16:50:35+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Tree",
+      "slug": "tree"
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree"
+    }
+  ],
+  "submissionId": "1912647864",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-02-08T16:50:34.000Z"
+}

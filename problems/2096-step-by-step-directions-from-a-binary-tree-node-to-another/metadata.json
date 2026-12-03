@@ -1,0 +1,40 @@
+{
+  "frontendId": "2096",
+  "title": "Step-By-Step Directions From a Binary Tree Node to Another",
+  "titleSlug": "step-by-step-directions-from-a-binary-tree-node-to-another",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-07-16T17:28:36+00:00",
+  "numSubmitted": 2,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Tree",
+      "slug": "tree"
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree"
+    },
+    {
+      "name": "Binary Lifting",
+      "slug": "binary-lifting"
+    },
+    {
+      "name": "Lowest Common Ancestor",
+      "slug": "lowest-common-ancestor"
+    }
+  ],
+  "submissionId": "1323214733",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-07-16T17:28:36.000Z"
+}

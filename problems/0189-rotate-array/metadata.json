@@ -1,0 +1,28 @@
+{
+  "frontendId": "189",
+  "title": "Rotate Array",
+  "titleSlug": "rotate-array",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-08-03T12:23:15+00:00",
+  "numSubmitted": 6,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    }
+  ],
+  "submissionId": "1342942944",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-08-03T12:23:15.000Z"
+}

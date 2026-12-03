@@ -1,0 +1,32 @@
+{
+  "frontendId": "2053",
+  "title": "Kth Distinct String in an Array",
+  "titleSlug": "kth-distinct-string-in-an-array",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2024-08-05T13:42:39+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Counting",
+      "slug": "counting"
+    }
+  ],
+  "submissionId": "1345398098",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-08-05T13:42:39.000Z"
+}

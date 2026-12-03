@@ -1,0 +1,40 @@
+{
+  "frontendId": "1267",
+  "title": "Count Servers that Communicate",
+  "titleSlug": "count-servers-that-communicate",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2025-01-23T17:08:12+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search"
+    },
+    {
+      "name": "Union-Find",
+      "slug": "union-find"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    },
+    {
+      "name": "Counting",
+      "slug": "counting"
+    }
+  ],
+  "submissionId": "1518196728",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-01-23T17:08:12.000Z"
+}

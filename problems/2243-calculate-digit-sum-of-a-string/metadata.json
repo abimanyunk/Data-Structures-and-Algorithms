@@ -1,0 +1,24 @@
+{
+  "frontendId": "2243",
+  "title": "Calculate Digit Sum of a String",
+  "titleSlug": "calculate-digit-sum-of-a-string",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2026-11-16T06:22:30+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Simulation",
+      "slug": "simulation"
+    }
+  ],
+  "submissionId": "2197095381",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-11-16T06:22:30.000Z"
+}

@@ -1,0 +1,36 @@
+{
+  "frontendId": "1622",
+  "title": "Fancy Sequence",
+  "titleSlug": "fancy-sequence",
+  "difficulty": "HARD",
+  "lastSubmittedAt": "2026-03-15T17:22:13+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Design",
+      "slug": "design"
+    },
+    {
+      "name": "Segment Tree",
+      "slug": "segment-tree"
+    },
+    {
+      "name": "Number Theory",
+      "slug": "number-theory"
+    },
+    {
+      "name": "Fermat's Little Theorem",
+      "slug": "fermats-little-theorem"
+    }
+  ],
+  "submissionId": "1949328677",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-03-15T17:22:12.000Z"
+}

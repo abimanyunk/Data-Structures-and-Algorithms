@@ -1,0 +1,28 @@
+{
+  "frontendId": "3488",
+  "title": "Closest Equal Element Queries",
+  "titleSlug": "closest-equal-element-queries",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2026-04-16T18:40:05+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    }
+  ],
+  "submissionId": "1980357683",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-04-16T18:40:05.000Z"
+}

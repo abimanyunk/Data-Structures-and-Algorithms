@@ -1,0 +1,24 @@
+{
+  "frontendId": "650",
+  "title": "2 Keys Keyboard",
+  "titleSlug": "2-keys-keyboard",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-08-19T13:35:31+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    }
+  ],
+  "submissionId": "1361380996",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-08-19T13:35:31.000Z"
+}

@@ -1,0 +1,36 @@
+{
+  "frontendId": "3191",
+  "title": "Minimum Operations to Make Binary Array Elements Equal to One I",
+  "titleSlug": "minimum-operations-to-make-binary-array-elements-equal-to-one-i",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2025-03-19T17:04:32+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Bit Manipulation",
+      "slug": "bit-manipulation"
+    },
+    {
+      "name": "Queue",
+      "slug": "queue"
+    },
+    {
+      "name": "Sliding Window",
+      "slug": "sliding-window"
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum"
+    }
+  ],
+  "submissionId": "1579310761",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-03-19T17:04:31.000Z"
+}

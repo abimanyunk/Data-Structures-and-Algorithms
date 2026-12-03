@@ -1,0 +1,28 @@
+{
+  "frontendId": "3212",
+  "title": "Count Submatrices With Equal Frequency of X and Y",
+  "titleSlug": "count-submatrices-with-equal-frequency-of-x-and-y",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2026-03-19T17:54:35+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum"
+    }
+  ],
+  "submissionId": "1953297701",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-03-19T17:54:35.000Z"
+}

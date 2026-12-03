@@ -1,0 +1,32 @@
+{
+  "frontendId": "1079",
+  "title": "Letter Tile Possibilities",
+  "titleSlug": "letter-tile-possibilities",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2025-02-17T19:08:29+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Backtracking",
+      "slug": "backtracking"
+    },
+    {
+      "name": "Counting",
+      "slug": "counting"
+    }
+  ],
+  "submissionId": "1546599599",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-02-17T19:08:29.000Z"
+}

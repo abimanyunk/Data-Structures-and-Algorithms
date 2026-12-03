@@ -1,0 +1,20 @@
+{
+  "frontendId": "725",
+  "title": "Split Linked List in Parts",
+  "titleSlug": "split-linked-list-in-parts",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-09-08T17:04:28+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Linked List",
+      "slug": "linked-list"
+    }
+  ],
+  "submissionId": "1383432213",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-09-08T17:04:28.000Z"
+}

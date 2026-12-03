@@ -1,0 +1,32 @@
+{
+  "frontendId": "3356",
+  "title": "Zero Array Transformation II",
+  "titleSlug": "zero-array-transformation-ii",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2025-03-14T05:53:37+00:00",
+  "numSubmitted": 5,
+  "questionStatus": "SOLVED",
+  "lastResult": "TLE",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum"
+    }
+  ],
+  "submissionId": "1572445683",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-03-13T12:15:51.000Z"
+}

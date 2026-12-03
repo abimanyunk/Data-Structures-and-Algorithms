@@ -1,0 +1,32 @@
+{
+  "frontendId": "648",
+  "title": "Replace Words",
+  "titleSlug": "replace-words",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-06-07T13:46:36+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Trie",
+      "slug": "trie"
+    }
+  ],
+  "submissionId": "1280586537",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-06-07T13:46:36.000Z"
+}

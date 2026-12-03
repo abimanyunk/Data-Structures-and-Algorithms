@@ -1,0 +1,36 @@
+{
+  "frontendId": "1346",
+  "title": "Check If N and Its Double Exist",
+  "titleSlug": "check-if-n-and-its-double-exist",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2024-12-01T16:31:52+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ],
+  "submissionId": "1467566782",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-12-01T16:31:52.000Z"
+}

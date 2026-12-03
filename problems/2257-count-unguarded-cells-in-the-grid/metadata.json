@@ -1,0 +1,28 @@
+{
+  "frontendId": "2257",
+  "title": "Count Unguarded Cells in the Grid",
+  "titleSlug": "count-unguarded-cells-in-the-grid",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-11-21T16:18:19+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    },
+    {
+      "name": "Simulation",
+      "slug": "simulation"
+    }
+  ],
+  "submissionId": "1459330997",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-11-21T16:18:19.000Z"
+}

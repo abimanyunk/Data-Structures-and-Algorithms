@@ -1,0 +1,32 @@
+{
+  "frontendId": "1605",
+  "title": "Find Valid Matrix Given Row and Column Sums",
+  "titleSlug": "find-valid-matrix-given-row-and-column-sums",
+  "difficulty": "MEDIUM",
+  "lastSubmittedAt": "2024-07-20T17:13:08+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    },
+    {
+      "name": "Flow Network",
+      "slug": "flow-network"
+    }
+  ],
+  "submissionId": "1327579514",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-07-20T17:13:08.000Z"
+}

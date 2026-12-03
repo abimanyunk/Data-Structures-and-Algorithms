@@ -1,0 +1,40 @@
+{
+  "frontendId": "632",
+  "title": "Smallest Range Covering Elements from K Lists",
+  "titleSlug": "smallest-range-covering-elements-from-k-lists",
+  "difficulty": "HARD",
+  "lastSubmittedAt": "2024-11-02T13:13:57+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "Sliding Window",
+      "slug": "sliding-window"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    },
+    {
+      "name": "Heap (Priority Queue)",
+      "slug": "heap-priority-queue"
+    }
+  ],
+  "submissionId": "1440781133",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2024-11-02T13:13:57.000Z"
+}

@@ -1,0 +1,32 @@
+{
+  "frontendId": "2965",
+  "title": "Find Missing and Repeated Values",
+  "titleSlug": "find-missing-and-repeated-values",
+  "difficulty": "EASY",
+  "lastSubmittedAt": "2025-03-06T19:37:12+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    }
+  ],
+  "submissionId": "1565259208",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2025-03-06T19:37:12.000Z"
+}

@@ -1,0 +1,28 @@
+{
+  "frontendId": "3474",
+  "title": "Lexicographically Smallest Generated String",
+  "titleSlug": "lexicographically-smallest-generated-string",
+  "difficulty": "HARD",
+  "lastSubmittedAt": "2026-03-31T17:31:06+00:00",
+  "numSubmitted": 1,
+  "questionStatus": "SOLVED",
+  "lastResult": "AC",
+  "topicTags": [
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "String Matching",
+      "slug": "string-matching"
+    }
+  ],
+  "submissionId": "1965123785",
+  "submissionStatus": "Accepted",
+  "language": "java",
+  "submittedAt": "2026-03-31T17:31:05.000Z"
+}
