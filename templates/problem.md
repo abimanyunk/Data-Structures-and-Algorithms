@@ -1,34 +1,33 @@
 # Problem ID — Title
 
-- Source URL:
-- Difficulty:
-- Primary pattern:
-- Date:
-- Status:
+Difficulty · Primary pattern
 
-## Problem understanding
-Summarize in your own words; note constraints.
+## Beginner-friendly problem explanation
 
-## Initial reasoning
-Describe your own attempt and any hints received.
+## Prerequisite concepts
 
-## Brute-force approach
-Explain the approach, correctness, time and auxiliary space complexity.
+## Progressive hints
 
-## Optimized approach
-Explain the invariant or reasoning, correctness, time and auxiliary space complexity.
+## Brute-force implementation with detailed comments
 
-## Dry run and tests
-Include normal, boundary and adversarial cases; record actual results.
+## Step-by-step dry run
 
-## Mistakes and corrections
-What failed and why?
+## Original accepted code, unchanged
 
-## Key takeaways
-How can you recognize this pattern again?
+## Line-by-line explanation of your code
 
-## Revision
-- [ ] Independent solution
-- [ ] Complexity understood
-- [ ] Re-solved after 7 days
-- [ ] Re-solved after 30 days
+## Optimized implementation
+
+## Time and space complexity derivation
+
+## Explanation of why the algorithm works
+
+## Edge cases and test cases
+
+## Common beginner mistakes
+
+## Interview follow-up questions
+
+## Related practice problems
+
+## Quick revision notes

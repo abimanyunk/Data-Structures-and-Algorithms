@@ -16,7 +16,7 @@ My focus is understanding patterns rather than memorizing solutions, exploring b
 
 | Easy | Medium | Hard | Total documented |
 |---:|---:|---:|---:|
-| 0 | 0 | 0 | 0 |
+| 1 | 1 | 0 | 2 |
 
 These counts track finished tutorials. The submission archive contains 478 accepted originals (474 Java and 4 JavaScript), with their export metadata and [SHA-256 checksums](archive/submissions.json). See the [progress tracker](PROGRESS.md) for verification details.
 
@@ -35,6 +35,8 @@ The [roadmap](ROADMAP.md) covers 17 topics from arrays and hashing to graphs, dy
 | [Weekly review](templates/weekly-review.md) | Learning reflection and LinkedIn draft |
 
 Browse [problems by LeetCode number](problems/). Each imported problem has an `original/` directory and a `metadata.json` file. A finished guide adds a README, educational implementations where applicable, and tests.
+
+Start with [Two Sum](problems/0001-two-sum/README.md) for complement lookup or [Add Two Numbers](problems/0002-add-two-numbers/README.md) for linked lists and carry.
 
 ## Problem-solving methodology
 
