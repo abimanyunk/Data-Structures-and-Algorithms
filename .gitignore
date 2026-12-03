@@ -1,0 +1,15 @@
+# Java build outputs
+*.class
+target/
+build/
+out/
+.gradle/
+# IDE and OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+# Local secrets
+.env
+.env.*
+!.env.example
