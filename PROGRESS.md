@@ -5,8 +5,8 @@ The target is 478 tutorials, one for each accepted submission in the supplied ex
 | Stage | Easy | Medium | Hard | Total |
 |---|---:|---:|---:|---:|
 | Original bytes and submission metadata verified against export | 129 | 279 | 70 | 478 |
-| Finished guides with local tests | 2 | 1 | 0 | 3 |
-| Tutorials pending | 127 | 278 | 70 | 475 |
+| Finished guides with local tests | 3 | 4 | 0 | 7 |
+| Tutorials pending | 126 | 275 | 70 | 471 |
 
 ## Problem log
 
@@ -15,6 +15,10 @@ The target is 478 tutorials, one for each accepted submission in the supplied ex
 | See submission metadata | [1. Two Sum](02-hashing/0001-two-sum/README.md) | Easy | Hashing | 15 sections, 6 tests per implementation | — |
 | See submission metadata | [2. Add Two Numbers](07-linked-list/0002-add-two-numbers/README.md) | Medium | Linked list | 15 sections, 10,008 tests per implementation | — |
 | See submission metadata | [9. Palindrome Number](01-arrays/0009-palindrome-number/README.md) | Easy | Decimal digits | 15 sections, 65,010 tests per implementation | — |
+| See submission metadata | [11. Container With Most Water](03-two-pointers/0011-container-with-most-water/README.md) | Medium | Two pointers | 15 sections, 5,462 tests per implementation | — |
+| See submission metadata | [15. 3Sum](03-two-pointers/0015-3sum/README.md) | Medium | Two pointers | 15 sections, 19,506 tests per implementation | — |
+| See submission metadata | [19. Remove Nth Node From End of List](07-linked-list/0019-remove-nth-node-from-end-of-list/README.md) | Medium | Linked list | 15 sections, 470 tests per implementation | — |
+| See submission metadata | [21. Merge Two Sorted Lists](07-linked-list/0021-merge-two-sorted-lists/README.md) | Easy | Linked list | 15 sections, 1,230 tests per implementation, with node-reuse checks for the educational variants | — |
 
 ## Validation
 

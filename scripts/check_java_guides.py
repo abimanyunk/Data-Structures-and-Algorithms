@@ -44,12 +44,19 @@ def check(problem, expected):
             continue
         print(f"{problem.name}/{variant}:", flush=True)
         with tempfile.TemporaryDirectory(prefix="dsa-java-") as directory:
+            imports = problem / "tests/java-imports.txt"
+            if variant == "original" and imports.is_file():
+                # LeetCode supplies common imports. Recreate that context in a
+                # temporary compilation unit, leaving the archived bytes alone.
+                wrapped = Path(directory) / source.name
+                wrapped.write_bytes(imports.read_bytes() + b"\n" + source.read_bytes())
+                source = wrapped
             subprocess.run(
                 ["javac", "-encoding", "UTF-8", "-d", directory, source, *support],
                 cwd=problem, check=True, timeout=30,
             )
             subprocess.run(
-                ["java", "-cp", directory, "Test"], cwd=problem, check=True, timeout=30,
+                ["java", "-cp", directory, "Test", variant], cwd=problem, check=True, timeout=30,
             )
 
 

@@ -1,0 +1,7 @@
+[
+  {"nodes":[1,2,3,4,5],"n":2,"expected":[1,2,3,5]},
+  {"nodes":[1],"n":1,"expected":[]},
+  {"nodes":[1,2],"n":1,"expected":[1]},
+  {"nodes":[1,2],"n":2,"expected":[2]},
+  {"nodes":[7,7,9],"n":2,"expected":[7,9]}
+]
