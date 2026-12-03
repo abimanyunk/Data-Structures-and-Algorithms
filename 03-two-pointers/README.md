@@ -6,8 +6,8 @@ See the [roadmap](../ROADMAP.md) and the [progress tracker](../PROGRESS.md).
 |---:|---|---|---|
 | 11 | [Container With Most Water](0011-container-with-most-water/README.md) | Medium | Guide available |
 | 15 | [3Sum](0015-3sum/README.md) | Medium | Guide available |
-| 26 | [Remove Duplicates from Sorted Array](0026-remove-duplicates-from-sorted-array/metadata.json) | Easy | Archived original |
-| 27 | [Remove Element](0027-remove-element/metadata.json) | Easy | Archived original |
+| 26 | [Remove Duplicates from Sorted Array](0026-remove-duplicates-from-sorted-array/README.md) | Easy | Guide available |
+| 27 | [Remove Element](0027-remove-element/README.md) | Easy | Guide available |
 | 75 | [Sort Colors](0075-sort-colors/metadata.json) | Medium | Archived original |
 | 80 | [Remove Duplicates from Sorted Array II](0080-remove-duplicates-from-sorted-array-ii/metadata.json) | Medium | Archived original |
 | 88 | [Merge Sorted Array](0088-merge-sorted-array/metadata.json) | Easy | Archived original |
