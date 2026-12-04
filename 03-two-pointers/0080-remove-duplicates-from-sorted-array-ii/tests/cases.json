@@ -1,0 +1,77 @@
+[
+  {
+    "nums": [
+      1,
+      1,
+      1,
+      2,
+      2,
+      3
+    ],
+    "expected": [
+      1,
+      1,
+      2,
+      2,
+      3
+    ],
+    "reason": "Remove only the third occurrence"
+  },
+  {
+    "nums": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      2,
+      3,
+      3
+    ],
+    "expected": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      3,
+      3
+    ],
+    "reason": "Several runs and surplus copies"
+  },
+  {
+    "nums": [
+      7
+    ],
+    "expected": [
+      7
+    ],
+    "reason": "The first value is always kept"
+  },
+  {
+    "nums": [
+      -10000,
+      -10000,
+      -10000
+    ],
+    "expected": [
+      -10000,
+      -10000
+    ],
+    "reason": "Negative duplicates"
+  },
+  {
+    "nums": [
+      1,
+      2,
+      3
+    ],
+    "expected": [
+      1,
+      2,
+      3
+    ],
+    "reason": "No values are lost"
+  }
+]

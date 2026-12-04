@@ -123,7 +123,7 @@ The [test cases](tests/cases.json) also include an input wider than a Java `long
 
 ## Related practice problems
 
-- [67. Add Binary](https://leetcode.com/problems/add-binary/) (Easy) uses the same carry idea with groups of two and string indexes.
+- [67. Add Binary](https://leetcode.com/problems/add-binary/) (Medium) uses the same carry idea with groups of two and string indexes.
 - [445. Add Two Numbers II](https://leetcode.com/problems/add-two-numbers-ii/) (Medium) puts the most significant digit at the head, so the ones digit is harder to reach.
 - [415. Add Strings](https://leetcode.com/problems/add-strings/) (Easy) practices decimal column addition on inputs too large for fixed-width numbers.
 

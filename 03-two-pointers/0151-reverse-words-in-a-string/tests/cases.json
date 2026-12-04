@@ -1,0 +1,27 @@
+[
+  {
+    "s": "the sky is blue",
+    "expected": "blue is sky the",
+    "reason": "Reverse four words"
+  },
+  {
+    "s": "  hello world  ",
+    "expected": "world hello",
+    "reason": "Remove outer spaces"
+  },
+  {
+    "s": "a good   example",
+    "expected": "example good a",
+    "reason": "Collapse inner spaces"
+  },
+  {
+    "s": "  single  ",
+    "expected": "single",
+    "reason": "One word needs no separating space"
+  },
+  {
+    "s": "x  y    z ",
+    "expected": "z y x",
+    "reason": "Different separator widths"
+  }
+]

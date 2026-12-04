@@ -1,0 +1,130 @@
+[
+  {
+    "matrix": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        5,
+        6
+      ],
+      [
+        7,
+        8,
+        9
+      ]
+    ],
+    "expected": [
+      [
+        7,
+        4,
+        1
+      ],
+      [
+        8,
+        5,
+        2
+      ],
+      [
+        9,
+        6,
+        3
+      ]
+    ],
+    "reason": "Odd side length leaves the center fixed"
+  },
+  {
+    "matrix": [
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "expected": [
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "reason": "Four cells form one cycle"
+  },
+  {
+    "matrix": [
+      [
+        7
+      ]
+    ],
+    "expected": [
+      [
+        7
+      ]
+    ],
+    "reason": "A single cell stays in place"
+  },
+  {
+    "matrix": [
+      [
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        5,
+        6,
+        7,
+        8
+      ],
+      [
+        9,
+        10,
+        11,
+        12
+      ],
+      [
+        13,
+        14,
+        15,
+        16
+      ]
+    ],
+    "expected": [
+      [
+        13,
+        9,
+        5,
+        1
+      ],
+      [
+        14,
+        10,
+        6,
+        2
+      ],
+      [
+        15,
+        11,
+        7,
+        3
+      ],
+      [
+        16,
+        12,
+        8,
+        4
+      ]
+    ],
+    "reason": "Both an outer ring and an inner ring move"
+  }
+]

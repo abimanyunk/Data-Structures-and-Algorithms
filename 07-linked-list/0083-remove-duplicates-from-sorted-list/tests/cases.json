@@ -1,0 +1,58 @@
+[
+  {
+    "head": [
+      1,
+      1,
+      2
+    ],
+    "expected": [
+      1,
+      2
+    ],
+    "reason": "Duplicate at the head"
+  },
+  {
+    "head": [
+      1,
+      1,
+      2,
+      3,
+      3
+    ],
+    "expected": [
+      1,
+      2,
+      3
+    ],
+    "reason": "Duplicate at the tail"
+  },
+  {
+    "head": [
+      5,
+      5,
+      5
+    ],
+    "expected": [
+      5
+    ],
+    "reason": "All values equal"
+  },
+  {
+    "head": [],
+    "expected": [],
+    "reason": "Empty list"
+  },
+  {
+    "head": [
+      -3,
+      0,
+      1
+    ],
+    "expected": [
+      -3,
+      0,
+      1
+    ],
+    "reason": "Distinct values remain"
+  }
+]

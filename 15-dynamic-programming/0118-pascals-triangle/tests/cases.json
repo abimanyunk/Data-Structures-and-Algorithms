@@ -1,0 +1,73 @@
+[
+  {
+    "numRows": 1,
+    "expected": [
+      [
+        1
+      ]
+    ],
+    "reason": "First row"
+  },
+  {
+    "numRows": 2,
+    "expected": [
+      [
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "reason": "Second row has only edges"
+  },
+  {
+    "numRows": 3,
+    "expected": [
+      [
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2,
+        1
+      ]
+    ],
+    "reason": "First interior cell"
+  },
+  {
+    "numRows": 5,
+    "expected": [
+      [
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2,
+        1
+      ],
+      [
+        1,
+        3,
+        3,
+        1
+      ],
+      [
+        1,
+        4,
+        6,
+        4,
+        1
+      ]
+    ],
+    "reason": "Edges and several interior positions"
+  }
+]

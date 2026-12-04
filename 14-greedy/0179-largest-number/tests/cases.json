@@ -1,0 +1,55 @@
+[
+  {
+    "nums": [
+      10,
+      2
+    ],
+    "expected": "210",
+    "reason": "Numeric sorting gives the wrong order"
+  },
+  {
+    "nums": [
+      3,
+      30,
+      34,
+      5,
+      9
+    ],
+    "expected": "9534330",
+    "reason": "Prefix relationship affects ordering"
+  },
+  {
+    "nums": [
+      0,
+      0
+    ],
+    "expected": "0",
+    "reason": "Collapse leading zeroes"
+  },
+  {
+    "nums": [
+      12,
+      121
+    ],
+    "expected": "12121",
+    "reason": "Two values share a prefix"
+  },
+  {
+    "nums": [
+      8,
+      88,
+      888
+    ],
+    "expected": "888888",
+    "reason": "Equal concatenations can use either order"
+  },
+  {
+    "nums": [
+      0,
+      0,
+      1
+    ],
+    "expected": "100",
+    "reason": "Zeros remain after a nonzero digit"
+  }
+]

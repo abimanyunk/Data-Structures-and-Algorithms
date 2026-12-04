@@ -1,0 +1,64 @@
+[
+  {
+    "head": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "k": 2,
+    "expected": [
+      4,
+      5,
+      1,
+      2,
+      3
+    ],
+    "reason": "Suffix moves ahead without reversing"
+  },
+  {
+    "head": [
+      0,
+      1,
+      2
+    ],
+    "k": 4,
+    "expected": [
+      2,
+      0,
+      1
+    ],
+    "reason": "Four shifts reduce to one"
+  },
+  {
+    "head": [],
+    "k": 3,
+    "expected": [],
+    "reason": "Empty input"
+  },
+  {
+    "head": [
+      7
+    ],
+    "k": 2000000000,
+    "expected": [
+      7
+    ],
+    "reason": "One node and a large shift"
+  },
+  {
+    "head": [
+      1,
+      2,
+      3
+    ],
+    "k": 6,
+    "expected": [
+      1,
+      2,
+      3
+    ],
+    "reason": "Full turns leave the order unchanged"
+  }
+]

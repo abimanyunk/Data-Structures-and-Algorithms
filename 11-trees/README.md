@@ -4,9 +4,9 @@ See the [roadmap](../ROADMAP.md) and the [progress tracker](../PROGRESS.md).
 
 | LeetCode | Problem | Difficulty | Status |
 |---:|---|---|---|
-| 94 | [Binary Tree Inorder Traversal](0094-binary-tree-inorder-traversal/metadata.json) | Easy | Archived original |
-| 110 | [Balanced Binary Tree](0110-balanced-binary-tree/metadata.json) | Easy | Archived original |
-| 145 | [Binary Tree Postorder Traversal](0145-binary-tree-postorder-traversal/metadata.json) | Easy | Archived original |
+| 94 | [Binary Tree Inorder Traversal](0094-binary-tree-inorder-traversal/README.md) | Easy | Guide available |
+| 110 | [Balanced Binary Tree](0110-balanced-binary-tree/README.md) | Easy | Guide available |
+| 145 | [Binary Tree Postorder Traversal](0145-binary-tree-postorder-traversal/README.md) | Easy | Guide available |
 | 515 | [Find Largest Value in Each Tree Row](0515-find-largest-value-in-each-tree-row/metadata.json) | Medium | Archived original |
 | 590 | [N-ary Tree Postorder Traversal](0590-n-ary-tree-postorder-traversal/metadata.json) | Easy | Archived original |
 | 703 | [Kth Largest Element in a Stream](0703-kth-largest-element-in-a-stream/metadata.json) | Easy | Archived original |

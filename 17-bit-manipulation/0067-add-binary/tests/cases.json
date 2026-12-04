@@ -1,0 +1,32 @@
+[
+  {
+    "a": "11",
+    "b": "1",
+    "expected": "100",
+    "reason": "Carry grows the result"
+  },
+  {
+    "a": "1010",
+    "b": "1011",
+    "expected": "10101",
+    "reason": "Carry crosses an interior column"
+  },
+  {
+    "a": "0",
+    "b": "0",
+    "expected": "0",
+    "reason": "Zero still needs one character"
+  },
+  {
+    "a": "0",
+    "b": "101",
+    "expected": "101",
+    "reason": "Unequal lengths and no extra leading zero"
+  },
+  {
+    "a": "1111111111111111111111111111111111111111111111111111111111111111",
+    "b": "1",
+    "expected": "10000000000000000000000000000000000000000000000000000000000000000",
+    "reason": "Carry is wider than a long"
+  }
+]

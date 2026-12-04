@@ -5,8 +5,8 @@ The target is 478 tutorials, one for each accepted submission in the supplied ex
 | Stage | Easy | Medium | Hard | Total |
 |---|---:|---:|---:|---:|
 | Original bytes and submission metadata verified against export | 129 | 279 | 70 | 478 |
-| Finished guides with local tests | 5 | 6 | 1 | 12 |
-| Tutorials pending | 124 | 273 | 69 | 466 |
+| Finished guides with local tests | 14 | 15 | 3 | 32 |
+| Tutorials pending | 115 | 264 | 67 | 446 |
 
 ## Problem log
 
@@ -24,6 +24,26 @@ The target is 478 tutorials, one for each accepted submission in the supplied ex
 | See submission metadata | [27. Remove Element](03-two-pointers/0027-remove-element/README.md) | Easy | Two pointers | 15 sections, 4,377 tests per implementation | — |
 | See submission metadata | [38. Count and Say](01-arrays/0038-count-and-say/README.md) | Medium | Consecutive runs | 15 sections, 37 tests per implementation | — |
 | See submission metadata | [40. Combination Sum II](10-backtracking/0040-combination-sum-ii/README.md) | Medium | Backtracking | 15 sections, 1,006 tests per implementation | — |
+| See submission metadata | [48. Rotate Image](01-arrays/0048-rotate-image/README.md) | Medium | Matrix transformations | 15 sections, 4 tests per implementation | — |
+| See submission metadata | [61. Rotate List](07-linked-list/0061-rotate-list/README.md) | Medium | Linked-list rotation | 15 sections, 5 tests per implementation | — |
+| See submission metadata | [66. Plus One](01-arrays/0066-plus-one/README.md) | Easy | Decimal carry | 15 sections, 5 tests per implementation | — |
+| See submission metadata | [67. Add Binary](17-bit-manipulation/0067-add-binary/README.md) | Medium | Binary carry | 15 sections, 5 tests per implementation | — |
+| See submission metadata | [73. Set Matrix Zeroes](02-hashing/0073-set-matrix-zeroes/README.md) | Medium | Matrix markers | 15 sections, 5 tests per implementation | — |
+| See submission metadata | [75. Sort Colors](03-two-pointers/0075-sort-colors/README.md) | Medium | Three-way partition | 15 sections, 5 tests per implementation | — |
+| See submission metadata | [80. Remove Duplicates from Sorted Array II](03-two-pointers/0080-remove-duplicates-from-sorted-array-ii/README.md) | Medium | Sorted compaction | 15 sections, 5 tests per implementation | — |
+| See submission metadata | [83. Remove Duplicates from Sorted List](07-linked-list/0083-remove-duplicates-from-sorted-list/README.md) | Easy | Linked-list deduplication | 15 sections, 5 tests per implementation | — |
+| See submission metadata | [85. Maximal Rectangle](15-dynamic-programming/0085-maximal-rectangle/README.md) | Hard | Histogram stack | 15 sections, 5,056 tests per implementation | — |
+| See submission metadata | [88. Merge Sorted Array](03-two-pointers/0088-merge-sorted-array/README.md) | Easy | Backward merge | 15 sections, 5 tests per implementation | — |
+| See submission metadata | [94. Binary Tree Inorder Traversal](11-trees/0094-binary-tree-inorder-traversal/README.md) | Easy | Inorder traversal | 15 sections, 5 tests per implementation | — |
+| See submission metadata | [110. Balanced Binary Tree](11-trees/0110-balanced-binary-tree/README.md) | Easy | Tree height | 15 sections, 5 tests per implementation | — |
+| See submission metadata | [118. Pascal's Triangle](15-dynamic-programming/0118-pascals-triangle/README.md) | Easy | Row recurrence | 15 sections, 4 tests per implementation | — |
+| See submission metadata | [121. Best Time to Buy and Sell Stock](15-dynamic-programming/0121-best-time-to-buy-and-sell-stock/README.md) | Easy | Running minimum | 15 sections, 5 tests per implementation | — |
+| See submission metadata | [145. Binary Tree Postorder Traversal](11-trees/0145-binary-tree-postorder-traversal/README.md) | Easy | Postorder traversal | 15 sections, 5 tests per implementation | — |
+| See submission metadata | [151. Reverse Words in a String](03-two-pointers/0151-reverse-words-in-a-string/README.md) | Medium | Backward string scan | 15 sections, 5 tests per implementation | — |
+| See submission metadata | [169. Majority Element](02-hashing/0169-majority-element/README.md) | Easy | Boyer–Moore voting | 15 sections, 5 tests per implementation | — |
+| See submission metadata | [179. Largest Number](14-greedy/0179-largest-number/README.md) | Medium | Custom ordering | 15 sections, 6 tests per implementation | — |
+| See submission metadata | [189. Rotate Array](03-two-pointers/0189-rotate-array/README.md) | Medium | Reversal | 15 sections, 6 tests per implementation | — |
+| See submission metadata | [214. Shortest Palindrome](02-hashing/0214-shortest-palindrome/README.md) | Hard | KMP prefix table | 15 sections, 2,053 tests per implementation | — |
 
 ## Validation
 

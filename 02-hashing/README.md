@@ -5,9 +5,9 @@ See the [roadmap](../ROADMAP.md) and the [progress tracker](../PROGRESS.md).
 | LeetCode | Problem | Difficulty | Status |
 |---:|---|---|---|
 | 1 | [Two Sum](0001-two-sum/README.md) | Easy | Guide available |
-| 73 | [Set Matrix Zeroes](0073-set-matrix-zeroes/metadata.json) | Medium | Archived original |
-| 169 | [Majority Element](0169-majority-element/metadata.json) | Easy | Archived original |
-| 214 | [Shortest Palindrome](0214-shortest-palindrome/metadata.json) | Hard | Archived original |
+| 73 | [Set Matrix Zeroes](0073-set-matrix-zeroes/README.md) | Medium | Guide available |
+| 169 | [Majority Element](0169-majority-element/README.md) | Easy | Guide available |
+| 214 | [Shortest Palindrome](0214-shortest-palindrome/README.md) | Hard | Guide available |
 | 840 | [Magic Squares In Grid](0840-magic-squares-in-grid/metadata.json) | Medium | Archived original |
 | 874 | [Walking Robot Simulation](0874-walking-robot-simulation/metadata.json) | Medium | Archived original |
 | 884 | [Uncommon Words from Two Sentences](0884-uncommon-words-from-two-sentences/metadata.json) | Easy | Archived original |

@@ -1,0 +1,53 @@
+[
+  {
+    "nums": [
+      3,
+      2,
+      3
+    ],
+    "expected": 3,
+    "reason": "Simple majority"
+  },
+  {
+    "nums": [
+      2,
+      2,
+      1,
+      1,
+      1,
+      2,
+      2
+    ],
+    "expected": 2,
+    "reason": "The vote can fall to zero before the winner returns"
+  },
+  {
+    "nums": [
+      -9
+    ],
+    "expected": -9,
+    "reason": "A negative singleton"
+  },
+  {
+    "nums": [
+      0,
+      0,
+      1,
+      0,
+      2
+    ],
+    "expected": 0,
+    "reason": "Zero can be the candidate"
+  },
+  {
+    "nums": [
+      1,
+      2,
+      3,
+      3,
+      3
+    ],
+    "expected": 3,
+    "reason": "The majority need not start early"
+  }
+]

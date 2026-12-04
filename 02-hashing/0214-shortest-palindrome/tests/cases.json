@@ -1,0 +1,32 @@
+[
+  {
+    "s": "aacecaaa",
+    "expected": "aaacecaaa",
+    "reason": "A long palindromic prefix needs one addition"
+  },
+  {
+    "s": "abcd",
+    "expected": "dcbabcd",
+    "reason": "Only the first letter can stay unmatched"
+  },
+  {
+    "s": "",
+    "expected": "",
+    "reason": "Empty input"
+  },
+  {
+    "s": "abba",
+    "expected": "abba",
+    "reason": "Already a palindrome"
+  },
+  {
+    "s": "aabba",
+    "expected": "abbaabba",
+    "reason": "Partial repeated prefix"
+  },
+  {
+    "s": "abb",
+    "expected": "bbabb",
+    "reason": "Characters may be added only at the front"
+  }
+]

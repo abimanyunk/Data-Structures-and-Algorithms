@@ -1,0 +1,90 @@
+[
+  {
+    "nums": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "k": 3,
+    "expected": [
+      5,
+      6,
+      7,
+      1,
+      2,
+      3,
+      4
+    ],
+    "reason": "Suffix moves to the start"
+  },
+  {
+    "nums": [
+      -1,
+      -100,
+      3,
+      99
+    ],
+    "k": 2,
+    "expected": [
+      3,
+      99,
+      -1,
+      -100
+    ],
+    "reason": "Negative values"
+  },
+  {
+    "nums": [
+      1,
+      2,
+      3
+    ],
+    "k": 4,
+    "expected": [
+      3,
+      1,
+      2
+    ],
+    "reason": "Reduce a shift larger than the length"
+  },
+  {
+    "nums": [
+      1,
+      2,
+      3
+    ],
+    "k": 6,
+    "expected": [
+      1,
+      2,
+      3
+    ],
+    "reason": "Multiple full turns"
+  },
+  {
+    "nums": [
+      7
+    ],
+    "k": 100,
+    "expected": [
+      7
+    ],
+    "reason": "Only one element"
+  },
+  {
+    "nums": [
+      1,
+      2
+    ],
+    "k": 0,
+    "expected": [
+      1,
+      2
+    ],
+    "reason": "No shifts"
+  }
+]

@@ -1,0 +1,51 @@
+[
+  {
+    "matrix": [
+      "10100",
+      "10111",
+      "11111",
+      "10010"
+    ],
+    "expected": 6,
+    "reason": "A rectangle can span several rows and columns"
+  },
+  {
+    "matrix": [
+      "0"
+    ],
+    "expected": 0,
+    "reason": "No occupied cells"
+  },
+  {
+    "matrix": [
+      "1"
+    ],
+    "expected": 1,
+    "reason": "One occupied cell"
+  },
+  {
+    "matrix": [
+      "111",
+      "111"
+    ],
+    "expected": 6,
+    "reason": "Increasing heights across rows"
+  },
+  {
+    "matrix": [
+      "11011"
+    ],
+    "expected": 2,
+    "reason": "A zero separates runs"
+  },
+  {
+    "matrix": [
+      "1",
+      "1",
+      "0",
+      "1"
+    ],
+    "expected": 2,
+    "reason": "A zero resets column height"
+  }
+]

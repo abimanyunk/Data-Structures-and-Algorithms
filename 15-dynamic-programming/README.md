@@ -4,9 +4,9 @@ See the [roadmap](../ROADMAP.md) and the [progress tracker](../PROGRESS.md).
 
 | LeetCode | Problem | Difficulty | Status |
 |---:|---|---|---|
-| 85 | [Maximal Rectangle](0085-maximal-rectangle/metadata.json) | Hard | Archived original |
-| 118 | [Pascal's Triangle](0118-pascals-triangle/metadata.json) | Easy | Archived original |
-| 121 | [Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock/metadata.json) | Easy | Archived original |
+| 85 | [Maximal Rectangle](0085-maximal-rectangle/README.md) | Hard | Guide available |
+| 118 | [Pascal's Triangle](0118-pascals-triangle/README.md) | Easy | Guide available |
+| 121 | [Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock/README.md) | Easy | Guide available |
 | 241 | [Different Ways to Add Parentheses](0241-different-ways-to-add-parentheses/metadata.json) | Medium | Archived original |
 | 264 | [Ugly Number II](0264-ugly-number-ii/metadata.json) | Medium | Archived original |
 | 368 | [Largest Divisible Subset](0368-largest-divisible-subset/metadata.json) | Medium | Archived original |

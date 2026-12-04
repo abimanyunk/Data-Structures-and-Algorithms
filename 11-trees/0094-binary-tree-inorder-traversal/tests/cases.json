@@ -1,0 +1,64 @@
+[
+  {
+    "root": [
+      1,
+      null,
+      2,
+      3
+    ],
+    "expected": [
+      1,
+      3,
+      2
+    ],
+    "reason": "A right child can have a left descendant"
+  },
+  {
+    "root": [],
+    "expected": [],
+    "reason": "Empty tree"
+  },
+  {
+    "root": [
+      7
+    ],
+    "expected": [
+      7
+    ],
+    "reason": "One node"
+  },
+  {
+    "root": [
+      4,
+      2,
+      6,
+      1,
+      3,
+      5,
+      7
+    ],
+    "expected": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "reason": "Both subtrees have depth"
+  },
+  {
+    "root": [
+      2,
+      5,
+      1
+    ],
+    "expected": [
+      5,
+      2,
+      1
+    ],
+    "reason": "Traversal is not a numeric sort"
+  }
+]

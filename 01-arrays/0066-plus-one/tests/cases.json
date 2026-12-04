@@ -1,0 +1,62 @@
+[
+  {
+    "digits": [
+      1,
+      2,
+      3
+    ],
+    "expected": [
+      1,
+      2,
+      4
+    ],
+    "reason": "Increment without carrying"
+  },
+  {
+    "digits": [
+      1,
+      9,
+      9
+    ],
+    "expected": [
+      2,
+      0,
+      0
+    ],
+    "reason": "Carry passes through several nines"
+  },
+  {
+    "digits": [
+      9,
+      9,
+      9
+    ],
+    "expected": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "reason": "Carry creates a new digit"
+  },
+  {
+    "digits": [
+      0
+    ],
+    "expected": [
+      1
+    ],
+    "reason": "Zero"
+  },
+  {
+    "digits": [
+      8,
+      9
+    ],
+    "expected": [
+      9,
+      0
+    ],
+    "reason": "Carry stops at a digit that becomes nine"
+  }
+]

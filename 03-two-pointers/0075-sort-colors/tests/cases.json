@@ -1,0 +1,71 @@
+[
+  {
+    "nums": [
+      2,
+      0,
+      2,
+      1,
+      1,
+      0
+    ],
+    "expected": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "reason": "Mixed values and duplicate twos"
+  },
+  {
+    "nums": [
+      2,
+      0,
+      1
+    ],
+    "expected": [
+      0,
+      1,
+      2
+    ],
+    "reason": "A swap from the right must be checked"
+  },
+  {
+    "nums": [
+      1
+    ],
+    "expected": [
+      1
+    ],
+    "reason": "Single element"
+  },
+  {
+    "nums": [
+      2,
+      2,
+      2
+    ],
+    "expected": [
+      2,
+      2,
+      2
+    ],
+    "reason": "Scan can stay still while the right boundary moves"
+  },
+  {
+    "nums": [
+      0,
+      0,
+      1,
+      2
+    ],
+    "expected": [
+      0,
+      0,
+      1,
+      2
+    ],
+    "reason": "Already sorted"
+  }
+]

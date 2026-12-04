@@ -8,11 +8,11 @@ See the [roadmap](../ROADMAP.md) and the [progress tracker](../PROGRESS.md).
 | 15 | [3Sum](0015-3sum/README.md) | Medium | Guide available |
 | 26 | [Remove Duplicates from Sorted Array](0026-remove-duplicates-from-sorted-array/README.md) | Easy | Guide available |
 | 27 | [Remove Element](0027-remove-element/README.md) | Easy | Guide available |
-| 75 | [Sort Colors](0075-sort-colors/metadata.json) | Medium | Archived original |
-| 80 | [Remove Duplicates from Sorted Array II](0080-remove-duplicates-from-sorted-array-ii/metadata.json) | Medium | Archived original |
-| 88 | [Merge Sorted Array](0088-merge-sorted-array/metadata.json) | Easy | Archived original |
-| 151 | [Reverse Words in a String](0151-reverse-words-in-a-string/metadata.json) | Medium | Archived original |
-| 189 | [Rotate Array](0189-rotate-array/metadata.json) | Medium | Archived original |
+| 75 | [Sort Colors](0075-sort-colors/README.md) | Medium | Guide available |
+| 80 | [Remove Duplicates from Sorted Array II](0080-remove-duplicates-from-sorted-array-ii/README.md) | Medium | Guide available |
+| 88 | [Merge Sorted Array](0088-merge-sorted-array/README.md) | Easy | Guide available |
+| 151 | [Reverse Words in a String](0151-reverse-words-in-a-string/README.md) | Medium | Guide available |
+| 189 | [Rotate Array](0189-rotate-array/README.md) | Medium | Guide available |
 | 283 | [Move Zeroes](0283-move-zeroes/metadata.json) | Easy | Archived original |
 | 344 | [Reverse String](0344-reverse-string/metadata.json) | Easy | Archived original |
 | 345 | [Reverse Vowels of a String](0345-reverse-vowels-of-a-string/metadata.json) | Easy | Archived original |
