@@ -13,9 +13,9 @@ See the [roadmap](../ROADMAP.md) and the [progress tracker](../PROGRESS.md).
 | 396 | [Rotate Function](0396-rotate-function/README.md) | Medium | Guide available |
 | 416 | [Partition Equal Subset Sum](0416-partition-equal-subset-sum/README.md) | Medium | Guide available |
 | 650 | [2 Keys Keyboard](0650-2-keys-keyboard/README.md) | Medium | Guide available |
-| 664 | [Strange Printer](0664-strange-printer/metadata.json) | Hard | Archived original |
-| 712 | [Minimum ASCII Delete Sum for Two Strings](0712-minimum-ascii-delete-sum-for-two-strings/metadata.json) | Medium | Archived original |
-| 788 | [Rotated Digits](0788-rotated-digits/metadata.json) | Medium | Archived original |
+| 664 | [Strange Printer](0664-strange-printer/README.md) | Hard | Guide available |
+| 712 | [Minimum ASCII Delete Sum for Two Strings](0712-minimum-ascii-delete-sum-for-two-strings/README.md) | Medium | Guide available |
+| 788 | [Rotated Digits](0788-rotated-digits/README.md) | Medium | Guide available |
 | 799 | [Champagne Tower](0799-champagne-tower/metadata.json) | Medium | Archived original |
 | 873 | [Length of Longest Fibonacci Subsequence](0873-length-of-longest-fibonacci-subsequence/metadata.json) | Medium | Archived original |
 | 983 | [Minimum Cost For Tickets](0983-minimum-cost-for-tickets/metadata.json) | Medium | Archived original |

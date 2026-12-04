@@ -4,7 +4,7 @@ See the [roadmap](../ROADMAP.md) and the [progress tracker](../PROGRESS.md).
 
 | LeetCode | Problem | Difficulty | Status |
 |---:|---|---|---|
-| 684 | [Redundant Connection](0684-redundant-connection/metadata.json) | Medium | Archived original |
+| 684 | [Redundant Connection](0684-redundant-connection/README.md) | Medium | Guide available |
 | 802 | [Find Eventual Safe States](0802-find-eventual-safe-states/metadata.json) | Medium | Archived original |
 | 827 | [Making A Large Island](0827-making-a-large-island/metadata.json) | Hard | Archived original |
 | 947 | [Most Stones Removed with Same Row or Column](0947-most-stones-removed-with-same-row-or-column/metadata.json) | Medium | Archived original |

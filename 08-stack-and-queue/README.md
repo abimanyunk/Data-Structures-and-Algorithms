@@ -4,8 +4,8 @@ See the [roadmap](../ROADMAP.md) and the [progress tracker](../PROGRESS.md).
 
 | LeetCode | Problem | Difficulty | Status |
 |---:|---|---|---|
-| 726 | [Number of Atoms](0726-number-of-atoms/metadata.json) | Hard | Archived original |
-| 769 | [Max Chunks To Make Sorted](0769-max-chunks-to-make-sorted/metadata.json) | Medium | Archived original |
+| 726 | [Number of Atoms](0726-number-of-atoms/README.md) | Hard | Guide available |
+| 769 | [Max Chunks To Make Sorted](0769-max-chunks-to-make-sorted/README.md) | Medium | Guide available |
 | 921 | [Minimum Add to Make Parentheses Valid](0921-minimum-add-to-make-parentheses-valid/metadata.json) | Medium | Archived original |
 | 962 | [Maximum Width Ramp](0962-maximum-width-ramp/metadata.json) | Medium | Archived original |
 | 1106 | [Parsing A Boolean Expression](1106-parsing-a-boolean-expression/metadata.json) | Hard | Archived original |

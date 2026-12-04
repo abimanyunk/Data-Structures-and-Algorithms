@@ -1,0 +1,52 @@
+[
+  {
+    "k": 3,
+    "nums": [
+      4,
+      5,
+      8,
+      2
+    ],
+    "value": 3,
+    "expected": 4,
+    "reason": "A small addition changes nothing"
+  },
+  {
+    "k": 3,
+    "nums": [
+      4,
+      5,
+      8,
+      2
+    ],
+    "value": 10,
+    "expected": 5,
+    "reason": "A large addition displaces the previous cutoff"
+  },
+  {
+    "k": 1,
+    "nums": [],
+    "value": 0,
+    "expected": 0,
+    "reason": "First value on an empty stream"
+  },
+  {
+    "k": 2,
+    "nums": [
+      5
+    ],
+    "value": 5,
+    "expected": 5,
+    "reason": "Equal occurrences count separately"
+  },
+  {
+    "k": 2,
+    "nums": [
+      -4,
+      -3
+    ],
+    "value": -2,
+    "expected": -3,
+    "reason": "Negative values are ordered normally"
+  }
+]

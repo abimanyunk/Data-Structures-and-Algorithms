@@ -1,0 +1,88 @@
+[
+  {
+    "nums": [
+      1,
+      2,
+      1,
+      2,
+      6,
+      7,
+      5,
+      1
+    ],
+    "k": 2,
+    "expected": [
+      0,
+      3,
+      5
+    ],
+    "reason": "Best triple is not three adjacent windows"
+  },
+  {
+    "nums": [
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1
+    ],
+    "k": 2,
+    "expected": [
+      0,
+      2,
+      4
+    ],
+    "reason": "Choose lexicographically smallest tied starts"
+  },
+  {
+    "nums": [
+      8,
+      9,
+      10
+    ],
+    "k": 1,
+    "expected": [
+      0,
+      1,
+      2
+    ],
+    "reason": "Exactly three width-one windows"
+  },
+  {
+    "nums": [
+      4,
+      4,
+      7,
+      7,
+      9,
+      9
+    ],
+    "k": 2,
+    "expected": [
+      0,
+      2,
+      4
+    ],
+    "reason": "Whole array must be used"
+  },
+  {
+    "nums": [
+      4,
+      1,
+      8,
+      2,
+      9
+    ],
+    "k": 1,
+    "expected": [
+      0,
+      2,
+      4
+    ],
+    "reason": "Width one with gaps"
+  }
+]

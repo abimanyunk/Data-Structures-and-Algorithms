@@ -12,7 +12,7 @@ See the [roadmap](../ROADMAP.md) and the [progress tracker](../PROGRESS.md).
 | 83 | [Remove Duplicates from Sorted List](0083-remove-duplicates-from-sorted-list/README.md) | Easy | Guide available |
 | 432 | [All O`one Data Structure](0432-all-oone-data-structure/README.md) | Hard | Guide available |
 | 641 | [Design Circular Deque](0641-design-circular-deque/README.md) | Medium | Guide available |
-| 725 | [Split Linked List in Parts](0725-split-linked-list-in-parts/metadata.json) | Medium | Archived original |
+| 725 | [Split Linked List in Parts](0725-split-linked-list-in-parts/README.md) | Medium | Guide available |
 | 1367 | [Linked List in Binary Tree](1367-linked-list-in-binary-tree/metadata.json) | Medium | Archived original |
 | 2058 | [Find the Minimum and Maximum Number of Nodes Between Critical Points](2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points/metadata.json) | Medium | Archived original |
 | 2181 | [Merge Nodes in Between Zeros](2181-merge-nodes-in-between-zeros/metadata.json) | Medium | Archived original |

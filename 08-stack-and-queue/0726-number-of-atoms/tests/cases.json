@@ -1,0 +1,27 @@
+[
+  {
+    "formula": "H2O",
+    "expected": "H2O",
+    "reason": "One atom has an omitted count"
+  },
+  {
+    "formula": "Mg(OH)2",
+    "expected": "H2MgO2",
+    "reason": "A group multiplier applies to two elements"
+  },
+  {
+    "formula": "K4(ON(SO3)2)2",
+    "expected": "K4N2O14S4",
+    "reason": "Nested multipliers"
+  },
+  {
+    "formula": "Be32",
+    "expected": "Be32",
+    "reason": "Multi-letter symbol and multi-digit count"
+  },
+  {
+    "formula": "(H2)10H",
+    "expected": "H21",
+    "reason": "Combine counts from separate places"
+  }
+]

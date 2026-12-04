@@ -6,10 +6,10 @@ See the [roadmap](../ROADMAP.md) and the [progress tracker](../PROGRESS.md).
 |---:|---|---|---|
 | 350 | [Intersection of Two Arrays II](0350-intersection-of-two-arrays-ii/README.md) | Easy | Guide available |
 | 633 | [Sum of Square Numbers](0633-sum-of-square-numbers/README.md) | Medium | Guide available |
-| 719 | [Find K-th Smallest Pair Distance](0719-find-k-th-smallest-pair-distance/metadata.json) | Hard | Archived original |
-| 729 | [My Calendar I](0729-my-calendar-i/metadata.json) | Medium | Archived original |
-| 731 | [My Calendar II](0731-my-calendar-ii/metadata.json) | Medium | Archived original |
-| 744 | [Find Smallest Letter Greater Than Target](0744-find-smallest-letter-greater-than-target/metadata.json) | Easy | Archived original |
+| 719 | [Find K-th Smallest Pair Distance](0719-find-k-th-smallest-pair-distance/README.md) | Hard | Guide available |
+| 729 | [My Calendar I](0729-my-calendar-i/README.md) | Medium | Guide available |
+| 731 | [My Calendar II](0731-my-calendar-ii/README.md) | Medium | Guide available |
+| 744 | [Find Smallest Letter Greater Than Target](0744-find-smallest-letter-greater-than-target/README.md) | Easy | Guide available |
 | 826 | [Most Profit Assigning Work](0826-most-profit-assigning-work/metadata.json) | Medium | Archived original |
 | 1292 | [Maximum Side Length of a Square with Sum Less than or Equal to Threshold](1292-maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold/metadata.json) | Medium | Archived original |
 | 1346 | [Check If N and Its Double Exist](1346-check-if-n-and-its-double-exist/metadata.json) | Easy | Archived original |

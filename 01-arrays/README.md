@@ -15,7 +15,7 @@ See the [roadmap](../ROADMAP.md) and the [progress tracker](../PROGRESS.md).
 | 564 | [Find the Closest Palindrome](0564-find-the-closest-palindrome/README.md) | Hard | Guide available |
 | 592 | [Fraction Addition and Subtraction](0592-fraction-addition-and-subtraction/README.md) | Medium | Guide available |
 | 657 | [Robot Return to Origin](0657-robot-return-to-origin/README.md) | Easy | Guide available |
-| 796 | [Rotate String](0796-rotate-string/metadata.json) | Easy | Archived original |
+| 796 | [Rotate String](0796-rotate-string/README.md) | Easy | Guide available |
 | 885 | [Spiral Matrix III](0885-spiral-matrix-iii/metadata.json) | Medium | Archived original |
 | 1051 | [Height Checker](1051-height-checker/metadata.json) | Easy | Archived original |
 | 1071 | [Greatest Common Divisor of Strings](1071-greatest-common-divisor-of-strings/metadata.json) | Easy | Archived original |

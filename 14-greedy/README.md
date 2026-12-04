@@ -8,7 +8,7 @@ See the [roadmap](../ROADMAP.md) and the [progress tracker](../PROGRESS.md).
 | 330 | [Patching Array](0330-patching-array/README.md) | Hard | Guide available |
 | 409 | [Longest Palindrome](0409-longest-palindrome/README.md) | Easy | Guide available |
 | 624 | [Maximum Distance in Arrays](0624-maximum-distance-in-arrays/README.md) | Medium | Guide available |
-| 670 | [Maximum Swap](0670-maximum-swap/metadata.json) | Medium | Archived original |
+| 670 | [Maximum Swap](0670-maximum-swap/README.md) | Medium | Guide available |
 | 846 | [Hand of Straights](0846-hand-of-straights/metadata.json) | Medium | Archived original |
 | 860 | [Lemonade Change](0860-lemonade-change/metadata.json) | Easy | Archived original |
 | 945 | [Minimum Increment to Make Array Unique](0945-minimum-increment-to-make-array-unique/metadata.json) | Medium | Archived original |

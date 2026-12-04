@@ -1,0 +1,44 @@
+[
+  {
+    "s": "ababcbacadefegdehijhklij",
+    "expected": [
+      9,
+      7,
+      8
+    ],
+    "reason": "Several maximal valid parts"
+  },
+  {
+    "s": "eccbbbbdec",
+    "expected": [
+      10
+    ],
+    "reason": "One letter forces expansion across all parts"
+  },
+  {
+    "s": "abcd",
+    "expected": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "reason": "Every character can be separate"
+  },
+  {
+    "s": "aabb",
+    "expected": [
+      2,
+      2
+    ],
+    "reason": "Repeated letters remain grouped"
+  },
+  {
+    "s": "abac",
+    "expected": [
+      3,
+      1
+    ],
+    "reason": "Cut once the last repeated letter has finished"
+  }
+]

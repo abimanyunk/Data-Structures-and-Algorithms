@@ -1,0 +1,27 @@
+[
+  {
+    "s": "aaabbb",
+    "expected": 2,
+    "reason": "One turn per distinct run"
+  },
+  {
+    "s": "aba",
+    "expected": 2,
+    "reason": "Print through the middle, then overwrite it"
+  },
+  {
+    "s": "abcba",
+    "expected": 3,
+    "reason": "Nested reuse"
+  },
+  {
+    "s": "ababa",
+    "expected": 3,
+    "reason": "Separate same-letter regions can share a turn"
+  },
+  {
+    "s": "z",
+    "expected": 1,
+    "reason": "Single character"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "s": "11011000",
+    "expected": "11100100",
+    "reason": "Reorder nested sibling blocks"
+  },
+  {
+    "s": "10",
+    "expected": "10",
+    "reason": "One primitive block"
+  },
+  {
+    "s": "101100",
+    "expected": "110010",
+    "reason": "A larger sibling moves first"
+  },
+  {
+    "s": "101010",
+    "expected": "101010",
+    "reason": "Identical sibling blocks"
+  },
+  {
+    "s": "111000",
+    "expected": "111000",
+    "reason": "One nested chain"
+  }
+]

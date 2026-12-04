@@ -1,0 +1,32 @@
+[
+  {
+    "letters": "cfj",
+    "target": "a",
+    "expected": "c",
+    "reason": "Target below the first value"
+  },
+  {
+    "letters": "cfj",
+    "target": "c",
+    "expected": "f",
+    "reason": "Strictly greater skips equality"
+  },
+  {
+    "letters": "cfj",
+    "target": "j",
+    "expected": "c",
+    "reason": "Wrap after the last value"
+  },
+  {
+    "letters": "cccfjj",
+    "target": "f",
+    "expected": "j",
+    "reason": "Duplicate letters"
+  },
+  {
+    "letters": "aacc",
+    "target": "z",
+    "expected": "a",
+    "reason": "Wrap when target exceeds all values"
+  }
+]

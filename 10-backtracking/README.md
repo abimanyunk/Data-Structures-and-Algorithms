@@ -7,7 +7,7 @@ See the [roadmap](../ROADMAP.md) and the [progress tracker](../PROGRESS.md).
 | 40 | [Combination Sum II](0040-combination-sum-ii/README.md) | Medium | Guide available |
 | 401 | [Binary Watch](0401-binary-watch/README.md) | Easy | Guide available |
 | 494 | [Target Sum](0494-target-sum/README.md) | Medium | Guide available |
-| 773 | [Sliding Puzzle](0773-sliding-puzzle/metadata.json) | Hard | Archived original |
+| 773 | [Sliding Puzzle](0773-sliding-puzzle/README.md) | Hard | Guide available |
 | 1079 | [Letter Tile Possibilities](1079-letter-tile-possibilities/metadata.json) | Medium | Archived original |
 | 1415 | [The k-th Lexicographical String of All Happy Strings of Length n](1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n/metadata.json) | Medium | Archived original |
 | 1593 | [Split a String Into the Max Number of Unique Substrings](1593-split-a-string-into-the-max-number-of-unique-substrings/metadata.json) | Medium | Archived original |

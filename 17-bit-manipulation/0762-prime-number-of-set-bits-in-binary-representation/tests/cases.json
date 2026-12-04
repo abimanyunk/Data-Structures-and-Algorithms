@@ -1,0 +1,32 @@
+[
+  {
+    "left": 6,
+    "right": 10,
+    "expected": 4,
+    "reason": "Mixed qualifying bit counts"
+  },
+  {
+    "left": 10,
+    "right": 15,
+    "expected": 5,
+    "reason": "Count endpoints too"
+  },
+  {
+    "left": 1,
+    "right": 1,
+    "expected": 0,
+    "reason": "One set bit is not prime"
+  },
+  {
+    "left": 7,
+    "right": 7,
+    "expected": 1,
+    "reason": "Three set bits are prime"
+  },
+  {
+    "left": 15,
+    "right": 15,
+    "expected": 0,
+    "reason": "Four set bits are composite"
+  }
+]

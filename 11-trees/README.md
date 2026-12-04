@@ -9,7 +9,7 @@ See the [roadmap](../ROADMAP.md) and the [progress tracker](../PROGRESS.md).
 | 145 | [Binary Tree Postorder Traversal](0145-binary-tree-postorder-traversal/README.md) | Easy | Guide available |
 | 515 | [Find Largest Value in Each Tree Row](0515-find-largest-value-in-each-tree-row/README.md) | Medium | Guide available |
 | 590 | [N-ary Tree Postorder Traversal](0590-n-ary-tree-postorder-traversal/README.md) | Easy | Guide available |
-| 703 | [Kth Largest Element in a Stream](0703-kth-largest-element-in-a-stream/metadata.json) | Easy | Archived original |
+| 703 | [Kth Largest Element in a Stream](0703-kth-largest-element-in-a-stream/README.md) | Easy | Guide available |
 | 865 | [Smallest Subtree with all the Deepest Nodes](0865-smallest-subtree-with-all-the-deepest-nodes/metadata.json) | Medium | Archived original |
 | 889 | [Construct Binary Tree from Preorder and Postorder Traversal](0889-construct-binary-tree-from-preorder-and-postorder-traversal/metadata.json) | Medium | Archived original |
 | 951 | [Flip Equivalent Binary Trees](0951-flip-equivalent-binary-trees/metadata.json) | Medium | Archived original |

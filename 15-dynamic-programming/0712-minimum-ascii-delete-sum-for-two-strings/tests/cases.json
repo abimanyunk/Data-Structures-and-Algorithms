@@ -1,0 +1,32 @@
+[
+  {
+    "s1": "sea",
+    "s2": "eat",
+    "expected": 231,
+    "reason": "Delete s and t to keep ea"
+  },
+  {
+    "s1": "delete",
+    "s2": "leet",
+    "expected": 403,
+    "reason": "Not all equal letters can match in order"
+  },
+  {
+    "s1": "abc",
+    "s2": "abc",
+    "expected": 0,
+    "reason": "Already equal"
+  },
+  {
+    "s1": "a",
+    "s2": "b",
+    "expected": 195,
+    "reason": "No common letter"
+  },
+  {
+    "s1": "az",
+    "s2": "za",
+    "expected": 194,
+    "reason": "Prefer retaining costly z over cheap a"
+  }
+]

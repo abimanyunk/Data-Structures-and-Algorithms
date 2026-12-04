@@ -1,0 +1,27 @@
+[
+  {
+    "s": "00110011",
+    "expected": 6,
+    "reason": "Several equal adjacent runs"
+  },
+  {
+    "s": "10101",
+    "expected": 4,
+    "reason": "Each run has length one"
+  },
+  {
+    "s": "000",
+    "expected": 0,
+    "reason": "No boundary"
+  },
+  {
+    "s": "00011",
+    "expected": 2,
+    "reason": "The smaller neighboring run limits pairs"
+  },
+  {
+    "s": "0",
+    "expected": 0,
+    "reason": "One character cannot form a pair"
+  }
+]

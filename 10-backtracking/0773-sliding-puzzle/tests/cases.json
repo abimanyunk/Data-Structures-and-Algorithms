@@ -1,0 +1,82 @@
+[
+  {
+    "board": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        0,
+        5
+      ]
+    ],
+    "expected": 1,
+    "reason": "One swap solves the board"
+  },
+  {
+    "board": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        5,
+        4,
+        0
+      ]
+    ],
+    "expected": -1,
+    "reason": "Unreachable tile arrangement"
+  },
+  {
+    "board": [
+      [
+        4,
+        1,
+        2
+      ],
+      [
+        5,
+        0,
+        3
+      ]
+    ],
+    "expected": 5,
+    "reason": "Several moves"
+  },
+  {
+    "board": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        5,
+        0
+      ]
+    ],
+    "expected": 0,
+    "reason": "Already solved"
+  },
+  {
+    "board": [
+      [
+        3,
+        2,
+        4
+      ],
+      [
+        1,
+        5,
+        0
+      ]
+    ],
+    "expected": 14,
+    "reason": "Known deeper reachable state"
+  }
+]

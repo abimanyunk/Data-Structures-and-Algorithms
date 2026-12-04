@@ -5,8 +5,8 @@ The target is 478 tutorials, one for each accepted submission in the supplied ex
 | Stage | Easy | Medium | Hard | Total |
 |---|---:|---:|---:|---:|
 | Original bytes and submission metadata verified against export | 129 | 279 | 70 | 478 |
-| Finished guides with local tests | 26 | 35 | 11 | 72 |
-| Tutorials pending | 103 | 244 | 59 | 406 |
+| Finished guides with local tests | 31 | 44 | 17 | 92 |
+| Tutorials pending | 98 | 235 | 53 | 386 |
 
 ## Problem log
 
@@ -84,6 +84,26 @@ The target is 478 tutorials, one for each accepted submission in the supplied ex
 | See submission metadata | [648. Replace Words](16-tries/0648-replace-words/README.md) | Medium | Trie prefixes | 15 sections, 5 tests per variant | — |
 | See submission metadata | [650. 2 Keys Keyboard](15-dynamic-programming/0650-2-keys-keyboard/README.md) | Medium | Prime factors | 15 sections, 6 tests per variant | — |
 | See submission metadata | [657. Robot Return to Origin](01-arrays/0657-robot-return-to-origin/README.md) | Easy | Coordinate tracking | 15 sections, 5 tests per variant | — |
+| See submission metadata | [664. Strange Printer](15-dynamic-programming/0664-strange-printer/README.md) | Hard | Interval DP | 15 sections, 131 checks per variant | — |
+| See submission metadata | [670. Maximum Swap](14-greedy/0670-maximum-swap/README.md) | Medium | Suffix maximum | 15 sections, 6 tests per variant | — |
+| See submission metadata | [684. Redundant Connection](13-graphs/0684-redundant-connection/README.md) | Medium | Union-find | 15 sections, 4 tests per variant | — |
+| See submission metadata | [689. Maximum Sum of 3 Non-Overlapping Subarrays](04-sliding-window/0689-maximum-sum-of-3-non-overlapping-subarrays/README.md) | Hard | Rolling windows | 15 sections, 605 checks per variant | — |
+| See submission metadata | [696. Count Binary Substrings](03-two-pointers/0696-count-binary-substrings/README.md) | Easy | Binary runs | 15 sections, 5 tests per variant | — |
+| See submission metadata | [703. Kth Largest Element in a Stream](11-trees/0703-kth-largest-element-in-a-stream/README.md) | Easy | Bounded heap | 15 sections, 5 fixtures and a five-step stream per variant | — |
+| See submission metadata | [712. Minimum ASCII Delete Sum for Two Strings](15-dynamic-programming/0712-minimum-ascii-delete-sum-for-two-strings/README.md) | Medium | Weighted subsequence | 15 sections, 5 tests per variant | — |
+| See submission metadata | [719. Find K-th Smallest Pair Distance](06-binary-search/0719-find-k-th-smallest-pair-distance/README.md) | Hard | Distance lower bound | 15 sections, 5 tests per variant | — |
+| See submission metadata | [725. Split Linked List in Parts](07-linked-list/0725-split-linked-list-in-parts/README.md) | Medium | Linked-list cuts | 15 sections, 5 tests per variant | — |
+| See submission metadata | [726. Number of Atoms](08-stack-and-queue/0726-number-of-atoms/README.md) | Hard | Nested parsing | 15 sections, 5 tests per variant | — |
+| See submission metadata | [729. My Calendar I](06-binary-search/0729-my-calendar-i/README.md) | Medium | Ordered intervals | 15 sections, 1 fixture and a six-booking sequence per variant | — |
+| See submission metadata | [731. My Calendar II](06-binary-search/0731-my-calendar-ii/README.md) | Medium | Range coverage | 15 sections, Fixed sequences and 4,200 generated requests per variant | — |
+| See submission metadata | [744. Find Smallest Letter Greater Than Target](06-binary-search/0744-find-smallest-letter-greater-than-target/README.md) | Easy | Upper bound | 15 sections, 5 tests per variant | — |
+| See submission metadata | [761. Special Binary String](09-recursion/0761-special-binary-string/README.md) | Hard | Recursive grouping | 15 sections, 5 tests per variant | — |
+| See submission metadata | [762. Prime Number of Set Bits in Binary Representation](17-bit-manipulation/0762-prime-number-of-set-bits-in-binary-representation/README.md) | Easy | Bit mask | 15 sections, 5 tests per variant | — |
+| See submission metadata | [763. Partition Labels](03-two-pointers/0763-partition-labels/README.md) | Medium | Greedy partition | 15 sections, 5 tests per variant | — |
+| See submission metadata | [769. Max Chunks To Make Sorted](08-stack-and-queue/0769-max-chunks-to-make-sorted/README.md) | Medium | Prefix maximum | 15 sections, 5 tests per variant | — |
+| See submission metadata | [773. Sliding Puzzle](10-backtracking/0773-sliding-puzzle/README.md) | Hard | State-space BFS | 15 sections, 5 tests per variant | — |
+| See submission metadata | [788. Rotated Digits](15-dynamic-programming/0788-rotated-digits/README.md) | Medium | Digit DP | 15 sections, 5 tests per variant | — |
+| See submission metadata | [796. Rotate String](01-arrays/0796-rotate-string/README.md) | Easy | Substring search | 15 sections, 6 tests per variant | — |
 
 ## Validation
 

@@ -1,0 +1,27 @@
+[
+  {
+    "n": 1,
+    "expected": 0,
+    "reason": "One remains the same"
+  },
+  {
+    "n": 2,
+    "expected": 1,
+    "reason": "Two becomes five"
+  },
+  {
+    "n": 10,
+    "expected": 4,
+    "reason": "One-digit changed values only"
+  },
+  {
+    "n": 20,
+    "expected": 9,
+    "reason": "Changed tens or ones"
+  },
+  {
+    "n": 100,
+    "expected": 40,
+    "reason": "Count all valid changed two-position patterns"
+  }
+]

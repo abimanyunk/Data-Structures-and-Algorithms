@@ -1,0 +1,38 @@
+[
+  {
+    "s": "abcde",
+    "goal": "cdeab",
+    "expected": true,
+    "reason": "Rotation crosses the original end"
+  },
+  {
+    "s": "abcde",
+    "goal": "abced",
+    "expected": false,
+    "reason": "Same length, not a rotation"
+  },
+  {
+    "s": "aaab",
+    "goal": "abaa",
+    "expected": true,
+    "reason": "Repeated prefix and a valid shift"
+  },
+  {
+    "s": "ab",
+    "goal": "aba",
+    "expected": false,
+    "reason": "Different lengths"
+  },
+  {
+    "s": "a",
+    "goal": "a",
+    "expected": true,
+    "reason": "Zero shifts are allowed"
+  },
+  {
+    "s": "aaab",
+    "goal": "aabb",
+    "expected": false,
+    "reason": "Repeated letters do not guarantee a match"
+  }
+]

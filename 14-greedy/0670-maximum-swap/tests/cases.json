@@ -1,0 +1,32 @@
+[
+  {
+    "num": 2736,
+    "expected": 7236,
+    "reason": "Earliest improvable position"
+  },
+  {
+    "num": 9973,
+    "expected": 9973,
+    "reason": "Already maximal"
+  },
+  {
+    "num": 98368,
+    "expected": 98863,
+    "reason": "Best later digit can occur before the end"
+  },
+  {
+    "num": 1993,
+    "expected": 9913,
+    "reason": "Use the rightmost copy of the larger digit"
+  },
+  {
+    "num": 0,
+    "expected": 0,
+    "reason": "Single zero"
+  },
+  {
+    "num": 10909091,
+    "expected": 90909011,
+    "reason": "Several equal rightmost candidates"
+  }
+]

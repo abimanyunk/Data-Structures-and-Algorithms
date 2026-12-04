@@ -16,8 +16,8 @@ See the [roadmap](../ROADMAP.md) and the [progress tracker](../PROGRESS.md).
 | 283 | [Move Zeroes](0283-move-zeroes/README.md) | Easy | Guide available |
 | 344 | [Reverse String](0344-reverse-string/README.md) | Easy | Guide available |
 | 345 | [Reverse Vowels of a String](0345-reverse-vowels-of-a-string/README.md) | Easy | Guide available |
-| 696 | [Count Binary Substrings](0696-count-binary-substrings/metadata.json) | Easy | Archived original |
-| 763 | [Partition Labels](0763-partition-labels/metadata.json) | Medium | Archived original |
+| 696 | [Count Binary Substrings](0696-count-binary-substrings/README.md) | Easy | Guide available |
+| 763 | [Partition Labels](0763-partition-labels/README.md) | Medium | Guide available |
 | 1455 | [Check If a Word Occurs As a Prefix of Any Word in a Sentence](1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/metadata.json) | Easy | Archived original |
 | 1768 | [Merge Strings Alternately](1768-merge-strings-alternately/metadata.json) | Easy | Archived original |
 | 1813 | [Sentence Similarity III](1813-sentence-similarity-iii/metadata.json) | Medium | Archived original |

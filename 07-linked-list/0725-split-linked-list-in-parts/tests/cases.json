@@ -1,0 +1,102 @@
+[
+  {
+    "head": [
+      1,
+      2,
+      3
+    ],
+    "k": 5,
+    "expected": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [],
+      []
+    ],
+    "reason": "Short list needs empty tail parts"
+  },
+  {
+    "head": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "k": 3,
+    "expected": [
+      [
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        5,
+        6,
+        7
+      ],
+      [
+        8,
+        9,
+        10
+      ]
+    ],
+    "reason": "Give the extra node to the first part"
+  },
+  {
+    "head": [],
+    "k": 3,
+    "expected": [
+      [],
+      [],
+      []
+    ],
+    "reason": "Empty input still yields k parts"
+  },
+  {
+    "head": [
+      4,
+      5
+    ],
+    "k": 1,
+    "expected": [
+      [
+        4,
+        5
+      ]
+    ],
+    "reason": "Keep the whole list in one part"
+  },
+  {
+    "head": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "k": 2,
+    "expected": [
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "reason": "Equal sizes"
+  }
+]
