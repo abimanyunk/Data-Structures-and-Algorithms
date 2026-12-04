@@ -7,7 +7,7 @@ See the [roadmap](../ROADMAP.md) and the [progress tracker](../PROGRESS.md).
 | 2 | [Add Two Numbers](0002-add-two-numbers/README.md) | Medium | Guide available |
 | 19 | [Remove Nth Node From End of List](0019-remove-nth-node-from-end-of-list/README.md) | Medium | Guide available |
 | 21 | [Merge Two Sorted Lists](0021-merge-two-sorted-lists/README.md) | Easy | Guide available |
-| 23 | [Merge k Sorted Lists](0023-merge-k-sorted-lists/metadata.json) | Hard | Archived original |
+| 23 | [Merge k Sorted Lists](0023-merge-k-sorted-lists/README.md) | Hard | Guide available |
 | 61 | [Rotate List](0061-rotate-list/metadata.json) | Medium | Archived original |
 | 83 | [Remove Duplicates from Sorted List](0083-remove-duplicates-from-sorted-list/metadata.json) | Easy | Archived original |
 | 432 | [All O`one Data Structure](0432-all-oone-data-structure/metadata.json) | Hard | Archived original |

@@ -5,7 +5,7 @@ See the [roadmap](../ROADMAP.md) and the [progress tracker](../PROGRESS.md).
 | LeetCode | Problem | Difficulty | Status |
 |---:|---|---|---|
 | 9 | [Palindrome Number](0009-palindrome-number/README.md) | Easy | Guide available |
-| 38 | [Count and Say](0038-count-and-say/metadata.json) | Medium | Archived original |
+| 38 | [Count and Say](0038-count-and-say/README.md) | Medium | Guide available |
 | 48 | [Rotate Image](0048-rotate-image/metadata.json) | Medium | Archived original |
 | 66 | [Plus One](0066-plus-one/metadata.json) | Easy | Archived original |
 | 453 | [Minimum Moves to Equal Array Elements](0453-minimum-moves-to-equal-array-elements/metadata.json) | Medium | Archived original |

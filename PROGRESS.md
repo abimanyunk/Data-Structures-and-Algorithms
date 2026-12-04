@@ -5,8 +5,8 @@ The target is 478 tutorials, one for each accepted submission in the supplied ex
 | Stage | Easy | Medium | Hard | Total |
 |---|---:|---:|---:|---:|
 | Original bytes and submission metadata verified against export | 129 | 279 | 70 | 478 |
-| Finished guides with local tests | 5 | 4 | 0 | 9 |
-| Tutorials pending | 124 | 275 | 70 | 469 |
+| Finished guides with local tests | 5 | 6 | 1 | 12 |
+| Tutorials pending | 124 | 273 | 69 | 466 |
 
 ## Problem log
 
@@ -19,8 +19,11 @@ The target is 478 tutorials, one for each accepted submission in the supplied ex
 | See submission metadata | [15. 3Sum](03-two-pointers/0015-3sum/README.md) | Medium | Two pointers | 15 sections, 19,506 tests per implementation | — |
 | See submission metadata | [19. Remove Nth Node From End of List](07-linked-list/0019-remove-nth-node-from-end-of-list/README.md) | Medium | Linked list | 15 sections, 470 tests per implementation | — |
 | See submission metadata | [21. Merge Two Sorted Lists](07-linked-list/0021-merge-two-sorted-lists/README.md) | Easy | Linked list | 15 sections, 1,230 tests per implementation, with node-reuse checks for the educational variants | — |
+| See submission metadata | [23. Merge k Sorted Lists](07-linked-list/0023-merge-k-sorted-lists/README.md) | Hard | Heap and linked lists | 15 sections, 1,005 tests per implementation | — |
 | See submission metadata | [26. Remove Duplicates from Sorted Array](03-two-pointers/0026-remove-duplicates-from-sorted-array/README.md) | Easy | Two pointers | 15 sections, 466 tests per implementation | — |
 | See submission metadata | [27. Remove Element](03-two-pointers/0027-remove-element/README.md) | Easy | Two pointers | 15 sections, 4,377 tests per implementation | — |
+| See submission metadata | [38. Count and Say](01-arrays/0038-count-and-say/README.md) | Medium | Consecutive runs | 15 sections, 37 tests per implementation | — |
+| See submission metadata | [40. Combination Sum II](10-backtracking/0040-combination-sum-ii/README.md) | Medium | Backtracking | 15 sections, 1,006 tests per implementation | — |
 
 ## Validation
 
