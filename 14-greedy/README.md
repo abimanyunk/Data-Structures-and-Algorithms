@@ -5,7 +5,7 @@ See the [roadmap](../ROADMAP.md) and the [progress tracker](../PROGRESS.md).
 | LeetCode | Problem | Difficulty | Status |
 |---:|---|---|---|
 | 179 | [Largest Number](0179-largest-number/README.md) | Medium | Guide available |
-| 330 | [Patching Array](0330-patching-array/metadata.json) | Hard | Archived original |
+| 330 | [Patching Array](0330-patching-array/README.md) | Hard | Guide available |
 | 409 | [Longest Palindrome](0409-longest-palindrome/metadata.json) | Easy | Archived original |
 | 624 | [Maximum Distance in Arrays](0624-maximum-distance-in-arrays/metadata.json) | Medium | Archived original |
 | 670 | [Maximum Swap](0670-maximum-swap/metadata.json) | Medium | Archived original |

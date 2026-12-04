@@ -5,8 +5,8 @@ The target is 478 tutorials, one for each accepted submission in the supplied ex
 | Stage | Easy | Medium | Hard | Total |
 |---|---:|---:|---:|---:|
 | Original bytes and submission metadata verified against export | 129 | 279 | 70 | 478 |
-| Finished guides with local tests | 14 | 15 | 3 | 32 |
-| Tutorials pending | 115 | 264 | 67 | 446 |
+| Finished guides with local tests | 19 | 20 | 5 | 44 |
+| Tutorials pending | 110 | 259 | 65 | 434 |
 
 ## Problem log
 
@@ -44,6 +44,18 @@ The target is 478 tutorials, one for each accepted submission in the supplied ex
 | See submission metadata | [179. Largest Number](14-greedy/0179-largest-number/README.md) | Medium | Custom ordering | 15 sections, 6 tests per implementation | — |
 | See submission metadata | [189. Rotate Array](03-two-pointers/0189-rotate-array/README.md) | Medium | Reversal | 15 sections, 6 tests per implementation | — |
 | See submission metadata | [214. Shortest Palindrome](02-hashing/0214-shortest-palindrome/README.md) | Hard | KMP prefix table | 15 sections, 2,053 tests per implementation | — |
+| See submission metadata | [238. Product of Array Except Self](05-prefix-sum/0238-product-of-array-except-self/README.md) | Medium | Exclusive products | 15 sections, 5 tests per variant | — |
+| See submission metadata | [241. Different Ways to Add Parentheses](15-dynamic-programming/0241-different-ways-to-add-parentheses/README.md) | Medium | Interval memoization | 15 sections, 5 tests per variant | — |
+| See submission metadata | [264. Ugly Number II](15-dynamic-programming/0264-ugly-number-ii/README.md) | Medium | Three-way merge | 15 sections, 5 tests per variant | — |
+| See submission metadata | [273. Integer to English Words](09-recursion/0273-integer-to-english-words/README.md) | Hard | Place value | 15 sections, 6 tests per variant | — |
+| See submission metadata | [283. Move Zeroes](03-two-pointers/0283-move-zeroes/README.md) | Easy | Stable compaction | 15 sections, 5 tests per variant | — |
+| See submission metadata | [303. Range Sum Query - Immutable](05-prefix-sum/0303-range-sum-query-immutable/README.md) | Easy | Prefix sums | 15 sections, 5 fixtures and repeated-query checks | — |
+| See submission metadata | [330. Patching Array](14-greedy/0330-patching-array/README.md) | Hard | Greedy interval coverage | 15 sections, 5 fixtures per variant; additional boundary check for both greedy versions | — |
+| See submission metadata | [344. Reverse String](03-two-pointers/0344-reverse-string/README.md) | Easy | Two pointers | 15 sections, 5 tests per variant | — |
+| See submission metadata | [345. Reverse Vowels of a String](03-two-pointers/0345-reverse-vowels-of-a-string/README.md) | Easy | Filtered two pointers | 15 sections, 5 tests per variant | — |
+| See submission metadata | [350. Intersection of Two Arrays II](06-binary-search/0350-intersection-of-two-arrays-ii/README.md) | Easy | Frequency counting | 15 sections, 5 tests per variant | — |
+| See submission metadata | [368. Largest Divisible Subset](15-dynamic-programming/0368-largest-divisible-subset/README.md) | Medium | Divisibility chains | 15 sections, 5 tests per variant | — |
+| See submission metadata | [386. Lexicographical Numbers](16-tries/0386-lexicographical-numbers/README.md) | Medium | Prefix trees | 15 sections, 5 tests per variant | — |
 
 ## Validation
 

@@ -4,7 +4,7 @@ See the [roadmap](../ROADMAP.md) and the [progress tracker](../PROGRESS.md).
 
 | LeetCode | Problem | Difficulty | Status |
 |---:|---|---|---|
-| 386 | [Lexicographical Numbers](0386-lexicographical-numbers/metadata.json) | Medium | Archived original |
+| 386 | [Lexicographical Numbers](0386-lexicographical-numbers/README.md) | Medium | Guide available |
 | 440 | [K-th Smallest in Lexicographical Order](0440-k-th-smallest-in-lexicographical-order/metadata.json) | Hard | Archived original |
 | 648 | [Replace Words](0648-replace-words/metadata.json) | Medium | Archived original |
 | 1233 | [Remove Sub-Folders from the Filesystem](1233-remove-sub-folders-from-the-filesystem/metadata.json) | Medium | Archived original |

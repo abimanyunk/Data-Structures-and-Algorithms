@@ -13,9 +13,9 @@ See the [roadmap](../ROADMAP.md) and the [progress tracker](../PROGRESS.md).
 | 88 | [Merge Sorted Array](0088-merge-sorted-array/README.md) | Easy | Guide available |
 | 151 | [Reverse Words in a String](0151-reverse-words-in-a-string/README.md) | Medium | Guide available |
 | 189 | [Rotate Array](0189-rotate-array/README.md) | Medium | Guide available |
-| 283 | [Move Zeroes](0283-move-zeroes/metadata.json) | Easy | Archived original |
-| 344 | [Reverse String](0344-reverse-string/metadata.json) | Easy | Archived original |
-| 345 | [Reverse Vowels of a String](0345-reverse-vowels-of-a-string/metadata.json) | Easy | Archived original |
+| 283 | [Move Zeroes](0283-move-zeroes/README.md) | Easy | Guide available |
+| 344 | [Reverse String](0344-reverse-string/README.md) | Easy | Guide available |
+| 345 | [Reverse Vowels of a String](0345-reverse-vowels-of-a-string/README.md) | Easy | Guide available |
 | 696 | [Count Binary Substrings](0696-count-binary-substrings/metadata.json) | Easy | Archived original |
 | 763 | [Partition Labels](0763-partition-labels/metadata.json) | Medium | Archived original |
 | 1455 | [Check If a Word Occurs As a Prefix of Any Word in a Sentence](1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/metadata.json) | Easy | Archived original |

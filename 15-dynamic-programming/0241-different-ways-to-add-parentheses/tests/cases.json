@@ -1,0 +1,44 @@
+[
+  {
+    "expression": "2-1-1",
+    "expected": [
+      0,
+      2
+    ],
+    "reason": "Subtraction depends on grouping"
+  },
+  {
+    "expression": "2*3-4*5",
+    "expected": [
+      -34,
+      -14,
+      -10,
+      -10,
+      10
+    ],
+    "reason": "Keep duplicate results from different groupings"
+  },
+  {
+    "expression": "11",
+    "expected": [
+      11
+    ],
+    "reason": "Read a multi-digit number"
+  },
+  {
+    "expression": "10+5*2",
+    "expected": [
+      20,
+      30
+    ],
+    "reason": "Every operator can be the final operation"
+  },
+  {
+    "expression": "1+2+3",
+    "expected": [
+      6,
+      6
+    ],
+    "reason": "Equal sums still have separate groupings"
+  }
+]

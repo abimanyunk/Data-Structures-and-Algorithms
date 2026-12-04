@@ -1,0 +1,27 @@
+[
+  {
+    "s": "hello",
+    "expected": "olleh",
+    "reason": "Reverse an odd-length word"
+  },
+  {
+    "s": "Hannah",
+    "expected": "hannaH",
+    "reason": "Case stays attached to each character"
+  },
+  {
+    "s": "a",
+    "expected": "a",
+    "reason": "Single character"
+  },
+  {
+    "s": "ab",
+    "expected": "ba",
+    "reason": "Only one pair"
+  },
+  {
+    "s": "abba",
+    "expected": "abba",
+    "reason": "Already symmetric"
+  }
+]

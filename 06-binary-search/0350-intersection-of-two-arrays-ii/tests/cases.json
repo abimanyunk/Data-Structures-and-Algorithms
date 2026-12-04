@@ -1,0 +1,82 @@
+[
+  {
+    "nums1": [
+      1,
+      2,
+      2,
+      1
+    ],
+    "nums2": [
+      2,
+      2
+    ],
+    "expected": [
+      2,
+      2
+    ],
+    "reason": "Two copies can both survive"
+  },
+  {
+    "nums1": [
+      4,
+      9,
+      5
+    ],
+    "nums2": [
+      9,
+      4,
+      9,
+      8,
+      4
+    ],
+    "expected": [
+      4,
+      9
+    ],
+    "reason": "Output order is unrestricted"
+  },
+  {
+    "nums1": [
+      1
+    ],
+    "nums2": [
+      2
+    ],
+    "expected": [],
+    "reason": "No match"
+  },
+  {
+    "nums1": [
+      7,
+      7,
+      7
+    ],
+    "nums2": [
+      7
+    ],
+    "expected": [
+      7
+    ],
+    "reason": "Limited by the smaller count"
+  },
+  {
+    "nums1": [
+      0,
+      1,
+      0,
+      2
+    ],
+    "nums2": [
+      0,
+      0,
+      0,
+      2
+    ],
+    "expected": [
+      0,
+      0,
+      2
+    ],
+    "reason": "Zero and several duplicated values"
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "nums": [
+      1,
+      2,
+      3
+    ],
+    "expected": [
+      1,
+      2
+    ],
+    "reason": "Either maximal pair is valid"
+  },
+  {
+    "nums": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "expected": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "reason": "Entire input is a valid chain"
+  },
+  {
+    "nums": [
+      17
+    ],
+    "expected": [
+      17
+    ],
+    "reason": "Singleton"
+  },
+  {
+    "nums": [
+      3,
+      5,
+      7
+    ],
+    "expected": [
+      3
+    ],
+    "reason": "No pair divides"
+  },
+  {
+    "nums": [
+      8,
+      4,
+      2,
+      1,
+      9,
+      72
+    ],
+    "expected": [
+      1,
+      2,
+      4,
+      8,
+      72
+    ],
+    "reason": "Unsorted input with an optional competing value"
+  }
+]

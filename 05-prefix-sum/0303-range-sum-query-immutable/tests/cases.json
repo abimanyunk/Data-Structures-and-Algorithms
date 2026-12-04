@@ -1,0 +1,64 @@
+[
+  {
+    "nums": [
+      -2,
+      0,
+      3,
+      -5,
+      2,
+      -1
+    ],
+    "left": 0,
+    "right": 2,
+    "expected": 1,
+    "reason": "Range starts at first entry"
+  },
+  {
+    "nums": [
+      -2,
+      0,
+      3,
+      -5,
+      2,
+      -1
+    ],
+    "left": 2,
+    "right": 5,
+    "expected": -1,
+    "reason": "Interior calculations include negative entries"
+  },
+  {
+    "nums": [
+      -2,
+      0,
+      3,
+      -5,
+      2,
+      -1
+    ],
+    "left": 0,
+    "right": 5,
+    "expected": -3,
+    "reason": "Full range"
+  },
+  {
+    "nums": [
+      4
+    ],
+    "left": 0,
+    "right": 0,
+    "expected": 4,
+    "reason": "Single element"
+  },
+  {
+    "nums": [
+      5,
+      -5,
+      10
+    ],
+    "left": 1,
+    "right": 1,
+    "expected": -5,
+    "reason": "An interior singleton"
+  }
+]

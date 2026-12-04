@@ -1,0 +1,32 @@
+[
+  {
+    "num": 0,
+    "expected": "Zero",
+    "reason": "Zero is its own phrase"
+  },
+  {
+    "num": 123,
+    "expected": "One Hundred Twenty Three",
+    "reason": "Hundreds and tens"
+  },
+  {
+    "num": 1010,
+    "expected": "One Thousand Ten",
+    "reason": "Skip zero positions"
+  },
+  {
+    "num": 1000001,
+    "expected": "One Million One",
+    "reason": "Skip an entire internal group"
+  },
+  {
+    "num": 1000010,
+    "expected": "One Million Ten",
+    "reason": "Teens follow their special names"
+  },
+  {
+    "num": 2147483647,
+    "expected": "Two Billion One Hundred Forty Seven Million Four Hundred Eighty Three Thousand Six Hundred Forty Seven",
+    "reason": "All supported scales"
+  }
+]

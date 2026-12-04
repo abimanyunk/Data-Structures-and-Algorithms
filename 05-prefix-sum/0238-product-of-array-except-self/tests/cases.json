@@ -1,0 +1,71 @@
+[
+  {
+    "nums": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "expected": [
+      24,
+      12,
+      8,
+      6
+    ],
+    "reason": "Products on both sides"
+  },
+  {
+    "nums": [
+      -1,
+      1,
+      0,
+      -3,
+      3
+    ],
+    "expected": [
+      0,
+      0,
+      9,
+      0,
+      0
+    ],
+    "reason": "One zero affects every other position"
+  },
+  {
+    "nums": [
+      0,
+      2,
+      0
+    ],
+    "expected": [
+      0,
+      0,
+      0
+    ],
+    "reason": "Two zeros"
+  },
+  {
+    "nums": [
+      -2,
+      4
+    ],
+    "expected": [
+      4,
+      -2
+    ],
+    "reason": "Two elements and a negative"
+  },
+  {
+    "nums": [
+      1,
+      1,
+      1
+    ],
+    "expected": [
+      1,
+      1,
+      1
+    ],
+    "reason": "One is the multiplication identity"
+  }
+]

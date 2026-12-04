@@ -1,0 +1,27 @@
+[
+  {
+    "n": 1,
+    "expected": 1,
+    "reason": "Count 1 as the first ugly number"
+  },
+  {
+    "n": 7,
+    "expected": 8,
+    "reason": "Skip a prime not in the allowed set"
+  },
+  {
+    "n": 10,
+    "expected": 12,
+    "reason": "Repeated representations such as 6 count once"
+  },
+  {
+    "n": 15,
+    "expected": 24,
+    "reason": "Streams continue past 12"
+  },
+  {
+    "n": 1690,
+    "expected": 2123366400,
+    "reason": "Upper boundary requires safe intermediate arithmetic"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "s": "hello",
+    "expected": "holle",
+    "reason": "Only the vowel positions change"
+  },
+  {
+    "s": "IceCreAm",
+    "expected": "AceCreIm",
+    "reason": "Uppercase is part of the swapped character"
+  },
+  {
+    "s": "rhythm",
+    "expected": "rhythm",
+    "reason": "No vowels"
+  },
+  {
+    "s": "a",
+    "expected": "a",
+    "reason": "One vowel"
+  },
+  {
+    "s": "aE!o",
+    "expected": "oE!a",
+    "reason": "Punctuation stays at its slot"
+  }
+]
