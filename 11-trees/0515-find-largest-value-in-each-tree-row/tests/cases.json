@@ -1,0 +1,60 @@
+[
+  {
+    "root": [
+      1,
+      3,
+      2,
+      5,
+      3,
+      null,
+      9
+    ],
+    "expected": [
+      1,
+      3,
+      9
+    ],
+    "reason": "Compare several nodes on each row"
+  },
+  {
+    "root": [],
+    "expected": [],
+    "reason": "Empty tree"
+  },
+  {
+    "root": [
+      -5,
+      -2,
+      -7
+    ],
+    "expected": [
+      -5,
+      -2
+    ],
+    "reason": "Negative levels cannot start with zero as their maximum"
+  },
+  {
+    "root": [
+      -2147483648
+    ],
+    "expected": [
+      -2147483648
+    ],
+    "reason": "Smallest signed integer"
+  },
+  {
+    "root": [
+      1,
+      null,
+      2,
+      null,
+      3
+    ],
+    "expected": [
+      1,
+      2,
+      3
+    ],
+    "reason": "Skewed tree"
+  }
+]

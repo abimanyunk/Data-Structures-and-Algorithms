@@ -1,0 +1,48 @@
+[
+  {
+    "dictionary": [
+      "cat",
+      "bat",
+      "rat"
+    ],
+    "sentence": "the cattle was rattled by the battery",
+    "expected": "the cat was rat by the bat",
+    "reason": "Replace several roots, leave unrelated words intact"
+  },
+  {
+    "dictionary": [
+      "a",
+      "aa",
+      "aaa"
+    ],
+    "sentence": "aaaa bb aa",
+    "expected": "a bb a",
+    "reason": "Always use the shortest root"
+  },
+  {
+    "dictionary": [
+      "abc"
+    ],
+    "sentence": "ab abc zabc",
+    "expected": "ab abc zabc",
+    "reason": "A root must start at index zero and fit inside the word"
+  },
+  {
+    "dictionary": [
+      "an",
+      "another",
+      "ant"
+    ],
+    "sentence": "another anthem ant",
+    "expected": "an an an",
+    "reason": "Short root can replace a longer exact dictionary word"
+  },
+  {
+    "dictionary": [
+      "x"
+    ],
+    "sentence": "word",
+    "expected": "word",
+    "reason": "No match"
+  }
+]

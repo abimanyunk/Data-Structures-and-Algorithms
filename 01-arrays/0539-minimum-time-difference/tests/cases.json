@@ -1,0 +1,45 @@
+[
+  {
+    "timePoints": [
+      "23:59",
+      "00:00"
+    ],
+    "expected": 1,
+    "reason": "The shortest gap crosses midnight"
+  },
+  {
+    "timePoints": [
+      "00:00",
+      "23:59",
+      "00:00"
+    ],
+    "expected": 0,
+    "reason": "Repeated timestamps"
+  },
+  {
+    "timePoints": [
+      "12:00",
+      "13:45",
+      "12:30"
+    ],
+    "expected": 30,
+    "reason": "Sorted neighbors"
+  },
+  {
+    "timePoints": [
+      "06:00",
+      "18:00"
+    ],
+    "expected": 720,
+    "reason": "Half a day in either direction"
+  },
+  {
+    "timePoints": [
+      "01:05",
+      "01:07",
+      "20:00"
+    ],
+    "expected": 2,
+    "reason": "Parsing leading zeroes"
+  }
+]

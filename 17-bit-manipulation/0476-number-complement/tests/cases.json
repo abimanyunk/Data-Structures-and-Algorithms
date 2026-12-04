@@ -1,0 +1,27 @@
+[
+  {
+    "num": 5,
+    "expected": 2,
+    "reason": "Flip visible bits of 101"
+  },
+  {
+    "num": 1,
+    "expected": 0,
+    "reason": "One digit flips to zero"
+  },
+  {
+    "num": 8,
+    "expected": 7,
+    "reason": "Power of two becomes all lower ones"
+  },
+  {
+    "num": 10,
+    "expected": 5,
+    "reason": "Alternate bits"
+  },
+  {
+    "num": 2147483647,
+    "expected": 0,
+    "reason": "All 31 visible bits are one"
+  }
+]

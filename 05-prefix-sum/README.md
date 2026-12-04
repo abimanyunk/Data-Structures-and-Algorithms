@@ -6,7 +6,7 @@ See the [roadmap](../ROADMAP.md) and the [progress tracker](../PROGRESS.md).
 |---:|---|---|---|
 | 238 | [Product of Array Except Self](0238-product-of-array-except-self/README.md) | Medium | Guide available |
 | 303 | [Range Sum Query - Immutable](0303-range-sum-query-immutable/README.md) | Easy | Guide available |
-| 523 | [Continuous Subarray Sum](0523-continuous-subarray-sum/metadata.json) | Medium | Archived original |
+| 523 | [Continuous Subarray Sum](0523-continuous-subarray-sum/README.md) | Medium | Guide available |
 | 974 | [Subarray Sums Divisible by K](0974-subarray-sums-divisible-by-k/metadata.json) | Medium | Archived original |
 | 1310 | [XOR Queries of a Subarray](1310-xor-queries-of-a-subarray/metadata.json) | Medium | Archived original |
 | 1352 | [Product of the Last K Numbers](1352-product-of-the-last-k-numbers/metadata.json) | Medium | Archived original |

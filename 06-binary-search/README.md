@@ -5,7 +5,7 @@ See the [roadmap](../ROADMAP.md) and the [progress tracker](../PROGRESS.md).
 | LeetCode | Problem | Difficulty | Status |
 |---:|---|---|---|
 | 350 | [Intersection of Two Arrays II](0350-intersection-of-two-arrays-ii/README.md) | Easy | Guide available |
-| 633 | [Sum of Square Numbers](0633-sum-of-square-numbers/metadata.json) | Medium | Archived original |
+| 633 | [Sum of Square Numbers](0633-sum-of-square-numbers/README.md) | Medium | Guide available |
 | 719 | [Find K-th Smallest Pair Distance](0719-find-k-th-smallest-pair-distance/metadata.json) | Hard | Archived original |
 | 729 | [My Calendar I](0729-my-calendar-i/metadata.json) | Medium | Archived original |
 | 731 | [My Calendar II](0731-my-calendar-ii/metadata.json) | Medium | Archived original |

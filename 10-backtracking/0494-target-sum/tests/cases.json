@@ -1,0 +1,59 @@
+[
+  {
+    "nums": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "target": 3,
+    "expected": 5,
+    "reason": "Each position is a distinct sign choice"
+  },
+  {
+    "nums": [
+      1
+    ],
+    "target": 1,
+    "expected": 1,
+    "reason": "One positive choice"
+  },
+  {
+    "nums": [
+      0,
+      0,
+      1
+    ],
+    "target": 1,
+    "expected": 4,
+    "reason": "Each zero doubles the count"
+  },
+  {
+    "nums": [
+      1,
+      2,
+      3
+    ],
+    "target": -2,
+    "expected": 1,
+    "reason": "Negative target"
+  },
+  {
+    "nums": [
+      1,
+      2
+    ],
+    "target": 0,
+    "expected": 0,
+    "reason": "Parity prevents the target"
+  },
+  {
+    "nums": [
+      2
+    ],
+    "target": -5,
+    "expected": 0,
+    "reason": "Target outside reachable range"
+  }
+]

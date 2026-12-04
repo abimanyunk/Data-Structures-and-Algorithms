@@ -1,0 +1,32 @@
+[
+  {
+    "n": "123",
+    "expected": "121",
+    "reason": "Mirror the prefix"
+  },
+  {
+    "n": "1",
+    "expected": "0",
+    "reason": "Choose the smaller on an equal-distance tie"
+  },
+  {
+    "n": "100",
+    "expected": "99",
+    "reason": "A shorter palindrome wins a tie"
+  },
+  {
+    "n": "99",
+    "expected": "101",
+    "reason": "Answer crosses a digit boundary"
+  },
+  {
+    "n": "1283",
+    "expected": "1331",
+    "reason": "Mirroring the next prefix beats mirroring the current one"
+  },
+  {
+    "n": "111",
+    "expected": "101",
+    "reason": "Exclude the input itself"
+  }
+]

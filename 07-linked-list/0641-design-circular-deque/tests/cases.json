@@ -1,0 +1,14 @@
+[
+  {
+    "capacity": 3,
+    "operations": [["insertLast",1],["insertLast",2],["insertFront",3],["insertFront",4],["deleteLast"],["insertFront",4]],
+    "expectedReturns": [true,true,true,false,true,true],
+    "finalOrder": [4,3,1]
+  },
+  {
+    "capacity": 1,
+    "operations": [["deleteFront"],["insertLast",9],["insertFront",8],["deleteLast"],["insertFront",0],["deleteFront"]],
+    "expectedReturns": [false,true,false,true,true,true],
+    "finalOrder": []
+  }
+]

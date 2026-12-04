@@ -4,9 +4,9 @@ See the [roadmap](../ROADMAP.md) and the [progress tracker](../PROGRESS.md).
 
 | LeetCode | Problem | Difficulty | Status |
 |---:|---|---|---|
-| 567 | [Permutation in String](0567-permutation-in-string/metadata.json) | Medium | Archived original |
-| 632 | [Smallest Range Covering Elements from K Lists](0632-smallest-range-covering-elements-from-k-lists/metadata.json) | Hard | Archived original |
-| 643 | [Maximum Average Subarray I](0643-maximum-average-subarray-i/metadata.json) | Easy | Archived original |
+| 567 | [Permutation in String](0567-permutation-in-string/README.md) | Medium | Guide available |
+| 632 | [Smallest Range Covering Elements from K Lists](0632-smallest-range-covering-elements-from-k-lists/README.md) | Hard | Guide available |
+| 643 | [Maximum Average Subarray I](0643-maximum-average-subarray-i/README.md) | Easy | Guide available |
 | 689 | [Maximum Sum of 3 Non-Overlapping Subarrays](0689-maximum-sum-of-3-non-overlapping-subarrays/metadata.json) | Hard | Archived original |
 | 862 | [Shortest Subarray with Sum at Least K](0862-shortest-subarray-with-sum-at-least-k/metadata.json) | Hard | Archived original |
 | 995 | [Minimum Number of K Consecutive Bit Flips](0995-minimum-number-of-k-consecutive-bit-flips/metadata.json) | Hard | Archived original |

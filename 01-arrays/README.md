@@ -9,12 +9,12 @@ See the [roadmap](../ROADMAP.md) and the [progress tracker](../PROGRESS.md).
 | 48 | [Rotate Image](0048-rotate-image/README.md) | Medium | Guide available |
 | 66 | [Plus One](0066-plus-one/README.md) | Easy | Guide available |
 | 453 | [Minimum Moves to Equal Array Elements](0453-minimum-moves-to-equal-array-elements/README.md) | Medium | Guide available |
-| 462 | [Minimum Moves to Equal Array Elements II](0462-minimum-moves-to-equal-array-elements-ii/metadata.json) | Medium | Archived original |
-| 485 | [Max Consecutive Ones](0485-max-consecutive-ones/metadata.json) | Easy | Archived original |
-| 539 | [Minimum Time Difference](0539-minimum-time-difference/metadata.json) | Medium | Archived original |
-| 564 | [Find the Closest Palindrome](0564-find-the-closest-palindrome/metadata.json) | Hard | Archived original |
-| 592 | [Fraction Addition and Subtraction](0592-fraction-addition-and-subtraction/metadata.json) | Medium | Archived original |
-| 657 | [Robot Return to Origin](0657-robot-return-to-origin/metadata.json) | Easy | Archived original |
+| 462 | [Minimum Moves to Equal Array Elements II](0462-minimum-moves-to-equal-array-elements-ii/README.md) | Medium | Guide available |
+| 485 | [Max Consecutive Ones](0485-max-consecutive-ones/README.md) | Easy | Guide available |
+| 539 | [Minimum Time Difference](0539-minimum-time-difference/README.md) | Medium | Guide available |
+| 564 | [Find the Closest Palindrome](0564-find-the-closest-palindrome/README.md) | Hard | Guide available |
+| 592 | [Fraction Addition and Subtraction](0592-fraction-addition-and-subtraction/README.md) | Medium | Guide available |
+| 657 | [Robot Return to Origin](0657-robot-return-to-origin/README.md) | Easy | Guide available |
 | 796 | [Rotate String](0796-rotate-string/metadata.json) | Easy | Archived original |
 | 885 | [Spiral Matrix III](0885-spiral-matrix-iii/metadata.json) | Medium | Archived original |
 | 1051 | [Height Checker](1051-height-checker/metadata.json) | Easy | Archived original |

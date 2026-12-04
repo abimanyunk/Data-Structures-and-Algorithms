@@ -12,7 +12,7 @@ See the [roadmap](../ROADMAP.md) and the [progress tracker](../PROGRESS.md).
 | 368 | [Largest Divisible Subset](0368-largest-divisible-subset/README.md) | Medium | Guide available |
 | 396 | [Rotate Function](0396-rotate-function/README.md) | Medium | Guide available |
 | 416 | [Partition Equal Subset Sum](0416-partition-equal-subset-sum/README.md) | Medium | Guide available |
-| 650 | [2 Keys Keyboard](0650-2-keys-keyboard/metadata.json) | Medium | Archived original |
+| 650 | [2 Keys Keyboard](0650-2-keys-keyboard/README.md) | Medium | Guide available |
 | 664 | [Strange Printer](0664-strange-printer/metadata.json) | Hard | Archived original |
 | 712 | [Minimum ASCII Delete Sum for Two Strings](0712-minimum-ascii-delete-sum-for-two-strings/metadata.json) | Medium | Archived original |
 | 788 | [Rotated Digits](0788-rotated-digits/metadata.json) | Medium | Archived original |

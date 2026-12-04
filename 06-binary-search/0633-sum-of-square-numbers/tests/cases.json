@@ -1,0 +1,32 @@
+[
+  {
+    "c": 5,
+    "expected": true,
+    "reason": "1² + 2²"
+  },
+  {
+    "c": 3,
+    "expected": false,
+    "reason": "No pair"
+  },
+  {
+    "c": 0,
+    "expected": true,
+    "reason": "Both numbers can be zero"
+  },
+  {
+    "c": 2,
+    "expected": true,
+    "reason": "Equal square values can be selected"
+  },
+  {
+    "c": 2147395600,
+    "expected": true,
+    "reason": "Large exact square"
+  },
+  {
+    "c": 2147483647,
+    "expected": false,
+    "reason": "Maximum signed int with safe sum comparisons"
+  }
+]

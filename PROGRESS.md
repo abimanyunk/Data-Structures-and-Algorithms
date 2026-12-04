@@ -5,8 +5,8 @@ The target is 478 tutorials, one for each accepted submission in the supplied ex
 | Stage | Easy | Medium | Hard | Total |
 |---|---:|---:|---:|---:|
 | Original bytes and submission metadata verified against export | 129 | 279 | 70 | 478 |
-| Finished guides with local tests | 21 | 23 | 8 | 52 |
-| Tutorials pending | 108 | 256 | 62 | 426 |
+| Finished guides with local tests | 26 | 35 | 11 | 72 |
+| Tutorials pending | 103 | 244 | 59 | 406 |
 
 ## Problem log
 
@@ -64,6 +64,26 @@ The target is 478 tutorials, one for each accepted submission in the supplied ex
 | See submission metadata | [432. All O`one Data Structure](07-linked-list/0432-all-oone-data-structure/README.md) | Hard | Linked count buckets | 15 sections, 3 fixed sequences and 5,000 generated operations per variant | — |
 | See submission metadata | [440. K-th Smallest in Lexicographical Order](16-tries/0440-k-th-smallest-in-lexicographical-order/README.md) | Hard | Prefix-group counting | 15 sections, 5 fixtures per variant; one large boundary for each prefix-counting variant | — |
 | See submission metadata | [453. Minimum Moves to Equal Array Elements](01-arrays/0453-minimum-moves-to-equal-array-elements/README.md) | Medium | Relative differences | 15 sections, 5 tests per variant | — |
+| See submission metadata | [462. Minimum Moves to Equal Array Elements II](01-arrays/0462-minimum-moves-to-equal-array-elements-ii/README.md) | Medium | Median selection | 15 sections, 506 checks per variant | — |
+| See submission metadata | [476. Number Complement](17-bit-manipulation/0476-number-complement/README.md) | Easy | Bit mask | 15 sections, 5 tests per variant | — |
+| See submission metadata | [485. Max Consecutive Ones](01-arrays/0485-max-consecutive-ones/README.md) | Easy | Run counting | 15 sections, 5 tests per variant | — |
+| See submission metadata | [494. Target Sum](10-backtracking/0494-target-sum/README.md) | Medium | Subset counting | 15 sections, 6 tests per variant | — |
+| See submission metadata | [502. IPO](12-heaps/0502-ipo/README.md) | Hard | Greedy heap | 15 sections, 605 checks per variant | — |
+| See submission metadata | [515. Find Largest Value in Each Tree Row](11-trees/0515-find-largest-value-in-each-tree-row/README.md) | Medium | Level-order traversal | 15 sections, 5 tests per variant | — |
+| See submission metadata | [523. Continuous Subarray Sum](05-prefix-sum/0523-continuous-subarray-sum/README.md) | Medium | Prefix remainders | 15 sections, 6 tests per variant | — |
+| See submission metadata | [539. Minimum Time Difference](01-arrays/0539-minimum-time-difference/README.md) | Medium | Circular gaps | 15 sections, 5 tests per variant | — |
+| See submission metadata | [564. Find the Closest Palindrome](01-arrays/0564-find-the-closest-palindrome/README.md) | Hard | Prefix mirroring | 15 sections, 2,006 small checks per variant and 3 large cases for each prefix version | — |
+| See submission metadata | [567. Permutation in String](04-sliding-window/0567-permutation-in-string/README.md) | Medium | Fixed window | 15 sections, 6 tests per variant | — |
+| See submission metadata | [590. N-ary Tree Postorder Traversal](11-trees/0590-n-ary-tree-postorder-traversal/README.md) | Easy | Postorder stack | 15 sections, 5 tests per variant | — |
+| See submission metadata | [592. Fraction Addition and Subtraction](01-arrays/0592-fraction-addition-and-subtraction/README.md) | Medium | Exact fraction arithmetic | 15 sections, 6 tests per variant | — |
+| See submission metadata | [624. Maximum Distance in Arrays](14-greedy/0624-maximum-distance-in-arrays/README.md) | Medium | Cross-list extrema | 15 sections, 5 tests per variant | — |
+| See submission metadata | [632. Smallest Range Covering Elements from K Lists](04-sliding-window/0632-smallest-range-covering-elements-from-k-lists/README.md) | Hard | Minimum cover heap | 15 sections, 5 tests per variant | — |
+| See submission metadata | [633. Sum of Square Numbers](06-binary-search/0633-sum-of-square-numbers/README.md) | Medium | Two root pointers | 15 sections, 6 tests per variant | — |
+| See submission metadata | [641. Design Circular Deque](07-linked-list/0641-design-circular-deque/README.md) | Medium | Ring buffer | 15 sections, 2 fixed sequences and 8,000 generated operations per variant | — |
+| See submission metadata | [643. Maximum Average Subarray I](04-sliding-window/0643-maximum-average-subarray-i/README.md) | Easy | Fixed window | 15 sections, 5 tests per variant | — |
+| See submission metadata | [648. Replace Words](16-tries/0648-replace-words/README.md) | Medium | Trie prefixes | 15 sections, 5 tests per variant | — |
+| See submission metadata | [650. 2 Keys Keyboard](15-dynamic-programming/0650-2-keys-keyboard/README.md) | Medium | Prime factors | 15 sections, 6 tests per variant | — |
+| See submission metadata | [657. Robot Return to Origin](01-arrays/0657-robot-return-to-origin/README.md) | Easy | Coordinate tracking | 15 sections, 5 tests per variant | — |
 
 ## Validation
 

@@ -1,0 +1,77 @@
+[
+  {
+    "arrays": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        1,
+        2,
+        3
+      ]
+    ],
+    "expected": 4,
+    "reason": "Best uses two different arrays"
+  },
+  {
+    "arrays": [
+      [
+        1
+      ],
+      [
+        1
+      ]
+    ],
+    "expected": 0,
+    "reason": "Equal values in distinct arrays"
+  },
+  {
+    "arrays": [
+      [
+        -10000,
+        10000
+      ],
+      [
+        0
+      ]
+    ],
+    "expected": 10000,
+    "reason": "Cannot use both endpoints from the first array"
+  },
+  {
+    "arrays": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        -8,
+        9
+      ]
+    ],
+    "expected": 10,
+    "reason": "New minimum can pair with an earlier maximum"
+  },
+  {
+    "arrays": [
+      [
+        -10,
+        -7
+      ],
+      [
+        -2,
+        -1
+      ]
+    ],
+    "expected": 9,
+    "reason": "All values negative"
+  }
+]

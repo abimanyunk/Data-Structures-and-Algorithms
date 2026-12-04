@@ -1,0 +1,27 @@
+[
+  {
+    "moves": "UD",
+    "expected": true,
+    "reason": "Vertical cancellation"
+  },
+  {
+    "moves": "LL",
+    "expected": false,
+    "reason": "Two steps left"
+  },
+  {
+    "moves": "RRDDLU",
+    "expected": false,
+    "reason": "Neither coordinate returns to zero"
+  },
+  {
+    "moves": "LRUD",
+    "expected": true,
+    "reason": "Both axes cancel"
+  },
+  {
+    "moves": "UUUDDDLR",
+    "expected": true,
+    "reason": "Unequal move ordering does not affect the endpoint"
+  }
+]

@@ -1,0 +1,99 @@
+[
+  {
+    "root": [
+      1,
+      [
+        3,
+        [
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      [
+        2
+      ],
+      [
+        4
+      ]
+    ],
+    "expected": [
+      5,
+      6,
+      3,
+      2,
+      4,
+      1
+    ],
+    "reason": "Process several children in left-to-right order"
+  },
+  {
+    "root": null,
+    "expected": [],
+    "reason": "Empty tree"
+  },
+  {
+    "root": [
+      7
+    ],
+    "expected": [
+      7
+    ],
+    "reason": "One node"
+  },
+  {
+    "root": [
+      9,
+      [
+        8,
+        [
+          7,
+          [
+            6
+          ]
+        ]
+      ]
+    ],
+    "expected": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "reason": "Deep chain"
+  },
+  {
+    "root": [
+      1,
+      [
+        2
+      ],
+      [
+        3,
+        [
+          4
+        ]
+      ],
+      [
+        5,
+        [
+          6
+        ],
+        [
+          7
+        ]
+      ]
+    ],
+    "expected": [
+      2,
+      4,
+      3,
+      6,
+      7,
+      5,
+      1
+    ],
+    "reason": "Honor the listed child order across several branches"
+  }
+]

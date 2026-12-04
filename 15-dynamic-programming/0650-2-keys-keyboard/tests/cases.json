@@ -1,0 +1,32 @@
+[
+  {
+    "n": 1,
+    "expected": 0,
+    "reason": "The initial screen already has one A"
+  },
+  {
+    "n": 3,
+    "expected": 3,
+    "reason": "One copy and two pastes"
+  },
+  {
+    "n": 9,
+    "expected": 6,
+    "reason": "Two groups that each triple the count"
+  },
+  {
+    "n": 12,
+    "expected": 7,
+    "reason": "Factors 2,2,3"
+  },
+  {
+    "n": 13,
+    "expected": 13,
+    "reason": "Prime count needs a single group"
+  },
+  {
+    "n": 1000,
+    "expected": 21,
+    "reason": "Several repeated factors"
+  }
+]

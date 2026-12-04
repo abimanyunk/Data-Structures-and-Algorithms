@@ -1,0 +1,38 @@
+[
+  {
+    "s1": "ab",
+    "s2": "eidbaooo",
+    "expected": true,
+    "reason": "A reversed order appears inside the text"
+  },
+  {
+    "s1": "ab",
+    "s2": "eidboaoo",
+    "expected": false,
+    "reason": "Required letters never share a two-letter window"
+  },
+  {
+    "s1": "aab",
+    "s2": "xxaba",
+    "expected": true,
+    "reason": "Match needs both copies of a"
+  },
+  {
+    "s1": "abc",
+    "s2": "ab",
+    "expected": false,
+    "reason": "Text shorter than pattern"
+  },
+  {
+    "s1": "xyz",
+    "s2": "axyz",
+    "expected": true,
+    "reason": "Final window is the match"
+  },
+  {
+    "s1": "a",
+    "s2": "aaa",
+    "expected": true,
+    "reason": "Incoming and outgoing letters can be equal"
+  }
+]

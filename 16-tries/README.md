@@ -6,7 +6,7 @@ See the [roadmap](../ROADMAP.md) and the [progress tracker](../PROGRESS.md).
 |---:|---|---|---|
 | 386 | [Lexicographical Numbers](0386-lexicographical-numbers/README.md) | Medium | Guide available |
 | 440 | [K-th Smallest in Lexicographical Order](0440-k-th-smallest-in-lexicographical-order/README.md) | Hard | Guide available |
-| 648 | [Replace Words](0648-replace-words/metadata.json) | Medium | Archived original |
+| 648 | [Replace Words](0648-replace-words/README.md) | Medium | Guide available |
 | 1233 | [Remove Sub-Folders from the Filesystem](1233-remove-sub-folders-from-the-filesystem/metadata.json) | Medium | Archived original |
 | 2416 | [Sum of Prefix Scores of Strings](2416-sum-of-prefix-scores-of-strings/metadata.json) | Hard | Archived original |
 | 2452 | [Words Within Two Edits of Dictionary](2452-words-within-two-edits-of-dictionary/metadata.json) | Medium | Archived original |

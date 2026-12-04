@@ -5,7 +5,7 @@ See the [roadmap](../ROADMAP.md) and the [progress tracker](../PROGRESS.md).
 | LeetCode | Problem | Difficulty | Status |
 |---:|---|---|---|
 | 407 | [Trapping Rain Water II](0407-trapping-rain-water-ii/README.md) | Hard | Guide available |
-| 502 | [IPO](0502-ipo/metadata.json) | Hard | Archived original |
+| 502 | [IPO](0502-ipo/README.md) | Hard | Guide available |
 | 912 | [Sort an Array](0912-sort-an-array/metadata.json) | Medium | Archived original |
 | 1405 | [Longest Happy String](1405-longest-happy-string/metadata.json) | Medium | Archived original |
 | 1792 | [Maximum Average Pass Ratio](1792-maximum-average-pass-ratio/metadata.json) | Medium | Archived original |

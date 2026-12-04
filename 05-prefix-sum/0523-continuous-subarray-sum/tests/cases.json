@@ -1,0 +1,61 @@
+[
+  {
+    "nums": [
+      23,
+      2,
+      4,
+      6,
+      7
+    ],
+    "k": 6,
+    "expected": true,
+    "reason": "An interior pair sums to k"
+  },
+  {
+    "nums": [
+      23,
+      2,
+      6,
+      4,
+      7
+    ],
+    "k": 13,
+    "expected": false,
+    "reason": "No matching range"
+  },
+  {
+    "nums": [
+      0,
+      0
+    ],
+    "k": 6,
+    "expected": true,
+    "reason": "Zero is a multiple of every positive k"
+  },
+  {
+    "nums": [
+      6
+    ],
+    "k": 6,
+    "expected": false,
+    "reason": "One item is too short"
+  },
+  {
+    "nums": [
+      1,
+      0
+    ],
+    "k": 2,
+    "expected": false,
+    "reason": "Equal remainders can be only one index apart"
+  },
+  {
+    "nums": [
+      6,
+      0
+    ],
+    "k": 6,
+    "expected": true,
+    "reason": "Keeping the earliest remainder permits a length-two answer"
+  }
+]

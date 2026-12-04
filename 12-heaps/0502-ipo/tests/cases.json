@@ -1,0 +1,76 @@
+[
+  {
+    "k": 2,
+    "capital": 0,
+    "profits": [
+      1,
+      2,
+      3
+    ],
+    "requirements": [
+      0,
+      1,
+      1
+    ],
+    "expected": 4,
+    "reason": "Profit unlocks later choices"
+  },
+  {
+    "k": 3,
+    "capital": 0,
+    "profits": [
+      1,
+      2,
+      3
+    ],
+    "requirements": [
+      0,
+      1,
+      2
+    ],
+    "expected": 6,
+    "reason": "Can finish all projects"
+  },
+  {
+    "k": 2,
+    "capital": 0,
+    "profits": [
+      4,
+      5
+    ],
+    "requirements": [
+      1,
+      2
+    ],
+    "expected": 0,
+    "reason": "Nothing initially affordable"
+  },
+  {
+    "k": 1,
+    "capital": 3,
+    "profits": [
+      1,
+      9,
+      5
+    ],
+    "requirements": [
+      2,
+      3,
+      0
+    ],
+    "expected": 12,
+    "reason": "Maximum profit among affordable projects"
+  },
+  {
+    "k": 5,
+    "capital": 0,
+    "profits": [
+      0
+    ],
+    "requirements": [
+      0
+    ],
+    "expected": 0,
+    "reason": "At most k distinct projects"
+  }
+]

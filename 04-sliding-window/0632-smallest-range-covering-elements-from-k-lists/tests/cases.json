@@ -1,0 +1,107 @@
+[
+  {
+    "nums": [
+      [
+        4,
+        10,
+        15,
+        24,
+        26
+      ],
+      [
+        0,
+        9,
+        12,
+        20
+      ],
+      [
+        5,
+        18,
+        22,
+        30
+      ]
+    ],
+    "expected": [
+      20,
+      24
+    ],
+    "reason": "Coverage improves after several heap advances"
+  },
+  {
+    "nums": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        2,
+        3
+      ]
+    ],
+    "expected": [
+      1,
+      1
+    ],
+    "reason": "Several zero-width ties, choose the smaller start"
+  },
+  {
+    "nums": [
+      [
+        1
+      ],
+      [
+        3
+      ]
+    ],
+    "expected": [
+      1,
+      3
+    ],
+    "reason": "Exactly one choice per list"
+  },
+  {
+    "nums": [
+      [
+        -5,
+        -3
+      ],
+      [
+        -4,
+        -2
+      ]
+    ],
+    "expected": [
+      -5,
+      -4
+    ],
+    "reason": "Negative values and a width tie"
+  },
+  {
+    "nums": [
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        7
+      ]
+    ],
+    "expected": [
+      1,
+      3
+    ],
+    "reason": "Choose the earlier equal-width range"
+  }
+]

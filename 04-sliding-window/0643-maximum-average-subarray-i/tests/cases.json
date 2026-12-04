@@ -1,0 +1,53 @@
+[
+  {
+    "nums": [
+      1,
+      12,
+      -5,
+      -6,
+      50,
+      3
+    ],
+    "k": 4,
+    "expected": 12.75,
+    "reason": "Best window starts inside the array"
+  },
+  {
+    "nums": [
+      5
+    ],
+    "k": 1,
+    "expected": 5,
+    "reason": "A single value"
+  },
+  {
+    "nums": [
+      -5,
+      -2,
+      -3
+    ],
+    "k": 2,
+    "expected": -2.5,
+    "reason": "Best average remains negative"
+  },
+  {
+    "nums": [
+      1,
+      2,
+      3
+    ],
+    "k": 3,
+    "expected": 2,
+    "reason": "Only one possible window"
+  },
+  {
+    "nums": [
+      9,
+      1,
+      8
+    ],
+    "k": 1,
+    "expected": 9,
+    "reason": "With width one use the maximum value"
+  }
+]

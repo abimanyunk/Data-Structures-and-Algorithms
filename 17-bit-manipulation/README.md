@@ -5,7 +5,7 @@ See the [roadmap](../ROADMAP.md) and the [progress tracker](../PROGRESS.md).
 | LeetCode | Problem | Difficulty | Status |
 |---:|---|---|---|
 | 67 | [Add Binary](0067-add-binary/README.md) | Medium | Guide available |
-| 476 | [Number Complement](0476-number-complement/metadata.json) | Easy | Archived original |
+| 476 | [Number Complement](0476-number-complement/README.md) | Easy | Guide available |
 | 762 | [Prime Number of Set Bits in Binary Representation](0762-prime-number-of-set-bits-in-binary-representation/metadata.json) | Easy | Archived original |
 | 868 | [Binary Gap](0868-binary-gap/metadata.json) | Easy | Archived original |
 | 1009 | [Complement of Base 10 Integer](1009-complement-of-base-10-integer/metadata.json) | Easy | Archived original |
