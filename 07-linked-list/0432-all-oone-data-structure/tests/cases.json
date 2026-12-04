@@ -1,0 +1,14 @@
+[
+  {
+    "operations": [["inc","apple"],["inc","banana"],["inc","apple"],["dec","apple"],["dec","banana"],["dec","apple"]],
+    "reason": "Creates and removes the count-2 bucket, then empties the structure"
+  },
+  {
+    "operations": [["inc","alpha"],["inc","beta"],["inc","alpha"],["inc","alpha"],["dec","alpha"],["inc","beta"]],
+    "reason": "Inserts a missing intermediate bucket and finishes with a maximum/minimum tie"
+  },
+  {
+    "operations": [["inc","single"],["dec","single"],["inc","single"]],
+    "reason": "Re-adds a previously deleted key"
+  }
+]

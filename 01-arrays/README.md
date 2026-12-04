@@ -8,7 +8,7 @@ See the [roadmap](../ROADMAP.md) and the [progress tracker](../PROGRESS.md).
 | 38 | [Count and Say](0038-count-and-say/README.md) | Medium | Guide available |
 | 48 | [Rotate Image](0048-rotate-image/README.md) | Medium | Guide available |
 | 66 | [Plus One](0066-plus-one/README.md) | Easy | Guide available |
-| 453 | [Minimum Moves to Equal Array Elements](0453-minimum-moves-to-equal-array-elements/metadata.json) | Medium | Archived original |
+| 453 | [Minimum Moves to Equal Array Elements](0453-minimum-moves-to-equal-array-elements/README.md) | Medium | Guide available |
 | 462 | [Minimum Moves to Equal Array Elements II](0462-minimum-moves-to-equal-array-elements-ii/metadata.json) | Medium | Archived original |
 | 485 | [Max Consecutive Ones](0485-max-consecutive-ones/metadata.json) | Easy | Archived original |
 | 539 | [Minimum Time Difference](0539-minimum-time-difference/metadata.json) | Medium | Archived original |

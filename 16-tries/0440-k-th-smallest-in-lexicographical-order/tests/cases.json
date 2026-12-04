@@ -1,0 +1,32 @@
+[
+  {
+    "n": 13,
+    "k": 2,
+    "expected": 10,
+    "reason": "The first child precedes root 2"
+  },
+  {
+    "n": 1,
+    "k": 1,
+    "expected": 1,
+    "reason": "Smallest possible full input"
+  },
+  {
+    "n": 13,
+    "k": 6,
+    "expected": 2,
+    "reason": "Skip the whole 1-prefixed group"
+  },
+  {
+    "n": 100,
+    "k": 10,
+    "expected": 17,
+    "reason": "Visit a deeper prefix and resume at its sibling"
+  },
+  {
+    "n": 1000,
+    "k": 1000,
+    "expected": 999,
+    "reason": "Final item lies in the last root group"
+  }
+]

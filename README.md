@@ -16,7 +16,7 @@ My focus is understanding patterns rather than memorizing solutions, exploring b
 
 | Easy | Medium | Hard | Total documented |
 |---:|---:|---:|---:|
-| 19 | 20 | 5 | 44 |
+| 21 | 23 | 8 | 52 |
 
 These counts track finished tutorials. The submission archive contains 478 accepted originals (474 Java and 4 JavaScript), with their export metadata and [SHA-256 checksums](archive/submissions.json). See the [progress tracker](PROGRESS.md) for verification details.
 

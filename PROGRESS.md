@@ -5,8 +5,8 @@ The target is 478 tutorials, one for each accepted submission in the supplied ex
 | Stage | Easy | Medium | Hard | Total |
 |---|---:|---:|---:|---:|
 | Original bytes and submission metadata verified against export | 129 | 279 | 70 | 478 |
-| Finished guides with local tests | 19 | 20 | 5 | 44 |
-| Tutorials pending | 110 | 259 | 65 | 434 |
+| Finished guides with local tests | 21 | 23 | 8 | 52 |
+| Tutorials pending | 108 | 256 | 62 | 426 |
 
 ## Problem log
 
@@ -56,6 +56,14 @@ The target is 478 tutorials, one for each accepted submission in the supplied ex
 | See submission metadata | [350. Intersection of Two Arrays II](06-binary-search/0350-intersection-of-two-arrays-ii/README.md) | Easy | Frequency counting | 15 sections, 5 tests per variant | — |
 | See submission metadata | [368. Largest Divisible Subset](15-dynamic-programming/0368-largest-divisible-subset/README.md) | Medium | Divisibility chains | 15 sections, 5 tests per variant | — |
 | See submission metadata | [386. Lexicographical Numbers](16-tries/0386-lexicographical-numbers/README.md) | Medium | Prefix trees | 15 sections, 5 tests per variant | — |
+| See submission metadata | [396. Rotate Function](15-dynamic-programming/0396-rotate-function/README.md) | Medium | Rolling weighted sum | 15 sections, 5 tests per variant | — |
+| See submission metadata | [401. Binary Watch](10-backtracking/0401-binary-watch/README.md) | Easy | LED combinations | 15 sections, 16 queries per variant | — |
+| See submission metadata | [407. Trapping Rain Water II](12-heaps/0407-trapping-rain-water-ii/README.md) | Hard | Min-heap flood | 15 sections, 19,688 grids per variant | — |
+| See submission metadata | [409. Longest Palindrome](14-greedy/0409-longest-palindrome/README.md) | Easy | Pair counting | 15 sections, 5 tests per variant | — |
+| See submission metadata | [416. Partition Equal Subset Sum](15-dynamic-programming/0416-partition-equal-subset-sum/README.md) | Medium | Subset-sum DP | 15 sections, 6 tests per variant | — |
+| See submission metadata | [432. All O`one Data Structure](07-linked-list/0432-all-oone-data-structure/README.md) | Hard | Linked count buckets | 15 sections, 3 fixed sequences and 5,000 generated operations per variant | — |
+| See submission metadata | [440. K-th Smallest in Lexicographical Order](16-tries/0440-k-th-smallest-in-lexicographical-order/README.md) | Hard | Prefix-group counting | 15 sections, 5 fixtures per variant; one large boundary for each prefix-counting variant | — |
+| See submission metadata | [453. Minimum Moves to Equal Array Elements](01-arrays/0453-minimum-moves-to-equal-array-elements/README.md) | Medium | Relative differences | 15 sections, 5 tests per variant | — |
 
 ## Validation
 

@@ -1,0 +1,58 @@
+[
+  {
+    "nums": [
+      1,
+      5,
+      11,
+      5
+    ],
+    "expected": true,
+    "reason": "A singleton can equal a combination"
+  },
+  {
+    "nums": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "expected": false,
+    "reason": "Odd total cannot split in half"
+  },
+  {
+    "nums": [
+      2,
+      2,
+      3,
+      5
+    ],
+    "expected": false,
+    "reason": "Even total can still have no matching subset"
+  },
+  {
+    "nums": [
+      1
+    ],
+    "expected": false,
+    "reason": "One positive item"
+  },
+  {
+    "nums": [
+      100,
+      100
+    ],
+    "expected": true,
+    "reason": "Each side can use one equal number"
+  },
+  {
+    "nums": [
+      3,
+      3,
+      3,
+      4,
+      5
+    ],
+    "expected": true,
+    "reason": "Several usable copies of the same value"
+  }
+]

@@ -1,0 +1,45 @@
+[
+  {
+    "nums": [
+      4,
+      3,
+      2,
+      6
+    ],
+    "expected": 26,
+    "reason": "Maximum occurs after one rotation"
+  },
+  {
+    "nums": [
+      100
+    ],
+    "expected": 0,
+    "reason": "One value always has weight zero"
+  },
+  {
+    "nums": [
+      -1,
+      -2,
+      -3
+    ],
+    "expected": -5,
+    "reason": "The maximum itself may be negative"
+  },
+  {
+    "nums": [
+      1,
+      2
+    ],
+    "expected": 2,
+    "reason": "Consider the original order as well"
+  },
+  {
+    "nums": [
+      0,
+      0,
+      0
+    ],
+    "expected": 0,
+    "reason": "All rotations tie"
+  }
+]

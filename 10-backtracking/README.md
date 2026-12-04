@@ -5,7 +5,7 @@ See the [roadmap](../ROADMAP.md) and the [progress tracker](../PROGRESS.md).
 | LeetCode | Problem | Difficulty | Status |
 |---:|---|---|---|
 | 40 | [Combination Sum II](0040-combination-sum-ii/README.md) | Medium | Guide available |
-| 401 | [Binary Watch](0401-binary-watch/metadata.json) | Easy | Archived original |
+| 401 | [Binary Watch](0401-binary-watch/README.md) | Easy | Guide available |
 | 494 | [Target Sum](0494-target-sum/metadata.json) | Medium | Archived original |
 | 773 | [Sliding Puzzle](0773-sliding-puzzle/metadata.json) | Hard | Archived original |
 | 1079 | [Letter Tile Possibilities](1079-letter-tile-possibilities/metadata.json) | Medium | Archived original |

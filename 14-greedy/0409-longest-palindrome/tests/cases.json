@@ -1,0 +1,27 @@
+[
+  {
+    "s": "abccccdd",
+    "expected": 7,
+    "reason": "Several even groups and one odd center"
+  },
+  {
+    "s": "a",
+    "expected": 1,
+    "reason": "One center"
+  },
+  {
+    "s": "Aa",
+    "expected": 1,
+    "reason": "Uppercase and lowercase differ"
+  },
+  {
+    "s": "aabb",
+    "expected": 4,
+    "reason": "Even result needs no center"
+  },
+  {
+    "s": "abcdef",
+    "expected": 1,
+    "reason": "All counts are odd and no pairs exist"
+  }
+]

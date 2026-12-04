@@ -1,0 +1,49 @@
+[
+  {
+    "turnedOn": 0,
+    "expected": [
+      "0:00"
+    ],
+    "reason": "All LEDs off"
+  },
+  {
+    "turnedOn": 1,
+    "expected": [
+      "0:01",
+      "0:02",
+      "0:04",
+      "0:08",
+      "0:16",
+      "0:32",
+      "1:00",
+      "2:00",
+      "4:00",
+      "8:00"
+    ],
+    "reason": "A light can belong to either row"
+  },
+  {
+    "turnedOn": 8,
+    "expected": [
+      "11:31",
+      "11:47",
+      "11:55",
+      "11:59",
+      "7:31",
+      "7:47",
+      "7:55",
+      "7:59"
+    ],
+    "reason": "Largest feasible number of lit LEDs"
+  },
+  {
+    "turnedOn": 9,
+    "expected": [],
+    "reason": "No valid clock reading"
+  },
+  {
+    "turnedOn": 10,
+    "expected": [],
+    "reason": "All lights produces an invalid time"
+  }
+]

@@ -36,13 +36,16 @@ def check(problem, expected):
     if problem / "tests" / "Test.java" not in support:
         raise ValueError("Missing tests/Test.java")
     for variant in VARIANTS:
-        source = problem / variant / "Solution.java"
+        sources = sorted((problem / variant).glob("*.java"))
         if variant == "brute-force" and (problem / variant / "not-applicable.md").is_file():
-            if source.exists():
+            if sources:
                 raise ValueError("Found both brute-force code and a not-applicable note")
             print(f"{problem.name}/{variant}: see not-applicable.md", flush=True)
             continue
         print(f"{problem.name}/{variant}:", flush=True)
+        if len(sources) != 1:
+            raise ValueError(f"Expected one Java implementation in {variant}, got {len(sources)}")
+        source = sources[0]
         with tempfile.TemporaryDirectory(prefix="dsa-java-") as directory:
             imports = problem / "tests/java-imports.txt"
             if variant == "original" and imports.is_file():
